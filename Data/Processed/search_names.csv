@@ -212,9 +212,6 @@ T0079_1,T0079,Brachycentrus,Brachycentrus,Sphinctogaster,same_taxon,GBIF synonym
 T0080_1,T0080,Brachycercus,Brachycercus,Brachycercus,listed,list (after overrides),TRUE,TRUE
 T0080_1,T0080,Brachycercus,Brachycercus,Eurycaenis,same_taxon,GBIF synonym,TRUE,TRUE
 T0081_1,T0081,Brachypremna,Brachypremna,Brachypremna,listed,list (after overrides),TRUE,TRUE
-T0082_1,T0082,Braconidae,Braconidae,Braconidae,listed,list (after overrides),TRUE,TRUE
-T0082_1,T0082,Braconidae,Braconidae,Aphidiidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0082_1,T0082,Braconidae,Braconidae,Braconoidae,same_taxon,GBIF synonym,TRUE,TRUE
 T0083_1,T0083,Branchiobdellida,Branchiobdellida,Branchiobdellida,listed,list (after overrides),TRUE,TRUE
 T0084_1,T0084,Branchiura,Branchiura,Branchiura,listed,list (after overrides),TRUE,TRUE
 T0084_1,T0084,Branchiura,Branchiura,Kawamuria,same_taxon,GBIF synonym,TRUE,TRUE
@@ -271,7 +268,6 @@ T0104_1,T0104,Celina,Celina,Hydroporomorpha,same_taxon,GBIF synonym,TRUE,TRUE
 T0105_1,T0105,Centroptilum,Centroptilum,Centroptilum,listed,list (after overrides),TRUE,TRUE
 T0105_1,T0105,Centroptilum,Centroptilum,Centoptilum,same_taxon,GBIF synonym,TRUE,TRUE
 T0106_1,T0106,Ceraclea,Ceraclea,Ceraclea,listed,list (after overrides),TRUE,TRUE
-T0107_1,T0107,Ceratocombus,Ceratocombus,Ceratocombus,listed,list (after overrides),TRUE,TRUE
 T0108_1,T0108,Ceratopogon,Ceratopogon,Ceratopogon,listed,list (after overrides),TRUE,TRUE
 T0109_1,T0109,Ceratopogon/Culicoides/Stilobezzia,Ceratopogon,Ceratopogon,listed,list (after overrides),TRUE,TRUE
 T0109_2,T0109,Ceratopogon/Culicoides/Stilobezzia,Culicoides,Culicoides,listed,list (after overrides),TRUE,TRUE
@@ -339,83 +335,6 @@ T0127_1,T0127,Chironomus,Chironomus,Tendipes,same_taxon,GBIF synonym,TRUE,TRUE
 T0127_1,T0127,Chironomus,Chironomus,Camptochironomus,broader,GBIF synonym,FALSE,TRUE
 T0127_1,T0127,Chironomus,Chironomus,Chaetolabis,broader,GBIF synonym,FALSE,TRUE
 T0127_1,T0127,Chironomus,Chironomus,Lobochironomus,broader,GBIF synonym,FALSE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chlaenius,listed,list (after overrides),TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Achlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Aeacus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Afrochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Agilochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Agostenus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Agreuter,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Agrochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Aleptocerus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Amblygenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Amomoglossus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Anomoglossus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Aulacosomus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Baidochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Barymorphus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Basilewskyellus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Brachylobus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Callistometus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Calochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Capsochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chaelinus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chinelaus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chlaeniodromus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chlaenionus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chlaeniopus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chlaeniostenodes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chlaeniostenus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chlaenites,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Chlaenitidius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Compsochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Cyaneodinodes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Diaphoropsophus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Dibolochilus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Dilobochilus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Epomis,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Eudinodes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Eurydactylus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Glyptoderus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Goniodinoides,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Hemichlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Iberodinodes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Ilaenchus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Laenichus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Leptodinodes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Lissauchenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Lissauchenus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Lithochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Merochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Naelichus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Nectochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Ocybatoides,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Ocybatus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Oochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Pachychlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Pachydinodes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Parachlaenites,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Paradinodes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Paratrachelus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Pelasmomimus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Pelasmus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Platychlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Prochlaeniellus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Pseudanomoglossus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Pseudochlaeniellus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Randallius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Rhizotrachelus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Rhyzotrachelus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Sericochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Spilochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Stenodinodes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Syntelestes,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Terraleus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Tomochilus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Trachychlaenites,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Umtalius,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Wilmernstus,same_taxon,GBIF synonym,TRUE,TRUE
-T0128_1,T0128,Chlaenius,Chlaenius,Ocydromus,broader,GBIF synonym,FALSE,TRUE
 T0129_1,T0129,Chloroperlidae,Chloroperlidae,Chloroperlidae,listed,list (after overrides),TRUE,TRUE
 T0129_1,T0129,Chloroperlidae,Chloroperlidae,Siphonoperlidae,same_taxon,GBIF synonym,TRUE,TRUE
 T0130_1,T0130,Choroterpes,Choroterpes,Choroterpes,listed,list (after overrides),TRUE,TRUE
@@ -518,11 +437,6 @@ T0165_1,T0165,Cosmopterigidae,Cosmopterigidae,Cosmopterigidae,listed,list (after
 T0165_1,T0165,Cosmopterigidae,Cosmopterigidae,Cosmopterygidae,same_taxon,GBIF synonym,TRUE,TRUE
 T0165_1,T0165,Cosmopterigidae,Cosmopterigidae,Walshiidae,same_taxon,GBIF synonym,TRUE,TRUE
 T0166_1,T0166,Crambidae,Crambidae,Crambidae,listed,list (after overrides),TRUE,TRUE
-T0167_1,T0167,Crambus,Crambus,Crambus,listed,list (after overrides),TRUE,TRUE
-T0167_1,T0167,Crambus,Crambus,Argyroteuchia,same_taxon,GBIF synonym,TRUE,TRUE
-T0167_1,T0167,Crambus,Crambus,Chilus,same_taxon,GBIF synonym,TRUE,TRUE
-T0167_1,T0167,Crambus,Crambus,Tetrachila,same_taxon,GBIF synonym,TRUE,TRUE
-T0167_1,T0167,Crambus,Crambus,Arequipa,broader,GBIF synonym,FALSE,TRUE
 T0168_1,T0168,Crangonyctidae,Crangonyctidae,Crangonyctidae,listed,list (after overrides),TRUE,TRUE
 T0168_1,T0168,Crangonyctidae,Crangonyctidae,Crangonycidae,same_taxon,GBIF synonym,TRUE,TRUE
 T0169_1,T0169,Crangonyx,Crangonyx,Crangonyx,listed,list (after overrides),TRUE,TRUE
@@ -620,7 +534,6 @@ T0200_1,T0200,Dicrotendipes,Dicrotendipes,Limnotendipes,same_taxon,GBIF synonym,
 T0200_1,T0200,Dicrotendipes,Dicrotendipes,Sernowia,same_taxon,GBIF synonym,TRUE,TRUE
 T0201_1,T0201,Didymops,Didymops,Didymops,listed,list (after overrides),TRUE,TRUE
 T0201_1,T0201,Didymops,Didymops,Macromia,broader,NCBI name; relabeled same_taxon -> broader (manual),FALSE,TRUE
-T0202_1,T0202,Dinetus,Dinetus,Dinetus,listed,list (after overrides),TRUE,TRUE
 T0203_1,T0203,Dineutus,Dineutus,Dineutus,listed,list (after overrides),TRUE,TRUE
 T0203_1,T0203,Dineutus,Dineutus,Callistodineutus,same_taxon,GBIF synonym,TRUE,TRUE
 T0203_1,T0203,Dineutus,Dineutus,Cyclinus,same_taxon,GBIF synonym,TRUE,TRUE
@@ -729,9 +642,6 @@ T0240_1,T0240,Enochrus,Enochrus,Methydrus,same_taxon,GBIF synonym,TRUE,TRUE
 T0240_1,T0240,Enochrus,Enochrus,Philhydrus,same_taxon,GBIF synonym,TRUE,TRUE
 T0240_1,T0240,Enochrus,Enochrus,Philydrus,same_taxon,GBIF synonym,TRUE,TRUE
 T0240_1,T0240,Enochrus,Enochrus,Pseudenochrus,same_taxon,GBIF synonym,TRUE,TRUE
-T0241_1,T0241,Entomobryidae,Entomobryidae,Entomobryidae,listed,list (after overrides),TRUE,TRUE
-T0241_1,T0241,Entomobryidae,Entomobryidae,Catastylidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0241_1,T0241,Entomobryidae,Entomobryidae,Palpigeridae,same_taxon,GBIF synonym,TRUE,TRUE
 T0242_1,T0242,Epeorus,Epeorus,Epeorus,listed,list (after overrides),TRUE,TRUE
 T0242_1,T0242,Epeorus,Epeorus,Alpiron,same_taxon,GBIF synonym,TRUE,TRUE
 T0242_1,T0242,Epeorus,Epeorus,Caucasiron,same_taxon,GBIF synonym,TRUE,TRUE
@@ -1465,9 +1375,6 @@ T0491_1,T0491,Nilotanypus,Nilotanypus,Nilotanypus,listed,list (after overrides),
 T0492_1,T0492,Nilothauma,Nilothauma,Nilothauma,listed,list (after overrides),TRUE,TRUE
 T0492_1,T0492,Nilothauma,Nilothauma,Tosayusurika,same_taxon,GBIF synonym,TRUE,TRUE
 T0493_1,T0493,Nixe,Nixe,Nixe,listed,list (after overrides),TRUE,TRUE
-T0494_1,T0494,Noctuidae,Noctuidae,Noctuidae,listed,list (after overrides),TRUE,TRUE
-T0494_1,T0494,Noctuidae,Noctuidae,Agaristidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0494_1,T0494,Noctuidae,Noctuidae,Orthosiidae,same_taxon,GBIF synonym,TRUE,TRUE
 T0495_1,T0495,Noteridae,Noteridae,Noteridae,listed,list (after overrides),TRUE,TRUE
 T0496_1,T0496,Notonecta,Notonecta,Notonecta,listed,list (after overrides),TRUE,TRUE
 T0497_1,T0497,Notonectidae,Notonectidae,Notonectidae,listed,list (after overrides),TRUE,TRUE
@@ -1859,10 +1766,6 @@ T0659_1,T0659,Ptychopteridae,Ptychopteridae,Eoptychopteridae,same_taxon,GBIF syn
 T0659_1,T0659,Ptychopteridae,Ptychopteridae,Liriopeidae,same_taxon,GBIF synonym,TRUE,TRUE
 T0660_1,T0660,Pycnopsyche,Pycnopsyche,Pycnopsyche,listed,list (after overrides),TRUE,TRUE
 T0661_1,T0661,Pyralidae,Pyralidae,Pyralidae,listed,list (after overrides),TRUE,TRUE
-T0662_1,T0662,Pyroderces,Pyroderces,Pyroderces,listed,list (after overrides),TRUE,TRUE
-T0662_1,T0662,Pyroderces,Pyroderces,Lacciferophaga,same_taxon,GBIF synonym,TRUE,TRUE
-T0662_1,T0662,Pyroderces,Pyroderces,Sathrobrota,same_taxon,GBIF synonym,TRUE,TRUE
-T0662_1,T0662,Pyroderces,Pyroderces,Syntomactis,same_taxon,GBIF synonym,TRUE,TRUE
 T0663_1,T0663,Quistradrilus,Quistradrilus,Quistradrilus,listed,list (after overrides),TRUE,TRUE
 T0663_1,T0663,Quistradrilus,Quistradrilus,Quistadrilus,broader,NCBI name; GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
 T0664_1,T0664,Radix,Radix,Radix,listed,list (after overrides),TRUE,TRUE
@@ -2144,15 +2047,6 @@ T0755_1,T0755,Thienemannimyia group,Pentaneurini,Pentaneurini,broader,list (afte
 T0756_1,T0756,Timpanoga,Timpanoga,Timpanoga,listed,list (after overrides),TRUE,TRUE
 T0757_1,T0757,Tipula,Tipula,Tipula,listed,list (after overrides),TRUE,TRUE
 T0758_1,T0758,Tipulidae,Tipulidae,Tipulidae,listed,list (after overrides),TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Tortricidae,listed,list (after overrides),TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Carpocapsidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Cnephasiidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Cochylidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Epiblemidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Eucosmidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Olethreutidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Phaloniidae,same_taxon,GBIF synonym,TRUE,TRUE
-T0759_1,T0759,Tortricidae,Tortricidae,Sparganothidae,same_taxon,GBIF synonym,TRUE,TRUE
 T0760_1,T0760,Trepaxonemata,Trepaxonemata,Trepaxonemata,listed,list (after overrides),TRUE,TRUE
 T0761_1,T0761,Trepobates,Trepobates,Trepobates,listed,list (after overrides),TRUE,TRUE
 T0761_1,T0761,Trepobates,Trepobates,Kallistometra,same_taxon,GBIF synonym,TRUE,TRUE

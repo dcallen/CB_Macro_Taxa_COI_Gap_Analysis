@@ -71,7 +71,7 @@ databases:
     # Stage 1 counts records for every search name. Set stage2 to true (after
     # reviewing the stage 1 totals) to download and parse full records for
     # entries at family level and below.
-    stage2: false
+    stage2: true
     fetch_batch_size: 200         # records per GenBank request in stage 2
     # Search names with more records than this are sampled, not downloaded in full:
     # sample_batches batches of sample_batch_size records, taken at random positions

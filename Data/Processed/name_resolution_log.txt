@@ -1,7 +1,7 @@
-Name resolution run: 2026-11-17 14:35 EST
+Name resolution run: 2026-12-01 12:45 EST
 R: R version 4.6.1 (2026-06-24)
 rgbif: 3.9.0
 taxizedb: 0.3.2
 NCBI taxonomy (taxizedb) downloaded: 2026-11-17
 GBIF checklist: d7dddbf4-2cf0-4f39-9b2a-bb099caae36c (legacy GBIF Backbone) via rgbif::name_backbone
-Query units: 813 | excluded: 1 | needing review: 0 | primer-check eligible: 780
+Query units: 813 | excluded: 10 | needing review: 0 | primer-check eligible: 778

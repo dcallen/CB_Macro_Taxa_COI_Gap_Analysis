@@ -15,6 +15,9 @@ renv/staging/
 # Large or re-fetchable downloads (GenBank, BOLD, MIDORI, name-resolution caches)
 Data/Downloads/
 
+# Large combined record tables, rebuilt from the cached downloads (GitHub limit is 100 MB)
+Data/Processed/genbank_records.csv
+
 # macOS / Office
 .DS_Store
 ~$*
