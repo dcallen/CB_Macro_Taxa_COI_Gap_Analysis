@@ -1,0 +1,87 @@
+# Settings for the macroinvertebrate COI reference gap analysis.
+# Every script reads this file, so change settings here, not in the code.
+
+paths:
+  raw: "Data/Raw"
+  manual: "Data/Manual"
+  downloads: "Data/Downloads"     # gitignored; re-created by the download scripts
+  processed: "Data/Processed"
+  outputs: "Outputs"
+
+taxa_lists:
+  mbss:
+    file: "MBSS Macroinvertebrate Master Taxa List_UpdatedApril2026.xlsx"
+    sheet: 1
+    name_column: "Taxon"
+  srbc:
+    file: "SRBC_Master_Macro_List.xlsx"
+    sheet: 1
+    name_column: "Macro"
+    count_column: "Count of Occurrences"
+    n_samples: 2808               # "Data from 2,808 samples collected by SRBC from 2010-2025"
+
+sites:
+  srbc_file: "SRBC_macro_sites.xlsx"
+  mbss_file: null                 # add when MBSS site data are obtained
+
+manual_files:
+  primers: "primers.csv"
+  name_overrides: "name_overrides.csv"
+
+name_resolution:
+  # Slash entries (e.g., Physa/Physella): each part is searched separately;
+  # the entry counts as covered if ANY part is covered.
+  slash_rule: "any"
+  # Informal groups (e.g., Orthocladiinae A): searched at the next valid rank up,
+  # checking tribe, then subfamily, then family. Each rank comes from the MBSS
+  # columns; where MBSS leaves it blank, it is taken from NCBI taxonomy.
+  informal_rule: "next_rank_up"
+  informal_rank_order: ["tribe", "subfamily", "family"]
+  # GBIF taxonomy used for spelling checks and synonyms. This is the legacy GBIF
+  # Backbone (no longer updated). rgbif >= 3.9 defaults to Catalogue of Life XR,
+  # so the checklist is named here to keep runs reproducible.
+  gbif_checklist_key: "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c"
+
+primer_check:
+  # Only entries resolved to family or a lower rank get the in silico primer check.
+  # Higher ranks (superfamily, order, class, phylum, ...) get record counts only.
+  eligible_ranks: ["family", "subfamily", "tribe", "subtribe", "genus", "subgenus",
+                   "species group", "species"]
+  max_seqs_per_taxon: 1000        # random subsample above this
+  seed: 20261117                  # fixed seed so the subsample is reproducible
+  mismatch_bins: ["0", "1-2", "3-4", ">4"]
+  three_prime_window: 3           # flag any mismatch in the last 3 bases at the 3' end
+  inosine_as: "N"                 # inosine (I) in primers is treated as N (matches any base)
+
+geography:
+  region_label: "North America"
+  countries: ["United States", "USA", "Canada", "Mexico"]
+
+databases:
+  genbank:
+    api_key_env: "ENTREZ_KEY"
+    # Records are found by searching these terms in all record fields...
+    search_terms: ["COI", "CO1", "COX1", "cytochrome c oxidase subunit I"]
+    # ...and then kept only if they contain a COI feature: a CDS if annotated,
+    # otherwise a gene feature, whose gene or product name matches one of these.
+    feature_names: ["COI", "CO1", "COX1", "COXI", "COI-5P"]
+    # Product wordings also accepted (case-insensitive regular expression)
+    feature_product_regex: "cytochrome c? ?oxidase subunit (i|1)\\b"
+    min_feature_length: 100       # bp; extracted COI features shorter than this are dropped
+    # Stage 1 counts records for every search name. Set stage2 to true (after
+    # reviewing the stage 1 totals) to download and parse full records for
+    # entries at family level and below.
+    stage2: false
+    fetch_batch_size: 200         # records per GenBank request in stage 2
+    # Search names with more records than this are sampled, not downloaded in full:
+    # sample_batches batches of sample_batch_size records, taken at random positions
+    # spread through the full result list (fixed seed), so the sample is close to random.
+    stage2_max_records: 5000
+    sample_batch_size: 50
+  bold:
+    api_key_env: "BOLD_API_KEY"
+    marker: "COI-5P"
+  midori:
+    release: null                 # fill in the MIDORI2 release used, e.g. "GB264"
+    marker: "CO1"
+    set: "longest"                # MIDORI2 offers "longest" and "uniq" sets

@@ -1,0 +1,20 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# API keys and local settings: never commit
+.Renviron
+
+# renv: commit renv.lock, renv/activate.R and renv/settings.json; ignore the library
+renv/library/
+renv/local/
+renv/staging/
+
+# Large or re-fetchable downloads (GenBank, BOLD, MIDORI, name-resolution caches)
+Data/Downloads/
+
+# macOS / Office
+.DS_Store
+~$*

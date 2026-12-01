@@ -1,0 +1,17 @@
+pair_id,pair_name,primer,direction,sequence_5to3,amplicon_bp_published,amplicon_bp_source,primer_reference,primer_doi
+BR5,B/ArR5,B,F,CCIGAYATRGCITTYCCICG,310,Hajibabaei et al. 2019 Table 1,Hajibabaei M et al. 2012. BMC Ecology 12:28,10.1186/1472-6785-12-28
+BR5,B/ArR5,ArR5,R,GTRATIGCICCIGCIARIACIGG,310,Hajibabaei et al. 2019 Table 1,Gibson J et al. 2014. PNAS 111:8007-8012,10.1073/pnas.1406468111
+F230R,LCO1490/230_R,LCO1490,F,GGTCAACAAATCATAAAGATATTGG,229,Hajibabaei et al. 2019 Table 1,Folmer O et al. 1994. Mol Mar Biol Biotechnol 3:294-299,
+F230R,LCO1490/230_R,230_R,R,CTTATRTTRTTTATICGIGGRAAIGC,229,Hajibabaei et al. 2019 Table 1,Gibson J et al. 2015. PLOS ONE 10:e0138432,10.1371/journal.pone.0138432
+mljg,mlCOIintF/jgHCO2198 (Leray),mlCOIintF,F,GGWACWGGWTGAACWGTWTAYCCYCC,313,Hajibabaei et al. 2019 Table 1,Leray M et al. 2013. Frontiers in Zoology 10:34,10.1186/1742-9994-10-34
+mljg,mlCOIintF/jgHCO2198 (Leray),jgHCO2198,R,TAIACYTCIGGRTGICCRAARAAYCA,313,Hajibabaei et al. 2019 Table 1,Geller J et al. 2013. Mol Ecol Resour 13:851-861,10.1111/1755-0998.12138
+BF1R2,BF1/BR2,BF1,F,ACWGGWTGRACWGTNTAYCC,316,Hajibabaei et al. 2019 Table 1,Elbrecht V & Leese F 2017. Front Environ Sci 5:11,10.3389/fenvs.2017.00011
+BF1R2,BF1/BR2,BR2,R,TCDGGRTGNCCRAARAAYCA,316,Hajibabaei et al. 2019 Table 1,Elbrecht V & Leese F 2017. Front Environ Sci 5:11,10.3389/fenvs.2017.00011
+BF2R2,BF2/BR2,BF2,F,GCHCCHGAYATRGCHTTYCC,421,Hajibabaei et al. 2019 Table 1; Leese et al. 2021,Elbrecht V & Leese F 2017. Front Environ Sci 5:11,10.3389/fenvs.2017.00011
+BF2R2,BF2/BR2,BR2,R,TCDGGRTGNCCRAARAAYCA,421,Hajibabaei et al. 2019 Table 1; Leese et al. 2021,Elbrecht V & Leese F 2017. Front Environ Sci 5:11,10.3389/fenvs.2017.00011
+fwh1,fwhF1/fwhR1,fwhF1,F,YTCHACWAAYCAYAARGAYATYGG,178,Hajibabaei et al. 2019 Table 1,Vamos E et al. 2017. Metabarcoding and Metagenomics 1:e14625,10.3897/mbmg.1.14625
+fwh1,fwhF1/fwhR1,fwhR1,R,ARTCARTTWCCRAAHCCHCC,178,Hajibabaei et al. 2019 Table 1,Vamos E et al. 2017. Metabarcoding and Metagenomics 1:e14625,10.3897/mbmg.1.14625
+fwh2,fwhF2/fwhR2n,fwhF2,F,GGDACWGGWTGAACWGTWTAYCCHCC,205,Leese et al. 2021,Vamos E et al. 2017. Metabarcoding and Metagenomics 1:e14625,10.3897/mbmg.1.14625
+fwh2,fwhF2/fwhR2n,fwhR2n,R,GTRATWGCHCCDGCTARWACWGG,205,Leese et al. 2021,Vamos E et al. 2017. Metabarcoding and Metagenomics 1:e14625,10.3897/mbmg.1.14625
+EPTD,fwhF2/EPTDr2n,fwhF2,F,GGDACWGGWTGAACWGTWTAYCCHCC,142,Leese et al. 2021,Vamos E et al. 2017. Metabarcoding and Metagenomics 1:e14625,10.3897/mbmg.1.14625
+EPTD,fwhF2/EPTDr2n,EPTDr2n,R,CAAACAAATARDGGTATTCGDTY,142,Leese et al. 2021,Leese F et al. 2021. Environmental DNA 3:261-276,10.1002/edn3.177

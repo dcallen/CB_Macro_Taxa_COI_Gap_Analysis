@@ -1,0 +1,799 @@
+taxon_id,list_name,entry_type,in_mbss,in_srbc,mbss_name_original,srbc_name_original,srbc_occurrences,srbc_prop_samples,mbss_phylum,mbss_class,mbss_order,mbss_family,mbss_subfamily,mbss_tribe,mbss_genus,mbss_ffg,mbss_fam_tv,mbss_habit,mbss_tolval07,mbss_comment,mbss_year_added,mbss_not_for_bibi
+T0001,Ablabesmyia,standard,TRUE,FALSE,ABLABESMYIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Ablabesmyia,Predator,7,sp,8.1,,1995,FALSE
+T0002,Acentrella,standard,TRUE,TRUE,ACENTRELLA,Acentrella,798,0.2841880341880342,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Acentrella,Collector,5,"sw, cn",4.9,,1995,FALSE
+T0003,Acerpenna,standard,TRUE,TRUE,ACERPENNA,Acerpenna,227,0.08084045584045584,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Acerpenna,Collector,5,"sw, cn",2.6,,1995,FALSE
+T0004,Acilius,standard,TRUE,FALSE,ACILIUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Acilius,,5,,5.4,,2001,FALSE
+T0005,Acricotopus,standard,TRUE,FALSE,ACRICOTOPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Acricotopus,,7,,,"Added Jan 5,2021 by NWD",2020,FALSE
+T0006,Acroneuria,standard,TRUE,TRUE,ACRONEURIA,Acroneuria,1046,0.37250712250712253,Arthropoda,Insecta,Plecoptera,Perlidae,,Acroneuriini,Acroneuria,Predator,2,cn,2.5,,1995,FALSE
+T0007,Adicrophleps,standard,TRUE,TRUE,ADICROPHLEPS,Adicrophleps,3,0.0010683760683760685,Arthropoda,Insecta,Trichoptera,Brachycentridae,,,Adicrophleps,,1,cn,,"Added by ESF 2019, addition",2018,FALSE
+T0008,Aedes,standard,TRUE,FALSE,AEDES,,,,Arthropoda,Insecta,Diptera,Culicidae,,Culicini,Aedes,Filterer,8,sw,8,,1995,FALSE
+T0009,Aeshna,standard,TRUE,FALSE,AESHNA,,,,Arthropoda,Insecta,Odonata,Aeshnidae,,,Aeshna,Predator,3,cb,5,,2004,FALSE
+T0010,Aeshnidae,standard,TRUE,TRUE,AESHNIDAE,Aeshnidae,9,0.003205128205128205,Arthropoda,Insecta,Odonata,Aeshnidae,,,,Predator,3,cb,6.2,,1995,FALSE
+T0011,Agabetes,standard,TRUE,TRUE,AGABETES,Agabetes,1,3.5612535612535614e-4,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Agabetes,Predator,5,,5.4,,2000,FALSE
+T0012,Agabus,standard,TRUE,TRUE,AGABUS,Agabus,22,0.007834757834757835,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Agabus,Predator,5,"sw, dv",5.4,,1995,FALSE
+T0013,Agapetus,standard,TRUE,TRUE,AGAPETUS,Agapetus,59,0.02101139601139601,Arthropoda,Insecta,Trichoptera,Glossosomatidae,,,Agapetus,Scraper,1,cn,2,,1995,FALSE
+T0014,Agarodes,standard,TRUE,FALSE,AGARODES,,,,Arthropoda,Insecta,Trichoptera,Sericostomatidae,,,Agarodes,Shredder,3,sp,3,,2001,FALSE
+T0015,Agnetina,standard,TRUE,TRUE,AGNETINA,Agnetina,621,0.22115384615384615,Arthropoda,Insecta,Plecoptera,Perlidae,,,Agnetina,Predator,2,cn,2.2,,1997,FALSE
+T0016,Agraylea,standard,FALSE,TRUE,,Agraylea,3,0.0010683760683760685,,,,,,,,,,,,,,
+T0017,Alboglossiphonia,standard,TRUE,FALSE,ALBOGLOSSIPHONIA,,,,Annelida,Hirudinea,Rhynchobdellida,Glossiphoniidae,,,Alboglossiphonia,Predator,8,,6,,2001,FALSE
+T0018,Allocapnia,standard,TRUE,TRUE,ALLOCAPNIA,Allocapnia,108,0.038461538461538464,Arthropoda,Insecta,Plecoptera,Capniidae,,,Allocapnia,Shredder,2,cn,4.2,,1995,FALSE
+T0019,Allognosta,standard,TRUE,FALSE,ALLOGNOSTA,,,,Arthropoda,Insecta,Diptera,Stratiomyidae,,,Allognosta,Collector,4,"sp, bu",,"Howard County Addition, confirmed by Neal",2024,FALSE
+T0020,Alloperla,standard,TRUE,TRUE,ALLOPERLA,Alloperla,153,0.05448717948717949,Arthropoda,Insecta,Plecoptera,Chloroperlidae,,,Alloperla,Predator,1,cn,1.6,,1995,FALSE
+T0021,Alluaudomyia,standard,TRUE,FALSE,ALLUAUDOMYIA,,,,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Alluaudomyia,Predator,6,bu,3.6,,1997,FALSE
+T0022,Alotanypus,standard,TRUE,FALSE,ALOTANYPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Coelotanypodini,Alotanypus,,7,,6.6,,2001,FALSE
+T0023,Ameletidae,standard,TRUE,FALSE,AMELETIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Ameletidae,,,,,0,,2.6,,1996,FALSE
+T0024,Ameletus,standard,TRUE,TRUE,AMELETUS,Ameletus,131,0.04665242165242165,Arthropoda,Insecta,Ephemeroptera,Ameletidae,,,Ameletus,Collector,0,"sw, cb",2.6,,1995,FALSE
+T0025,Amnicola,standard,TRUE,TRUE,AMNICOLA,Amnicola,1,3.5612535612535614e-4,Mollusca,Gastropoda,Neotaenioglossa,Hydrobiidae,,,Amnicola,Scraper,8,cb,8,,1995,FALSE
+T0026,Amphiagrion,standard,FALSE,TRUE,,Amphiagrion,3,0.0010683760683760685,,,,,,,,,,,,,,
+T0027,Amphinemura,standard,TRUE,TRUE,AMPHINEMURA,Amphinemura,497,0.176994301994302,Arthropoda,Insecta,Plecoptera,Nemouridae,,,Amphinemura,Shredder,2,"sp, cn",3,,1995,FALSE
+T0028,Amphipoda,standard,TRUE,TRUE,AMPHIPODA,Amphipoda,3,0.0010683760683760685,Arthropoda,Malacostraca,Amphipoda,,,,,,,sp,6,,1995,FALSE
+T0029,Ampullaridae,standard,FALSE,TRUE,,Ampullaridae,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0030,Anabolia,standard,FALSE,TRUE,,Anabolia,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0031,Anacaena,standard,TRUE,TRUE,ANACAENA,Anacaena,1,3.5612535612535614e-4,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Anacaena,,5,bu,5,"Added March 2013 by MTK, addition",2013,FALSE
+T0032,Anafroptilum,standard,TRUE,FALSE,ANAFROPTILUM,,,,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Anafroptilum,Collector,5,"sw, cn",2.3,"Changed from Centroptilum, split",2015,FALSE
+T0033,Anax,standard,TRUE,FALSE,ANAX,,,,Arthropoda,Insecta,Odonata,Aeshnidae,,,Anax,Predator,3,,5,,2003,FALSE
+T0034,Anchytarsus,standard,TRUE,TRUE,ANCHYTARSUS,Anchytarsus,42,0.014957264957264958,Arthropoda,Insecta,Coleoptera,Ptilodactylidae,,,Anchytarsus,Shredder,4,cn,3.1,,1995,FALSE
+T0035,Ancylidae,standard,TRUE,TRUE,ANCYLIDAE,Ancylidae,220,0.07834757834757834,Mollusca,Gastropoda,Lymnaeida,Ancylidae,,,,Scraper,7,cb,7,,1995,FALSE
+T0036,Ancylinae,standard,TRUE,FALSE,ANCYLINAE,,,,Mollusca,Gastropoda,Lymnaeida,Ancylidae,Ancylinae,,,Scraper,7,cb,7,,2025,FALSE
+T0037,Ancyronyx,standard,TRUE,TRUE,ANCYRONYX,Ancyronyx,40,0.014245014245014245,Arthropoda,Insecta,Coleoptera,Elmidae,,,Ancyronyx,Scraper,5,"cn, sp",7.8,,1995,FALSE
+T0038,Anisocentropus,standard,TRUE,FALSE,ANISOCENTROPUS,,,,Arthropoda,Insecta,Trichoptera,Calamoceratidae,,,Anisocentropus,Shredder,3,sp,,,2004,FALSE
+T0039,Anopheles,standard,TRUE,FALSE,ANOPHELES,,,,Arthropoda,Insecta,Diptera,Culicidae,,,Anopheles,Collector,8,sw,,,2015,FALSE
+T0040,Anthopotamus,standard,TRUE,TRUE,ANTHOPOTAMUS,Anthopotamus,323,0.11502849002849003,Arthropoda,Insecta,Ephemeroptera,Potamanthidae,,,Anthopotamus,,4,,3,,1996,FALSE
+T0041,Antocha,standard,TRUE,TRUE,ANTOCHA,Antocha,1223,0.43554131054131057,Arthropoda,Insecta,Diptera,Limoniidae,,,Antocha,Collector,4,cn,8,,1995,FALSE
+T0042,Apatania,standard,TRUE,TRUE,APATANIA,Apatania,114,0.0405982905982906,Arthropoda,Insecta,Trichoptera,Apataniidae,Apataniinae,Apataniini,Apatania,Scraper,,"cn, cb, sp",,,2026,FALSE
+T0043,Apsectrotanypus,standard,TRUE,FALSE,APSECTROTANYPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Macropelopiini,Apsectrotanypus,Predator,7,"bu, sp",6.6,,1995,FALSE
+T0044,Aquarius,standard,TRUE,FALSE,AQUARIUS,,,,Arthropoda,Insecta,Hemiptera,Gerridae,,,Aquarius,,5,,,,2004,FALSE
+T0045,Argasidae,standard,FALSE,TRUE,,Argasidae,57,0.0202991452991453,,,,,,,,,,,,,,
+T0046,Argia,standard,TRUE,TRUE,ARGIA,Argia,368,0.13105413105413105,Arthropoda,Insecta,Odonata,Coenagrionidae,,,Argia,Predator,8,"cn, cb, sp",9.3,,1995,FALSE
+T0047,Arigomphus,standard,TRUE,TRUE,ARIGOMPHUS,Arigomphus,4,0.0014245014245014246,Arthropoda,Insecta,Odonata,Gomphidae,,,Arigomphus,Predator,5,bu,2.2,,1995,FALSE
+T0048,Asellidae,standard,TRUE,TRUE,ASELLIDAE,Asellidae,5,0.0017806267806267807,Arthropoda,Malacostraca,Isopoda,Asellidae,,,,,8,,3.3,,2001,FALSE
+T0049,Athericidae,standard,TRUE,FALSE,ATHERICIDAE,,,,Arthropoda,Insecta,Diptera,Athericidae,,,,,2,"sp, bu",2,,1995,FALSE
+T0050,Atherix,standard,TRUE,TRUE,ATHERIX,Atherix,578,0.20584045584045585,Arthropoda,Insecta,Diptera,Athericidae,,,Atherix,Predator,2,"sp, bu",2,,1995,FALSE
+T0051,Atrichopogon,standard,TRUE,TRUE,ATRICHOPOGON,Atrichopogon,2,7.122507122507123e-4,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Atrichopogon,Predator,6,,3.6,,2001,FALSE
+T0052,Attaneuria,standard,FALSE,TRUE,,Attaneuria,77,0.027421652421652423,,,,,,,,,,,,,,
+T0053,Attenella,standard,TRUE,TRUE,ATTENELLA,Attenella,3,0.0010683760683760685,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Attenella,Collector,2,,2.6,,2000,FALSE
+T0054,Baetidae,standard,TRUE,TRUE,BAETIDAE,Baetidae,16,0.005698005698005698,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,,Collector,5,"sw, cn",2.3,,1995,FALSE
+T0055,Baetis,standard,TRUE,TRUE,BAETIS,Baetis,1770,0.6303418803418803,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Baetis,Collector,5,"sw, cb, cn",3.9,,1995,FALSE
+T0056,Baetisca,standard,TRUE,TRUE,BAETISCA,Baetisca,12,0.004273504273504274,Arthropoda,Insecta,Ephemeroptera,Baetiscidae,,,Baetisca,Collector,4,sp,4,,1996,FALSE
+T0057,Baetiscidae,standard,TRUE,FALSE,BAETISCIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Baetiscidae,,,,,4,sp,4,,1996,FALSE
+T0058,Barbaetis,standard,TRUE,TRUE,BARBAETIS,Barbaetis,1,3.5612535612535614e-4,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Barbaetis,Collector,5,,2.3,,1996,FALSE
+T0059,Basiaeschna,standard,TRUE,TRUE,BASIAESCHNA,Basiaeschna,1,3.5612535612535614e-4,Arthropoda,Insecta,Odonata,Aeshnidae,,,Basiaeschna,Predator,3,"cb, sp, cn",6.2,,1995,FALSE
+T0060,Batracobdella,standard,TRUE,FALSE,BATRACOBDELLA,,,,Annelida,Hirudinea,Rhynchobdellida,Glossiphoniidae,,,Batracobdella,Predator,8,,6,Lumped with Placobdella in 2025,2002,FALSE
+T0061,Belostoma,standard,TRUE,TRUE,BELOSTOMA,Belostoma,5,0.0017806267806267807,Arthropoda,Insecta,Hemiptera,Belostomatidae,,,Belostoma,Predator,10,"cb, sw",10,,1995,FALSE
+T0062,Belostomatidae,standard,TRUE,FALSE,BELOSTOMATIDAE,,,,Arthropoda,Insecta,Hemiptera,Belostomatidae,,,,,10,,10,,1995,FALSE
+T0063,Benthalia,standard,TRUE,FALSE,BENTHALIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Benthalia,,7,,,"Charles County Addition, confirmed by Neal",2025,FALSE
+T0064,Berosus,standard,TRUE,TRUE,BEROSUS,Berosus,71,0.025284900284900286,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Berosus,Collector,5,"sw, dv, cb",4.1,,1995,FALSE
+T0065,Bethbilbeckia,standard,TRUE,FALSE,BETHBILBECKIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,,,Bethbilbeckia,,7,,,,2013,FALSE
+T0066,Bezzia,standard,TRUE,TRUE,BEZZIA,Bezzia,108,0.038461538461538464,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Bezzia,Predator,6,bu,3.3,,1995,FALSE
+T0067,Bezzia/Palpomyia,slash,TRUE,FALSE,BEZZIA/PALPOMYIA,,,,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Bezzia/Palpomyia,Predator,6,bu,,"Lumping, added by ESF",2018,FALSE
+T0068,Bezzia/Palpomyia/Probezzia,slash,TRUE,FALSE,BEZZIA/PALPOMYIA/PROBEZZIA,,,,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Bezzia/Palpomyia/Probezzia,Predator,6,bu,,,2021,FALSE
+T0069,Bithynia,standard,TRUE,FALSE,BITHYNIA,,,,Mollusca,Gastropoda,Neotaenioglossa,Bithyniidae,,,Bithynia,Scraper,8,cb,9,,1995,FALSE
+T0070,Bithyniidae,standard,TRUE,FALSE,BITHYNIIDAE,,,,Mollusca,Gastropoda,Mesogastropoda,Bithyniidae,,,,,8,,,,1995,FALSE
+T0071,Bittacomorpha,standard,TRUE,FALSE,BITTACOMORPHA,,,,Arthropoda,Insecta,Diptera,Ptychopteridae,,,Bittacomorpha,Collector,8,bu,4,,1997,FALSE
+T0072,Bivalvia,standard,TRUE,FALSE,BIVALVIA,,,,Mollusca,Bivalvia,,,,,,,,,,,2008,FALSE
+T0073,Blepharicera,standard,TRUE,TRUE,BLEPHARICERA,Blepharicera,12,0.004273504273504274,Arthropoda,Insecta,Diptera,Blephariceridae,,,Blepharicera,Scraper,0,cn,4,,1995,FALSE
+T0074,Blephariceridae,standard,TRUE,FALSE,BLEPHARICERIDAE,,,,Arthropoda,Insecta,Diptera,Blephariceridae,,,,,0,,0,,1995,FALSE
+T0075,Bolotoperla,standard,TRUE,TRUE,BOLOTOPERLA,Bolotoperla,1,3.5612535612535614e-4,Arthropoda,Insecta,Plecoptera,Taeniopterygidae,,,Bolotoperla,Shredder,2,"sp, cn",,"Added April 2014 by MTK, addition",2014,FALSE
+T0076,Boreonectes,standard,TRUE,FALSE,BOREONECTES,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Boreonectes,Predator,5,sw,5.4,"Split from Deronectes, not in DB as of 2023",2025,FALSE
+T0077,Boyeria,standard,TRUE,TRUE,BOYERIA,Boyeria,103,0.03668091168091168,Arthropoda,Insecta,Odonata,Aeshnidae,,,Boyeria,Predator,3,"cb, sp",6.3,,1995,FALSE
+T0078,Brachycentridae,standard,TRUE,FALSE,BRACHYCENTRIDAE,,,,Arthropoda,Insecta,Trichoptera,Brachycentridae,,,,Filterer,1,,2.3,,1997,FALSE
+T0079,Brachycentrus,standard,TRUE,TRUE,BRACHYCENTRUS,Brachycentrus,205,0.073005698005698,Arthropoda,Insecta,Trichoptera,Brachycentridae,,,Brachycentrus,Filterer,1,cn,2.3,,1995,FALSE
+T0080,Brachycercus,standard,FALSE,TRUE,,Brachycercus,6,0.002136752136752137,,,,,,,,,,,,,,
+T0081,Brachypremna,standard,TRUE,FALSE,BRACHYPREMNA,,,,Arthropoda,Insecta,Diptera,Tipulidae,Tipulinae,,Brachypremna,,4,bu,,,2026,FALSE
+T0082,Braconidae,standard,TRUE,FALSE,BRACONIDAE,,,,Arthropoda,Insecta,Hymenoptera,Braconidae,,,,,,,,,2001,FALSE
+T0083,Branchiobdellida,standard,TRUE,TRUE,BRANCHIOBDELLIDA,Branchiobdellida,17,0.006054131054131054,Annelida,Clitellata,Branchiobdellida,,,,,,,,,,2000,FALSE
+T0084,Branchiura,standard,TRUE,FALSE,BRANCHIURA,,,,Annelida,Clitellata,Tubificida,Naididae,,,Branchiura,,10,,8,,2004,FALSE
+T0085,Brillia,standard,TRUE,FALSE,BRILLIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Brillia,Shredder,7,"bu, sp",7.4,,1995,FALSE
+T0086,Brundiniella,standard,TRUE,FALSE,BRUNDINIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Macropelopiini,Brundiniella,Predator,7,"bu, sp",6.6,,2001,FALSE
+T0087,Bryophaenocladius,standard,TRUE,FALSE,BRYOPHAENOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Bryophaenocladius,Collector,7,sp,6,"Added Oct 2015 by MTK, addition",2015,FALSE
+T0088,Buenoa,standard,TRUE,FALSE,BUENOA,,,,Arthropoda,Insecta,Hemiptera,Notonectidae,,,Buenoa,,10,,5.6,,2001,FALSE
+T0089,Caecidotea,standard,TRUE,TRUE,CAECIDOTEA,Caecidotea,261,0.09294871794871795,Arthropoda,Malacostraca,Isopoda,Asellidae,,,Caecidotea,Collector,8,sp,2.6,,1995,FALSE
+T0090,Caenidae,standard,TRUE,FALSE,CAENIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Caenidae,,,,,7,,7,,1995,FALSE
+T0091,Caenis,standard,TRUE,TRUE,CAENIS,Caenis,721,0.2567663817663818,Arthropoda,Insecta,Ephemeroptera,Caenidae,,,Caenis,Collector,7,sp,2.1,,1995,FALSE
+T0092,Calamoceratidae,standard,TRUE,FALSE,CALAMOCERATIDAE,,,,Arthropoda,Insecta,Trichoptera,Calamoceratidae,,,,,3,,3,,2007,FALSE
+T0093,Callibaetis,standard,TRUE,FALSE,CALLIBAETIS,,,,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Callibaetis,Collector,5,"sw, cn",2.3,,1995,FALSE
+T0094,Calopterygidae,standard,TRUE,TRUE,CALOPTERYGIDAE,Calopterygidae,3,0.0010683760683760685,Arthropoda,Insecta,Odonata,Calopterygidae,,,,Predator,5,,6,,2010,FALSE
+T0095,Calopteryx,standard,TRUE,TRUE,CALOPTERYX,Calopteryx,15,0.005341880341880342,Arthropoda,Insecta,Odonata,Calopterygidae,,,Calopteryx,Predator,5,cb,8.3,,1995,FALSE
+T0096,Cambaridae,standard,TRUE,TRUE,CAMBARIDAE,Cambaridae,35,0.012464387464387465,Arthropoda,Malacostraca,Decapoda,Cambaridae,,,,Shredder,6,sp,2.8,,1995,FALSE
+T0097,Cambarus,standard,TRUE,TRUE,CAMBARUS,Cambarus,166,0.05911680911680912,Arthropoda,Malacostraca,Decapoda,Cambaridae,,,Cambarus,Collector,6,sp,0.4,,1995,FALSE
+T0098,Campeloma,standard,TRUE,FALSE,CAMPELOMA,,,,Mollusca,Gastropoda,Architaenioglossa,Viviparidae,,,Campeloma,Scraper,6,cb,6,,1995,FALSE
+T0099,Camptocladius,standard,TRUE,FALSE,CAMPTOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,Orthocladiini,Camptocladius,,7,,,,2025,FALSE
+T0100,Cantopelopia,standard,TRUE,FALSE,CANTOPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,,Cantopelopia,,7,,,"Added 6 Nov 06 by DB; no ecological data available, addition",2007,FALSE
+T0101,Capnia,standard,TRUE,FALSE,CAPNIA,,,,Arthropoda,Insecta,Plecoptera,Capniidae,,,Capnia,Shredder,2,"sp, cn",3.7,,1996,FALSE
+T0102,Capniidae,standard,TRUE,TRUE,CAPNIIDAE,Capniidae,39,0.013888888888888888,Arthropoda,Insecta,Plecoptera,Capniidae,,,,Shredder,2,"sp, cn",3.7,,1995,FALSE
+T0103,Cardiocladius,standard,TRUE,FALSE,CARDIOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Cardiocladius,Predator,7,"bu, cn",10,,1995,FALSE
+T0104,Celina,standard,TRUE,FALSE,CELINA,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Celina,Predator,5,"sw, dv",5,"Added 6 Nov 06 by DB, addition",2007,FALSE
+T0105,Centroptilum,standard,TRUE,TRUE,CENTROPTILUM,Centroptilum,75,0.026709401709401708,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Centroptilum,Collector,5,"sw, cn",2.3,"Split from Baetis, then split again to Anafroptilum in 2014",1995,FALSE
+T0106,Ceraclea,standard,TRUE,TRUE,CERACLEA,Ceraclea,50,0.017806267806267807,Arthropoda,Insecta,Trichoptera,Leptoceridae,,Athripsodini,Ceraclea,Collector,4,"sp, cb",4.1,,1995,FALSE
+T0107,Ceratocombus,standard,FALSE,TRUE,,Ceratocombus,1,3.5612535612535614e-4,,,,,,,,,,,,,,
+T0108,Ceratopogon,standard,TRUE,TRUE,CERATOPOGON,Ceratopogon,5,0.0017806267806267807,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Ceratopogon,Predator,6,"sp, bu",2.7,,1995,FALSE
+T0109,Ceratopogon/Culicoides/Stilobezzia,slash,TRUE,FALSE,CERATOPOGON/CULICOIDES/STILOBEZZIA,,,,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Ceratopogon/Culicoides/Stilobezzia,Predator,6,"sp, bu",,,2021,FALSE
+T0110,Ceratopogonidae,standard,TRUE,TRUE,CERATOPOGONIDAE,Ceratopogonidae,248,0.08831908831908832,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,,Predator,6,"sp, bu",3.6,,1995,FALSE
+T0111,Ceratopogoninae,standard,TRUE,FALSE,CERATOPOGONINAE,,,,Arthropoda,Insecta,Diptera,Ceratopogonidae,Ceratopogoninae,,,Predator,6,"sp, bu",3.6,,2022,FALSE
+T0112,Ceratopsyche,standard,TRUE,TRUE,CERATOPSYCHE,Ceratopsyche,1412,0.5028490028490028,Arthropoda,Insecta,Trichoptera,Hydropsychidae,,,Ceratopsyche,Collector,5,cn,,"Name change from Hydropsyche in 2009, then back to Hydropsyche in 2011",2009,FALSE
+T0113,Cernotina,standard,FALSE,TRUE,,Cernotina,5,0.0017806267806267807,,,,,,,,,,,,,,
+T0114,Chaetocladius,standard,TRUE,FALSE,CHAETOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Chaetocladius,Collector,7,sp,7,,1996,FALSE
+T0115,Chaetogaster,standard,TRUE,FALSE,CHAETOGASTER,,,,Annelida,Clitellata,Tubificida,Naididae,,,Chaetogaster,,10,,,,2003,FALSE
+T0116,Chaoboridae,standard,TRUE,FALSE,CHAOBORIDAE,,,,Arthropoda,Insecta,Diptera,Chaoboridae,,,,,,,,,2007,FALSE
+T0117,Chaoborus,standard,TRUE,FALSE,CHAOBORUS,,,,Arthropoda,Insecta,Diptera,Chaoboridae,,,Chaoborus,Predator,,"sp, sw",4,,1995,FALSE
+T0118,Chauliodes,standard,TRUE,FALSE,CHAULIODES,,,,Arthropoda,Insecta,Megaloptera,Corydalidae,,,Chauliodes,Predator,2,"cn, cb",1.4,,1997,FALSE
+T0119,Chelifera,standard,TRUE,TRUE,CHELIFERA,Chelifera,139,0.0495014245014245,Arthropoda,Insecta,Diptera,Empididae,,Hemerodromiini,Chelifera,Predator,6,"sp, bu",7.1,Name Change to Chelifera/Metachela in 2025,1995,FALSE
+T0120,Chelifera/Metachela,slash,TRUE,FALSE,CHELIFERA/METACHELA,,,,Arthropoda,Insecta,Diptera,Empididae,,Hemerodromiini,Chelifera/Metachela,Predator,6,"sp, bu",7.1,Name Change from Chelifera in 2025,2025,FALSE
+T0121,Chelipoda,standard,FALSE,TRUE,,Chelipoda,3,0.0010683760683760685,,,,,,,,,,,,,,
+T0122,Cheumatopsyche,standard,TRUE,TRUE,CHEUMATOPSYCHE,Cheumatopsyche,2256,0.8034188034188035,Arthropoda,Insecta,Trichoptera,Hydropsychidae,,,Cheumatopsyche,Filterer,5,cn,6.5,,1995,FALSE
+T0123,Chimarra,standard,TRUE,TRUE,CHIMARRA,Chimarra,1422,0.5064102564102564,Arthropoda,Insecta,Trichoptera,Philopotamidae,,,Chimarra,Filterer,3,cn,4.4,,1995,FALSE
+T0124,Chironomidae,standard,TRUE,TRUE,CHIRONOMIDAE,Chironomidae,2782,0.9907407407407407,Arthropoda,Insecta,Diptera,Chironomidae,,,,,7,,6.6,,1996,FALSE
+T0125,Chironominae,standard,TRUE,FALSE,CHIRONOMINAE,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,,,Collector,7,,6.6,,1995,FALSE
+T0126,Chironomini,standard,TRUE,FALSE,CHIRONOMINI,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,,,7,,5.9,,1997,FALSE
+T0127,Chironomus,standard,TRUE,FALSE,CHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Chironomus,Collector,7,bu,4.6,,1995,FALSE
+T0128,Chlaenius,standard,TRUE,FALSE,CHLAENIUS,,,,Arthropoda,Insecta,Coleoptera,Carabidae,,,Chlaenius,,4,,,,1995,FALSE
+T0129,Chloroperlidae,standard,TRUE,TRUE,CHLOROPERLIDAE,Chloroperlidae,111,0.03952991452991453,Arthropoda,Insecta,Plecoptera,Chloroperlidae,,,,Predator,1,cn,1.6,,1995,FALSE
+T0130,Choroterpes,standard,FALSE,TRUE,,Choroterpes,44,0.01566951566951567,,,,,,,,,,,,,,
+T0131,Chromagrion,standard,TRUE,TRUE,CHROMAGRION,Chromagrion,3,0.0010683760683760685,Arthropoda,Insecta,Odonata,Coenagrionidae,,,Chromagrion,Predator,8,cb,,"AA County Addition, confirmed by Neal",2024,FALSE
+T0132,Chrysogaster,standard,TRUE,FALSE,CHRYSOGASTER,,,,Arthropoda,Insecta,Diptera,Syrphidae,,,Chrysogaster,Collector,10,bu,,,2001,FALSE
+T0133,Chrysomelidae,standard,TRUE,FALSE,CHRYSOMELIDAE,,,,Arthropoda,Insecta,Coleoptera,Chrysomelidae,,,,Shredder,,cn,,,2007,FALSE
+T0134,Chrysops,standard,TRUE,TRUE,CHRYSOPS,Chrysops,15,0.005341880341880342,Arthropoda,Insecta,Diptera,Tabanidae,,,Chrysops,Predator,6,"sp, bu",2.9,,1995,FALSE
+T0135,Cingymula,standard,FALSE,TRUE,,Cingymula,4,0.0014245014245014246,,,,,,,,,,,,,,
+T0136,Cinygmula,standard,TRUE,TRUE,CINYGMULA,Cinygmula,435,0.15491452991452992,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Cinygmula,Scraper,3,cn,1.6,,1995,FALSE
+T0137,Cladocera,standard,TRUE,FALSE,CLADOCERA,,,,Arthropoda,Branchiopoda,Diplostraca,,,,,Filterer,8,,8,Do not use for BIBI calculations,1995,TRUE
+T0138,Cladopelma,standard,TRUE,FALSE,CLADOPELMA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Cladopelma,Collector,7,bu,6.6,,1995,FALSE
+T0139,Cladotanytarsus,standard,TRUE,FALSE,CLADOTANYTARSUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Cladotanytarsus,Filterer,7,,6.6,,1995,FALSE
+T0140,Climacia,standard,TRUE,TRUE,CLIMACIA,Climacia,1,3.5612535612535614e-4,Arthropoda,Insecta,Neuroptera,Sisyridae,,,Climacia,Predator,,cb,,,1995,FALSE
+T0141,Clinocera,standard,TRUE,TRUE,CLINOCERA,Clinocera,215,0.07656695156695156,Arthropoda,Insecta,Diptera,Empididae,,,Clinocera,Predator,6,cn,7.4,,1995,FALSE
+T0142,Clinotanypus,standard,TRUE,FALSE,CLINOTANYPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Coelotanypodini,Clinotanypus,Predator,7,bu,6.6,,1995,FALSE
+T0143,Clioperla,standard,TRUE,TRUE,CLIOPERLA,Clioperla,9,0.003205128205128205,Arthropoda,Insecta,Plecoptera,Perlodidae,,,Clioperla,Predator,2,cn,1.7,,1995,FALSE
+T0144,Cloeon,standard,TRUE,TRUE,CLOEON,Cloeon,17,0.006054131054131054,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Cloeon,Collector,5,"sw, cn",9,,2004,FALSE
+T0145,Cnephia,standard,TRUE,FALSE,CNEPHIA,,,,Arthropoda,Insecta,Diptera,Simuliidae,,Prosimuliini,Cnephia,Filterer,7,cn,3.2,,1997,FALSE
+T0146,Coenagrionidae,standard,TRUE,TRUE,COENAGRIONIDAE,Coenagrionidae,20,0.007122507122507123,Arthropoda,Insecta,Odonata,Coenagrionidae,,,,Predator,8,cb,9,,1995,FALSE
+T0147,Coleoptera,standard,TRUE,TRUE,COLEOPTERA,Coleoptera,1,3.5612535612535614e-4,Arthropoda,Insecta,Coleoptera,,,,,Predator,,,,,2023,FALSE
+T0148,Collembola,standard,TRUE,TRUE,COLLEMBOLA,Collembola,11,0.003917378917378918,Arthropoda,Collembola,Collembola,,,,,,,,6,,1995,FALSE
+T0149,Conchapelopia,standard,TRUE,FALSE,CONCHAPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Conchapelopia,Predator,7,sp,6.1,,1995,FALSE
+T0150,Constempellina,standard,TRUE,FALSE,CONSTEMPELLINA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Constempellina,Collector,7,,6.6,,2000,FALSE
+T0151,Copelatus,standard,TRUE,TRUE,COPELATUS,Copelatus,1,3.5612535612535614e-4,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Copelatus,Predator,5,sw,5,,2003,FALSE
+T0152,Copepoda,standard,TRUE,FALSE,COPEPODA,,,,Arthropoda,Crustacea,Copepoda,,,,,Collector,8,,8,Do not use for BIBI calculations,1995,TRUE
+T0153,Coptotomus,standard,TRUE,FALSE,COPTOTOMUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Coptotomus,Predator,5,"sw, dv, cb",9,,2004,FALSE
+T0154,Corbicula,standard,TRUE,TRUE,CORBICULA,Corbicula,16,0.005698005698005698,Mollusca,Bivalvia,Veneroida,Cyrenidae,,,Corbicula,Filterer,6,bu,6,,1995,FALSE
+T0155,Corbiculidae,standard,TRUE,TRUE,CORBICULIDAE,Corbiculidae,228,0.0811965811965812,Mollusca,Bivalvia,Veneroida,Corbiculidae,,,,Filterer,6,,6,,1995,FALSE
+T0156,Cordulegaster,standard,TRUE,TRUE,CORDULEGASTER,Cordulegaster,12,0.004273504273504274,Arthropoda,Insecta,Odonata,Cordulegastridae,,,Cordulegaster,Predator,3,bu,2.4,Name Change to Cordulegaster/Zoraena in 2025,1995,FALSE
+T0157,Cordulegaster/Zoraena,slash,TRUE,FALSE,CORDULEGASTER/ZORAENA,,,,Arthropoda,Insecta,Odonata,Cordulegastridae,,,Cordulegaster/Zoraena,Predator,3,bu,2.4,Name Change from Cordulegaster in 2025,2025,FALSE
+T0158,Cordulegastridae,standard,TRUE,FALSE,CORDULEGASTRIDAE,,,,Arthropoda,Insecta,Odonata,Cordulegastridae,,,,Predator,3,,3,Name Change to Cordulegaster/Zoraena in 2025,1995,FALSE
+T0159,Corduliidae,standard,TRUE,FALSE,CORDULIIDAE,,,,Arthropoda,Insecta,Odonata,Corduliidae,,,,Predator,3,"sp, cb",2,,1997,FALSE
+T0160,Corethrella,standard,TRUE,FALSE,CORETHRELLA,,,,Arthropoda,Insecta,Diptera,Corethrellidae,,,Corethrella,Predator,,sw,,,2023,FALSE
+T0161,Corixidae,standard,TRUE,TRUE,CORIXIDAE,Corixidae,4,0.0014245014245014246,Arthropoda,Insecta,Hemiptera,Corixidae,,,,Predator,5,sw,5.6,,1995,FALSE
+T0162,Corydalidae,standard,TRUE,TRUE,CORYDALIDAE,Corydalidae,3,0.0010683760683760685,Arthropoda,Insecta,Megaloptera,Corydalidae,,,,Predator,2,,1.4,,2000,FALSE
+T0163,Corydalus,standard,TRUE,TRUE,CORYDALUS,Corydalus,343,0.12215099715099716,Arthropoda,Insecta,Megaloptera,Corydalidae,,,Corydalus,Predator,2,"cn, cb",1.4,,1995,FALSE
+T0164,Corynoneura,standard,TRUE,FALSE,CORYNONEURA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Corynoneura,Collector,7,sp,4.1,,1995,FALSE
+T0165,Cosmopterigidae,standard,TRUE,FALSE,COSMOPTERIGIDAE,,,,Arthropoda,Insecta,Lepidoptera,Cosmopterigidae,,,,Shredder,6,,6,,1995,FALSE
+T0166,Crambidae,standard,TRUE,FALSE,CRAMBIDAE,,,,Arthropoda,Insecta,Lepidoptera,Crambidae,,,,Shredder,5,cb,,,2016,FALSE
+T0167,Crambus,standard,TRUE,FALSE,CRAMBUS,,,,Arthropoda,Insecta,Lepidoptera,Pyralidae,,,Crambus,,5,,5,,2001,FALSE
+T0168,Crangonyctidae,standard,TRUE,TRUE,CRANGONYCTIDAE,Crangonyctidae,5,0.0017806267806267807,Arthropoda,Malacostraca,Amphipoda,Crangonyctidae,,,,Collector,4,sp,6.5,,1995,FALSE
+T0169,Crangonyx,standard,TRUE,TRUE,CRANGONYX,Crangonyx,143,0.05092592592592592,Arthropoda,Malacostraca,Amphipoda,Crangonyctidae,,,Crangonyx,Collector,4,sp,6.7,,1995,FALSE
+T0170,Cricotopus,standard,TRUE,FALSE,CRICOTOPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Cricotopus,Shredder,7,"cn, bu",9.6,,1995,FALSE
+T0171,Cricotopus/Orthocladius,slash,TRUE,FALSE,CRICOTOPUS/ORTHOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Cricotopus/Orthocladius,Shredder,7,,7.7,,1995,FALSE
+T0172,Cryptochironomus,standard,TRUE,FALSE,CRYPTOCHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Cryptochironomus,Predator,7,"sp, bu",7.6,,1995,FALSE
+T0173,Cryptolabis,standard,TRUE,TRUE,CRYPTOLABIS,Cryptolabis,15,0.005341880341880342,Arthropoda,Insecta,Diptera,Limoniidae,,,Cryptolabis,,4,bu,4.8,,1995,FALSE
+T0174,Cryptotendipes,standard,TRUE,FALSE,CRYPTOTENDIPES,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Cryptotendipes,Collector,7,sp,6.6,,2000,FALSE
+T0175,Culex,standard,TRUE,FALSE,CULEX,,,,Arthropoda,Insecta,Diptera,Culicidae,,Culicini,Culex,Collector,8,sw,8,,2003,FALSE
+T0176,Culicidae,standard,TRUE,FALSE,CULICIDAE,,,,Arthropoda,Insecta,Diptera,Culicidae,,,,,8,,8,,2000,FALSE
+T0177,Culicoides,standard,TRUE,TRUE,CULICOIDES,Culicoides,2,7.122507122507123e-4,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Culicoides,Predator,6,bu,5.9,,1995,FALSE
+T0178,Culoptila,standard,FALSE,TRUE,,Culoptila,3,0.0010683760683760685,,,,,,,,,,,,,,
+T0179,Cultus,standard,TRUE,TRUE,CULTUS,Cultus,94,0.03347578347578348,Arthropoda,Insecta,Plecoptera,Perlodidae,,Diploperlini,Cultus,Predator,2,cn,2.2,,1995,FALSE
+T0180,Cura,standard,TRUE,FALSE,CURA,,,,Platyhelminthes,Turbellaria,Tricladida,Dugesiidae,,,Cura,Predator,6,sp,6.5,,1995,FALSE
+T0181,Curculionidae,standard,TRUE,FALSE,CURCULIONIDAE,,,,Arthropoda,Insecta,Coleoptera,Curculionidae,,,,Shredder,,cn,,,1996,FALSE
+T0182,Cybister,standard,TRUE,FALSE,CYBISTER,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Cybister,Predator,5,"sw, dv",5.4,,1997,FALSE
+T0183,Cymbiodyta,standard,TRUE,FALSE,CYMBIODYTA,,,,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Cymbiodyta,Collector,5,bu,4.1,,2001,FALSE
+T0184,Cyphon,standard,TRUE,FALSE,CYPHON,,,,Arthropoda,Insecta,Coleoptera,Scirtidae,,,Cyphon,Scraper,7,cb,7,,1995,FALSE
+T0185,Cyrnellus,standard,TRUE,TRUE,CYRNELLUS,Cyrnellus,25,0.008903133903133903,Arthropoda,Insecta,Trichoptera,Polycentropodidae,,,Cyrnellus,Collector,6,cn,7.4,"Added Sept 2010 by MTK, addition",2010,FALSE
+T0186,Dannella,standard,TRUE,TRUE,DANNELLA,Dannella,52,0.018518518518518517,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Dannella,Collector,2,"cn, sp",2,Name Change from Timpanoga in 2008,2008,FALSE
+T0187,Daphnia,standard,TRUE,FALSE,DAPHNIA,,,,Arthropoda,Malacostraca,Cladocera,Daphniidae,,,Daphnia,,,,,Do not use for BIBI calculations,1995,TRUE
+T0188,Daphniidae,standard,TRUE,FALSE,DAPHNIIDAE,,,,Arthropoda,Malacostraca,Cladocera,Daphniidae,,,,,,,,Do not use for BIBI calculations,1995,TRUE
+T0189,Dasyhelea,standard,TRUE,TRUE,DASYHELEA,Dasyhelea,18,0.00641025641025641,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Dasyhelea,Collector,6,sp,3.6,,2002,FALSE
+T0190,Demicryptochironomus,standard,TRUE,FALSE,DEMICRYPTOCHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Demicryptochironomus,Collector,7,bu,2,Addition,2005,FALSE
+T0191,Deronectes,standard,TRUE,FALSE,DERONECTES,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Deronectes,Predator,5,sw,5.4,"Split to Boreonectes, not in DB as of 2023",1995,FALSE
+T0192,Derovatellus,standard,TRUE,FALSE,DEROVATELLUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Derovatellus,Predator,5,"sw, dv",5.4,,1995,FALSE
+T0193,Diamesa,standard,TRUE,FALSE,DIAMESA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Diamesinae,Diamesini,Diamesa,Collector,7,sp,8.5,,1995,FALSE
+T0194,Diamesinae,standard,TRUE,FALSE,DIAMESINAE,,,,Arthropoda,Insecta,Diptera,Chironomidae,Diamesinae,Diamesini,,Collector,7,,7.1,,1995,FALSE
+T0195,Dibusa,standard,TRUE,TRUE,DIBUSA,Dibusa,8,0.002849002849002849,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,,Dibusa,Predator,4,cn,,"Added Sept 2009 by MTK, addition",2009,FALSE
+T0196,Dicranomyia,standard,TRUE,FALSE,DICRANOMYIA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Dicranomyia,Shredder,4,"bu, sp",3,split from Limonia,2024,FALSE
+T0197,Dicranomyia/Geranomyia,slash,TRUE,FALSE,DICRANOMYIA/GERANOMYIA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Dicranomyia/Geranomyia,Shredder,4,"bu, sp",3,Split from Limonia in 2025,2025,FALSE
+T0198,Dicranophragma,standard,TRUE,FALSE,DICRANOPHRAGMA,,,,Arthropoda,Insecta,Diptera,Limoniidae,Limnophilinae,,Dicranophragma,Predator,4,bu,,,2026,FALSE
+T0199,Dicranota,standard,TRUE,TRUE,DICRANOTA,Dicranota,409,0.14565527065527065,Arthropoda,Insecta,Diptera,Pediciidae,,,Dicranota,Predator,4,"sp, bu",1.1,,1995,FALSE
+T0200,Dicrotendipes,standard,TRUE,FALSE,DICROTENDIPES,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Dicrotendipes,Collector,7,bu,9,,1995,FALSE
+T0201,Didymops,standard,TRUE,FALSE,DIDYMOPS,,,,Arthropoda,Insecta,Odonata,Macromiidae,,,Didymops,Predator,,sp,,,2024,FALSE
+T0202,Dinetus,standard,FALSE,TRUE,,Dinetus,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0203,Dineutus,standard,TRUE,TRUE,DINEUTUS,Dineutus,75,0.026709401709401708,Arthropoda,Insecta,Coleoptera,Gyrinidae,,,Dineutus,Predator,4,"sw, dv",4,,1995,FALSE
+T0204,Diphetor,standard,TRUE,TRUE,DIPHETOR,Diphetor,194,0.06908831908831908,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Diphetor,Collector,5,"sw, cn",2.3,,1995,FALSE
+T0205,Diplectrona,standard,TRUE,TRUE,DIPLECTRONA,Diplectrona,353,0.1257122507122507,Arthropoda,Insecta,Trichoptera,Hydropsychidae,,,Diplectrona,Filterer,5,cn,2.7,,1995,FALSE
+T0206,Diplocladius,standard,TRUE,FALSE,DIPLOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Diplocladius,Collector,7,sp,5.9,,1995,FALSE
+T0207,Diploperla,standard,TRUE,TRUE,DIPLOPERLA,Diploperla,10,0.0035612535612535613,Arthropoda,Insecta,Plecoptera,Perlodidae,,Diploperlini,Diploperla,Predator,2,cn,2.2,,1995,FALSE
+T0208,Dipseudopsidae,standard,TRUE,FALSE,DIPSEUDOPSIDAE,,,,Arthropoda,Insecta,Trichoptera,Dipseudopsidae,,,,,5,,5,,1995,FALSE
+T0209,Diptera,standard,TRUE,TRUE,DIPTERA,Diptera,5,0.0017806267806267807,Arthropoda,Insecta,Diptera,,,,,,,,6,,1995,FALSE
+T0210,Diura,standard,FALSE,TRUE,,Diura,1,3.5612535612535614e-4,,,,,,,,,,,,,,
+T0211,Dixa,standard,TRUE,TRUE,DIXA,Dixa,7,0.002492877492877493,Arthropoda,Insecta,Diptera,Dixidae,,,Dixa,Predator,4,"sw, cb",5.8,,1995,FALSE
+T0212,Dixella,standard,TRUE,FALSE,DIXELLA,,,,Arthropoda,Insecta,Diptera,Dixidae,,,Dixella,Collector,4,,5.8,,2002,FALSE
+T0213,Dixidae,standard,TRUE,FALSE,DIXIDAE,,,,Arthropoda,Insecta,Diptera,Dixidae,,,,,4,,5.8,,2002,FALSE
+T0214,Djalmabatista,standard,TRUE,FALSE,DJALMABATISTA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Procladiini,Djalmabatista,Predator,7,sp,,,2025,FALSE
+T0215,Doithrix,standard,TRUE,FALSE,DOITHRIX,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Doithrix,,7,,,,2022,FALSE
+T0216,Dolichopeza,standard,TRUE,FALSE,DOLICHOPEZA,,,,Arthropoda,Insecta,Diptera,Tipulidae,,,Dolichopeza,Shredder,4,bu,,,2023,FALSE
+T0217,Dolichopodidae,standard,TRUE,TRUE,DOLICHOPODIDAE,Dolichopodidae,4,0.0014245014245014246,Arthropoda,Insecta,Diptera,Dolichopodidae,,,,Predator,4,"sp, bu",7.5,,1997,FALSE
+T0218,Dolophilodes,standard,TRUE,TRUE,DOLOPHILODES,Dolophilodes,744,0.26495726495726496,Arthropoda,Insecta,Trichoptera,Philopotamidae,,,Dolophilodes,Filterer,3,cn,1.7,,1995,FALSE
+T0219,Dreissenidae,standard,FALSE,TRUE,,Dreissenidae,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0220,Dromogomphus,standard,TRUE,TRUE,DROMOGOMPHUS,Dromogomphus,16,0.005698005698005698,Arthropoda,Insecta,Odonata,Gomphidae,,,Dromogomphus,Predator,5,bu,2.2,,1995,FALSE
+T0221,Drunella,standard,TRUE,TRUE,DRUNELLA,Drunella,548,0.19515669515669515,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Drunella,Scraper,2,"cn, sp",1.9,,1995,FALSE
+T0222,Dryopidae,standard,TRUE,FALSE,DRYOPIDAE,,,,Arthropoda,Insecta,Coleoptera,Dryopidae,,,,,5,,5,,1995,FALSE
+T0223,Dubiraphia,standard,TRUE,TRUE,DUBIRAPHIA,Dubiraphia,248,0.08831908831908832,Arthropoda,Insecta,Coleoptera,Elmidae,,,Dubiraphia,Scraper,5,"cn, cb",5.7,,1995,FALSE
+T0224,Dugesidae,standard,FALSE,TRUE,,Dugesidae,1,3.5612535612535614e-4,,,,,,,,,,,,,,
+T0225,Dugesiidae,standard,TRUE,TRUE,DUGESIIDAE,Dugesiidae,15,0.005341880341880342,Platyhelminthes,Turbellaria,Tricladida,Dugesiidae,,,,Predator,6,sp,,"Added 6 Nov 07 DB; no ecological data, split from Planaridae",2007,FALSE
+T0226,Dytiscidae,standard,TRUE,TRUE,DYTISCIDAE,Dytiscidae,6,0.002136752136752137,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,,Predator,5,"sw, dv",5.4,,1995,FALSE
+T0227,Dytiscus,standard,TRUE,FALSE,DYTISCUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Dytiscus,Predator,5,"sw, dv",5,,2011,FALSE
+T0228,Eccoptura,standard,TRUE,TRUE,ECCOPTURA,Eccoptura,30,0.010683760683760684,Arthropoda,Insecta,Plecoptera,Perlidae,,Acroneuriini,Eccoptura,Predator,2,cn,0.6,,1995,FALSE
+T0229,Ectopria,standard,TRUE,TRUE,ECTOPRIA,Ectopria,145,0.05163817663817664,Arthropoda,Insecta,Coleoptera,Psephenidae,,,Ectopria,Scraper,4,cn,2.2,,1995,FALSE
+T0230,Einfeldia,standard,TRUE,FALSE,EINFELDIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Einfeldia,Collector,7,,6.6,,2000,FALSE
+T0231,Ellipteroides,standard,TRUE,FALSE,ELLIPTEROIDES,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Ellipteroides,Collector,4,bu,,,2024,FALSE
+T0232,Elmidae,standard,TRUE,TRUE,ELMIDAE,Elmidae,6,0.002136752136752137,Arthropoda,Insecta,Coleoptera,Elmidae,,,,Collector,5,cn,4.8,,1995,FALSE
+T0233,Eloeophila,standard,TRUE,FALSE,ELOEOPHILA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Eloeophila,Predator,4,bu,,,2023,FALSE
+T0234,Empididae,standard,TRUE,TRUE,EMPIDIDAE,Empididae,20,0.007122507122507123,Arthropoda,Insecta,Diptera,Empididae,,,,Predator,6,"sp, bu",7.5,,1995,FALSE
+T0235,Empididae genus A,informal,TRUE,FALSE,EMPIDIDAE GENUS A,,,,Arthropoda,Insecta,Diptera,Empididae,,,Empididae Genus A,Predator,6,,,,2025,FALSE
+T0236,Enallagma,standard,TRUE,TRUE,ENALLAGMA,Enallagma,26,0.009259259259259259,Arthropoda,Insecta,Odonata,Coenagrionidae,,,Enallagma,Predator,8,cb,9,,1995,FALSE
+T0237,Enchytraeidae,standard,TRUE,FALSE,ENCHYTRAEIDAE,,,,Annelida,Clitellata,Haplotaxida,Enchytraeidae,,,,Collector,10,bu,9.1,,1995,FALSE
+T0238,Endochironomus,standard,TRUE,FALSE,ENDOCHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Endochironomus,Shredder,7,cn,6.2,,1995,FALSE
+T0239,Endotribelos,standard,TRUE,FALSE,ENDOTRIBELOS,,,,Arthropoda,Insecta,Diptera,Chironomidae,,Chironomini,Endotribelos,Collector,7,"bu, cn",6,"Added Oct 2014 by MTK, addition",2014,FALSE
+T0240,Enochrus,standard,TRUE,TRUE,ENOCHRUS,Enochrus,1,3.5612535612535614e-4,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Enochrus,Collector,5,"bu, sp",4.1,,1997,FALSE
+T0241,Entomobryidae,standard,TRUE,FALSE,ENTOMOBRYIDAE,,,,Arthropoda,Collembola,Collembola,Entomobryidae,,,,Collector,,,,,2024,FALSE
+T0242,Epeorus,standard,TRUE,TRUE,EPEORUS,Epeorus,1036,0.36894586894586895,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Epeorus,Scraper,3,cn,1.7,,1995,FALSE
+T0243,Ephemera,standard,TRUE,TRUE,EPHEMERA,Ephemera,345,0.12286324786324786,Arthropoda,Insecta,Ephemeroptera,Ephemeridae,,,Ephemera,Collector,4,bu,3,,1995,FALSE
+T0244,Ephemerella,standard,TRUE,TRUE,EPHEMERELLA,Ephemerella,1432,0.50997150997151,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Ephemerella,Collector,2,"cn, sw",2.3,,1995,FALSE
+T0245,Ephemerellidae,standard,TRUE,TRUE,EPHEMERELLIDAE,Ephemerellidae,56,0.019943019943019943,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,,,2,"cn, sp, sw",2.6,,1995,FALSE
+T0246,Ephemeridae,standard,TRUE,FALSE,EPHEMERIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Ephemeridae,,,,,4,,,,2008,FALSE
+T0247,Ephemeroptera,standard,TRUE,FALSE,EPHEMEROPTERA,,,,Arthropoda,Insecta,Ephemeroptera,,,,,Collector,,,2.9,,1995,FALSE
+T0248,Ephoron,standard,FALSE,TRUE,,Ephoron,98,0.0349002849002849,,,,,,,,,,,,,,
+T0249,Ephydridae,standard,TRUE,TRUE,EPHYDRIDAE,Ephydridae,4,0.0014245014245014246,Arthropoda,Insecta,Diptera,Ephydridae,,,,Collector,7,"bu, sp",,,2000,FALSE
+T0250,Epiaeschna,standard,TRUE,FALSE,EPIAESCHNA,,,,Arthropoda,Insecta,Odonata,Aeshnidae,,,Epiaeschna,Predator,3,"cb, cn",3,"Added 7 Oct 2008 MTK, addition",2008,FALSE
+T0251,Epiphragma,standard,TRUE,FALSE,EPIPHRAGMA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Epiphragma,,4,,,,2024,FALSE
+T0252,Epitheca,standard,TRUE,TRUE,EPITHECA,Epitheca,2,7.122507122507123e-4,Arthropoda,Insecta,Odonata,Corduliidae,,,Epitheca,Predator,3,,4,,2007,FALSE
+T0253,Epoicocladius,standard,TRUE,FALSE,EPOICOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Epoicocladius,Collector,7,bu,7,"Added 7 Oct 2008 MTK, addition",2008,FALSE
+T0254,Erioptera,standard,TRUE,TRUE,ERIOPTERA,Erioptera,1,3.5612535612535614e-4,Arthropoda,Insecta,Diptera,Limoniidae,,,Erioptera,Collector,4,bu,4.8,,1996,FALSE
+T0255,Erpetogomphus,standard,TRUE,FALSE,ERPETOGOMPHUS,,,,Arthropoda,Insecta,Odonata,Gomphidae,,,Erpetogomphus,Predator,5,bu,2.2,,1995,FALSE
+T0256,Erpobdella,standard,TRUE,TRUE,ERPOBDELLA,Erpobdella,3,0.0010683760683760685,Annelida,Hirudinea,Rhynchobdellida,Erpobdellidae,,,Erpobdella,Predator,10,,,"Added August 2017 by ESF, addition",2017,FALSE
+T0257,Erpobdellidae,standard,TRUE,FALSE,ERPOBDELLIDAE,,,,Annelida,Hirudinea,Arhynchobdellida,Erpobdellidae,,,,Predator,10,sp,10,,2017,FALSE
+T0258,Erythemis,standard,TRUE,FALSE,ERYTHEMIS,,,,Arthropoda,Insecta,Odonata,Libellulidae,,,Erythemis,Predator,9,sp,7,,2002,FALSE
+T0259,Eubrianax,standard,FALSE,TRUE,,Eubrianax,1,3.5612535612535614e-4,,,,,,,,,,,,,,
+T0260,Eukiefferiella,standard,TRUE,FALSE,EUKIEFFERIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Eukiefferiella,Collector,7,sp,6.1,,1995,FALSE
+T0261,Eurylophella,standard,TRUE,TRUE,EURYLOPHELLA,Eurylophella,485,0.1727207977207977,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Eurylophella,Scraper,2,"cn, sp",4.5,,1995,FALSE
+T0262,Fallceon,standard,TRUE,FALSE,FALLCEON,,,,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Fallceon,,5,,2.3,Addition,2002,FALSE
+T0263,Faxonius,standard,TRUE,TRUE,FAXONIUS,Faxonius,26,0.009259259259259259,Arthropoda,Malacostraca,Decapoda,Cambaridae,,,Faxonius,Shredder,6,sp,2.8,Name Change from Orconectes in 2020,2018,FALSE
+T0264,Ferrissia,standard,TRUE,TRUE,FERRISSIA,Ferrissia,10,0.0035612535612535613,Mollusca,Gastropoda,Lymnaeida,Ancylidae,,,Ferrissia,Scraper,7,cb,7,,1995,FALSE
+T0265,Forcipomyia,standard,FALSE,TRUE,,Forcipomyia,5,0.0017806267806267807,,,,,,,,,,,,,,
+T0266,Fossaria,standard,TRUE,FALSE,FOSSARIA,,,,Mollusca,Gastropoda,Lymnaeida,Lymnaeidae,,,Fossaria,Scraper,6,cb,6.9,,1995,FALSE
+T0267,Frenesia,standard,TRUE,FALSE,FRENESIA,,,,Arthropoda,Insecta,Trichoptera,Limnephilidae,,,Frenesia,Shredder,4,sp,,,2024,FALSE
+T0268,Gammaridae,standard,TRUE,TRUE,GAMMARIDAE,Gammaridae,8,0.002849002849002849,Arthropoda,Malacostraca,Amphipoda,Gammaridae,,,,,6,,6,,2009,FALSE
+T0269,Gammarus,standard,TRUE,TRUE,GAMMARUS,Gammarus,769,0.27386039886039887,Arthropoda,Malacostraca,Amphipoda,Gammaridae,,,Gammarus,Shredder,6,sp,6.7,,1995,FALSE
+T0270,Gastropoda,standard,TRUE,TRUE,GASTROPODA,Gastropoda,2,7.122507122507123e-4,Mollusca,Gastropoda,,,,,,,,,,,2002,FALSE
+T0271,Georthocladius,standard,TRUE,FALSE,GEORTHOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Georthocladius,,7,sp,,,2003,FALSE
+T0272,Geranomyia,standard,TRUE,FALSE,GERANOMYIA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Geranomyia,Shredder,4,"bu, sp",3,split from Limonia,2024,FALSE
+T0273,Gerridae,standard,TRUE,TRUE,GERRIDAE,Gerridae,3,0.0010683760683760685,Arthropoda,Insecta,Hemiptera,Gerridae,,,,,5,,,,2004,FALSE
+T0274,Gerris,standard,TRUE,FALSE,GERRIS,,,,Arthropoda,Insecta,Hemiptera,Gerridae,,,Gerris,Predator,5,sk,6,,1997,FALSE
+T0275,Girardia,standard,TRUE,FALSE,GIRARDIA,,,,Platyhelminthes,Turbellaria,Tricladida,Dugesiidae,,,Girardia,Predator,6,sp,9.3,Change to Girardia from Dugesia per EF's memo in 2007,2007,FALSE
+T0276,Glossiphoniidae,standard,TRUE,FALSE,GLOSSIPHONIIDAE,,,,Annelida,Hirudinea,Rhynchobdellida,Glossiphoniidae,,,,Predator,8,sp,6,,2000,FALSE
+T0277,Glossosoma,standard,TRUE,TRUE,GLOSSOSOMA,Glossosoma,166,0.05911680911680912,Arthropoda,Insecta,Trichoptera,Glossosomatidae,,Glossosomatini,Glossosoma,Scraper,1,cn,0,,1995,FALSE
+T0278,Glossosomatidae,standard,TRUE,TRUE,GLOSSOSOMATIDAE,Glossosomatidae,11,0.003917378917378918,Arthropoda,Insecta,Trichoptera,Glossosomatidae,,,,Scraper,1,cn,1,,1995,FALSE
+T0279,Glyptotendipes,standard,TRUE,FALSE,GLYPTOTENDIPES,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Glyptotendipes,Filterer,7,"bu, cn",6.6,,1995,FALSE
+T0280,Goera,standard,TRUE,TRUE,GOERA,Goera,7,0.002492877492877493,Arthropoda,Insecta,Trichoptera,Goeridae,,,Goera,Scraper,4,cn,3.4,,1996,FALSE
+T0281,Goeridae,standard,TRUE,FALSE,GOERIDAE,,,,Arthropoda,Insecta,Trichoptera,Goeridae,,,,Scraper,4,cn,,,1996,FALSE
+T0282,Gomphidae,standard,TRUE,TRUE,GOMPHIDAE,Gomphidae,197,0.07015669515669516,Arthropoda,Insecta,Odonata,Gomphidae,,,,Predator,5,bu,2.2,,1995,FALSE
+T0283,Gomphurus,standard,TRUE,TRUE,GOMPHURUS,Gomphurus,1,3.5612535612535614e-4,Arthropoda,Insecta,Odonata,Gomphidae,,,Gomphurus,Predator,5,bu,2.2,,2023,FALSE
+T0284,Gomphus,standard,TRUE,TRUE,GOMPHUS,Gomphus,17,0.006054131054131054,Arthropoda,Insecta,Odonata,Gomphidae,,,Gomphus,Predator,5,bu,2.2,,1995,FALSE
+T0285,Gonielmis,standard,FALSE,TRUE,,Gonielmis,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0286,Goniobasis,standard,TRUE,FALSE,GONIOBASIS,,,,Mollusca,Gastropoda,Neotaenioglossa,Pleuroceridae,,,Goniobasis,Scraper,6,cb,10,Name Change to Pleurocera in 2017,2007,FALSE
+T0287,Gonomyia,standard,FALSE,TRUE,,Gonomyia,3,0.0010683760683760685,,,,,,,,,,,,,,
+T0288,Gonomyia/Idiocera/Ellipteroides,slash,TRUE,FALSE,GONOMYIA/IDIOCERA/ELLIPTEROIDES,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Gonomyia/Idiocera/Ellipteroides,Collector,4,"sp, bu",,"AA County Addition, confirmed by Neal",2024,FALSE
+T0289,Gordiidae,standard,TRUE,FALSE,GORDIIDAE,,,,Nematomorpha,Gordioidea,Gordioidea,Gordiidae,,,,Predator,,,6.8,,2000,FALSE
+T0290,Greniera,standard,TRUE,FALSE,GRENIERA,,,,Arthropoda,Insecta,Diptera,Simuliidae,,Prosimuliini,Greniera,Filterer,7,,3.2,,2001,FALSE
+T0291,Guttipelopia,standard,TRUE,FALSE,GUTTIPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Guttipelopia,Predator,7,,6.6,,2001,FALSE
+T0292,Gymnometriocnemus,standard,TRUE,FALSE,GYMNOMETRIOCNEMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,,,Gymnometriocnemus,Collector,7,sp,7,"Added May 2014 by MTK, addition",2014,FALSE
+T0293,Gyraulus,standard,TRUE,FALSE,GYRAULUS,,,,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,Gyraulus,Scraper,7,cb,7.6,,1995,FALSE
+T0294,Gyrinidae,standard,TRUE,FALSE,GYRINIDAE,,,,Arthropoda,Insecta,Coleoptera,Gyrinidae,,,,Predator,4,,4,,2010,FALSE
+T0295,Gyrinus,standard,TRUE,TRUE,GYRINUS,Gyrinus,2,7.122507122507123e-4,Arthropoda,Insecta,Coleoptera,Gyrinidae,,,Gyrinus,Predator,4,"sw, dv",4,,1997,FALSE
+T0296,Habrophlebia,standard,TRUE,TRUE,HABROPHLEBIA,Habrophlebia,19,0.006766381766381766,Arthropoda,Insecta,Ephemeroptera,Leptophlebiidae,,,Habrophlebia,Collector,3,"sw, cn, sp",1.7,,1995,FALSE
+T0297,Habrophlebiodes,standard,TRUE,TRUE,HABROPHLEBIODES,Habrophlebiodes,70,0.02492877492877493,Arthropoda,Insecta,Ephemeroptera,Leptophlebiidae,,,Habrophlebiodes,Scraper,3,,,"Added by ESF 2019, addition",2018,FALSE
+T0298,Hagenius,standard,TRUE,TRUE,HAGENIUS,Hagenius,1,3.5612535612535614e-4,Arthropoda,Insecta,Odonata,Gomphidae,,,Hagenius,Predator,5,sp,2.2,,1997,FALSE
+T0299,Haliplidae,standard,TRUE,FALSE,HALIPLIDAE,,,,Arthropoda,Insecta,Coleoptera,Haliplidae,,,,,5,,5,,1995,FALSE
+T0300,Haliplus,standard,TRUE,TRUE,HALIPLUS,Haliplus,1,3.5612535612535614e-4,Arthropoda,Insecta,Coleoptera,Haliplidae,,,Haliplus,Shredder,5,cb,9,,1995,FALSE
+T0301,Haploperla,standard,TRUE,TRUE,HAPLOPERLA,Haploperla,190,0.06766381766381767,Arthropoda,Insecta,Plecoptera,Chloroperlidae,,,Haploperla,Predator,1,cn,1.6,,1995,FALSE
+T0302,Haplotaxidae,standard,TRUE,FALSE,HAPLOTAXIDAE,,,,Annelida,Clitellata,Haplotaxida,Haplotaxidae,,,,,,,,,2004,FALSE
+T0303,Heleniella,standard,TRUE,FALSE,HELENIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Heleniella,Predator,7,sp,0.9,,1995,FALSE
+T0304,Helichus,standard,TRUE,TRUE,HELICHUS,Helichus,32,0.011396011396011397,Arthropoda,Insecta,Coleoptera,Dryopidae,,,Helichus,Scraper,5,cn,6.4,,1995,FALSE
+T0305,Helicopsyche,standard,TRUE,TRUE,HELICOPSYCHE,Helicopsyche,151,0.053774928774928774,Arthropoda,Insecta,Trichoptera,Helicopsychidae,,,Helicopsyche,Scraper,3,cn,,,2003,FALSE
+T0306,Helicopsychidae,standard,TRUE,FALSE,HELICOPSYCHIDAE,,,,Arthropoda,Insecta,Trichoptera,Helicopsychidae,,,,,3,,,,2003,FALSE
+T0307,Helisoma,standard,TRUE,FALSE,HELISOMA,,,,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,Helisoma,Scraper,7,cb,7.6,,1995,FALSE
+T0308,Helius,standard,TRUE,TRUE,HELIUS,Helius,1,3.5612535612535614e-4,Arthropoda,Insecta,Diptera,Limoniidae,,,Helius,Predator,4,"sp, bu",3.6,,1995,FALSE
+T0309,Helobdella,standard,TRUE,FALSE,HELOBDELLA,,,,Annelida,Hirudinea,Rhynchobdellida,Glossiphoniidae,,,Helobdella,Predator,8,sp,6,,1997,FALSE
+T0310,Helochares,standard,TRUE,TRUE,HELOCHARES,Helochares,1,3.5612535612535614e-4,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Helochares,,5,,,,2004,FALSE
+T0311,Helocombus,standard,TRUE,FALSE,HELOCOMBUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Helocombus,,5,,4.1,,2001,FALSE
+T0312,Helocordulia,standard,TRUE,FALSE,HELOCORDULIA,,,,Arthropoda,Insecta,Odonata,Corduliidae,,,Helocordulia,Predator,3,,,,2003,FALSE
+T0313,Helophoridae,standard,TRUE,FALSE,HELOPHORIDAE,,,,Arthropoda,Insecta,Coleoptera,Helophoridae,,,,Shredder,,cn,,,2000,FALSE
+T0314,Helophorus,standard,TRUE,FALSE,HELOPHORUS,,,,Arthropoda,Insecta,Coleoptera,Helophoridae,,,Helophorus,Shredder,,,4.1,,2000,FALSE
+T0315,Helopicus,standard,TRUE,TRUE,HELOPICUS,Helopicus,12,0.004273504273504274,Arthropoda,Insecta,Plecoptera,Perlodidae,,,Helopicus,Predator,2,,,,2004,FALSE
+T0316,Hemerodromia,standard,TRUE,TRUE,HEMERODROMIA,Hemerodromia,809,0.2881054131054131,Arthropoda,Insecta,Diptera,Empididae,,Hemerodromiini,Hemerodromia,Predator,6,"sp, bu",7.9,,1995,FALSE
+T0317,Heptagenia,standard,TRUE,TRUE,HEPTAGENIA,Heptagenia,140,0.04985754985754986,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Heptagenia,Scraper,3,"cn, sw",2.6,,1995,FALSE
+T0318,Heptageniidae,standard,TRUE,TRUE,HEPTAGENIIDAE,Heptageniidae,106,0.03774928774928775,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,,Scraper,3,cn,2.6,,1995,FALSE
+T0319,Hesperocorixa,standard,TRUE,FALSE,HESPEROCORIXA,,,,Arthropoda,Insecta,Hemiptera,Corixidae,,,Hesperocorixa,Piercer,5,sw,5.6,,2001,FALSE
+T0320,Hetaerina,standard,FALSE,TRUE,,Hetaerina,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0321,Heterlimnius,standard,TRUE,FALSE,HETERLIMNIUS,,,,Arthropoda,Insecta,Coleoptera,Elmidae,,,Heterlimnius,Scraper,5,cn,5.4,name change from Optioservus as of 2024,2024,FALSE
+T0322,Heterocloeon,standard,TRUE,TRUE,HETEROCLOEON,Heterocloeon,104,0.037037037037037035,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Heterocloeon,Scraper,5,"sw, cn",5,Split from Baetis and Acentrella in 2008,2008,FALSE
+T0323,Heterocoleon,standard,FALSE,TRUE,,Heterocoleon,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0324,Heteroplectron,standard,TRUE,FALSE,HETEROPLECTRON,,,,Arthropoda,Insecta,Trichoptera,Calamoceratidae,,,Heteroplectron,Shredder,3,sp,3,,1995,FALSE
+T0325,Heterosternuta,standard,TRUE,FALSE,HETEROSTERNUTA,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,Hydroporinae,Hydroporini,Heterosternuta,Predator,5,"sw, dv, cb",,,2026,FALSE
+T0326,Heterotanytarsus,standard,TRUE,FALSE,HETEROTANYTARSUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,,,Heterotanytarsus,,7,,,"Added April 2013 by MTK, addition",2013,FALSE
+T0327,Heterotrissocladius,standard,TRUE,FALSE,HETEROTRISSOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Heterotrissocladius,Collector,7,"sp, bu",2,,1995,FALSE
+T0328,Hexagenia,standard,TRUE,TRUE,HEXAGENIA,Hexagenia,52,0.018518518518518517,Arthropoda,Insecta,Ephemeroptera,Ephemeridae,,,Hexagenia,Collector,4,bu,6,,1996,FALSE
+T0329,Hexatoma,standard,TRUE,TRUE,HEXATOMA,Hexatoma,685,0.24394586894586895,Arthropoda,Insecta,Diptera,Limoniidae,,,Hexatoma,Predator,4,"bu, sp",1.5,,1995,FALSE
+T0330,Hirudinea,standard,TRUE,TRUE,HIRUDINEA,Hirudinea,108,0.038461538461538464,Annelida,Hirudinea,,,,,,Predator,8,sp,,,1995,FALSE
+T0331,Homoplectra,standard,TRUE,TRUE,HOMOPLECTRA,Homoplectra,2,7.122507122507123e-4,Arthropoda,Insecta,Trichoptera,Hydropsychidae,,,Homoplectra,Filterer,5,cn,5.7,,1995,FALSE
+T0332,Hoperius,standard,TRUE,FALSE,HOPERIUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,Colymbetinae,Colymbetini,Hoperius,Predator,5,"sw, dv, cb",,,2026,FALSE
+T0333,Hyalella,standard,TRUE,TRUE,HYALELLA,Hyalella,12,0.004273504273504274,Arthropoda,Malacostraca,Amphipoda,Hyalellidae,,,Hyalella,Shredder,8,sp,4.2,,1995,FALSE
+T0334,Hyalellidae,standard,TRUE,FALSE,HYALELLIDAE,,,,Arthropoda,Malacostraca,Amphipoda,Hyalellidae,,,,Shredder,8,,8,,1995,FALSE
+T0335,Hybomitra,standard,TRUE,FALSE,HYBOMITRA,,,,Arthropoda,Insecta,Diptera,Tabanidae,,Tabanini,Hybomitra,Predator,6,"sp, bu",,,2026,FALSE
+T0336,Hydaticus,standard,TRUE,FALSE,HYDATICUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Hydaticus,Predator,5,sw,5,,2003,FALSE
+T0337,Hydatophylax,standard,TRUE,TRUE,HYDATOPHYLAX,Hydatophylax,8,0.002849002849002849,Arthropoda,Insecta,Trichoptera,Limnephilidae,,Stenophylacini,Hydatophylax,Shredder,4,"sp, cb",3.4,,1995,FALSE
+T0338,Hydracarina,standard,FALSE,TRUE,,Hydracarina,612,0.21794871794871795,,,,,,,,,,,,,,
+T0339,Hydraena,standard,FALSE,TRUE,,Hydraena,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0340,Hydrobaenus,standard,TRUE,FALSE,HYDROBAENUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Hydrobaenus,Scraper,7,sp,7.2,,1995,FALSE
+T0341,Hydrobia,standard,TRUE,FALSE,HYDROBIA,,,,Mollusca,Gastropoda,Neotaenioglossa,Hydrobiidae,,,Hydrobia,Scraper,8,cb,8,,1995,FALSE
+T0342,Hydrobiidae,standard,TRUE,TRUE,HYDROBIIDAE,Hydrobiidae,17,0.006054131054131054,Mollusca,Gastropoda,Mesogastropoda,Hydrobiidae,,,,Scraper,8,cb,8,,1995,FALSE
+T0343,Hydrobius,standard,TRUE,TRUE,HYDROBIUS,Hydrobius,3,0.0010683760683760685,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Hydrobius,Collector,5,"cb, cn, sp",4.1,,1995,FALSE
+T0344,Hydrocanthus,standard,TRUE,FALSE,HYDROCANTHUS,,,,Arthropoda,Insecta,Coleoptera,Noteridae,,,Hydrocanthus,,,cb,7,,2004,FALSE
+T0345,Hydrochara,standard,TRUE,FALSE,HYDROCHARA,,,,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Hydrochara,,5,,4.1,,2000,FALSE
+T0346,Hydrochidae,standard,TRUE,FALSE,HYDROCHIDAE,,,,Arthropoda,Insecta,Coleoptera,Hydrochidae,,,,,5,,,,1995,FALSE
+T0347,Hydrochus,standard,TRUE,FALSE,HYDROCHUS,,,,Arthropoda,Insecta,Coleoptera,Hydrochidae,,,Hydrochus,Shredder,5,cb,4.1,Addition,2005,FALSE
+T0348,Hydrocolus,standard,TRUE,FALSE,HYDROCOLUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,Hydroporinae,Hydroporini,Hydrocolus,Predator,6,"sw, cb",,,2025,FALSE
+T0349,Hydrophilidae,standard,TRUE,TRUE,HYDROPHILIDAE,Hydrophilidae,4,0.0014245014245014246,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,,,5,,4.1,,2002,FALSE
+T0350,Hydrophilus,standard,TRUE,FALSE,HYDROPHILUS,,,,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Hydrophilus,Collector,5,"sw, dv, cb",4.1,,1996,FALSE
+T0351,Hydroporus,standard,TRUE,TRUE,HYDROPORUS,Hydroporus,5,0.0017806267806267807,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Hydroporus,Predator,5,"sw, cb",4.6,,1995,FALSE
+T0352,Hydropsyche,standard,TRUE,TRUE,HYDROPSYCHE,Hydropsyche,1356,0.4829059829059829,Arthropoda,Insecta,Trichoptera,Hydropsychidae,,,Hydropsyche,Filterer,5,cn,7.5,,1995,FALSE
+T0353,Hydropsychidae,standard,TRUE,TRUE,HYDROPSYCHIDAE,Hydropsychidae,6,0.002136752136752137,Arthropoda,Insecta,Trichoptera,Hydropsychidae,,,,Filterer,5,cn,5.7,,1995,FALSE
+T0354,Hydroptila,standard,TRUE,TRUE,HYDROPTILA,Hydroptila,160,0.05698005698005698,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,Hydroptilini,Hydroptila,Scraper,4,cn,6,,1995,FALSE
+T0355,Hydroptilidae,standard,TRUE,TRUE,HYDROPTILIDAE,Hydroptilidae,9,0.003205128205128205,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,,,,4,,4,,1996,FALSE
+T0356,Hydrovatus,standard,TRUE,FALSE,HYDROVATUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Hydrovatus,Predator,5,,,,2022,FALSE
+T0357,Hygrotus,standard,TRUE,FALSE,HYGROTUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Hygrotus,Predator,5,"sw, dv",,,,FALSE
+T0358,Hymenoptera,standard,TRUE,FALSE,HYMENOPTERA,,,,Arthropoda,Insecta,Hymenoptera,,,,,,,,,,1995,FALSE
+T0359,Hypogastruridae,standard,TRUE,FALSE,HYPOGASTRURIDAE,,,,Arthropoda,Collembola,Poduromorpha,Hypogastruridae,,,,,,,,,2026,FALSE
+T0360,Ilisia,standard,TRUE,FALSE,ILISIA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Ilisia,Collector,4,bu,,,2024,FALSE
+T0361,Ilybius,standard,TRUE,FALSE,ILYBIUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Ilybius,Predator,5,sw,5,,2024,FALSE
+T0362,Ironoquia,standard,TRUE,TRUE,IRONOQUIA,Ironoquia,3,0.0010683760683760685,Arthropoda,Insecta,Trichoptera,Limnephilidae,,,Ironoquia,Shredder,4,sp,4.9,,1995,FALSE
+T0363,Ischnura,standard,TRUE,FALSE,ISCHNURA,,,,Arthropoda,Insecta,Odonata,Coenagrionidae,,,Ischnura,Predator,8,cb,9,,1997,FALSE
+T0364,Isogenoides,standard,TRUE,TRUE,ISOGENOIDES,Isogenoides,73,0.025997150997150997,Arthropoda,Insecta,Plecoptera,Perlodidae,,,Isogenoides,Predator,2,cn,0,"Added July 26, 2017, addition",2017,FALSE
+T0365,Isonychia,standard,TRUE,TRUE,ISONYCHIA,Isonychia,1530,0.5448717948717948,Arthropoda,Insecta,Ephemeroptera,Isonychiidae,,,Isonychia,Filterer,2,"sw, cn",2.5,,1995,FALSE
+T0366,Isonychiidae,standard,TRUE,FALSE,ISONYCHIIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Isonychiidae,,,,,2,,2,,1995,FALSE
+T0367,Isoperla,standard,TRUE,TRUE,ISOPERLA,Isoperla,655,0.23326210826210828,Arthropoda,Insecta,Plecoptera,Perlodidae,,,Isoperla,Predator,2,"cn, sp",2.4,,1995,FALSE
+T0368,Isopoda,standard,TRUE,TRUE,ISOPODA,Isopoda,12,0.004273504273504274,Arthropoda,Malacostraca,Isopoda,,,,,Collector,8,,3.3,,1997,FALSE
+T0369,Isotomidae,standard,TRUE,FALSE,ISOTOMIDAE,,,,Arthropoda,Collembola,Collembola,Isotomidae,,,,,,,4.8,,2001,FALSE
+T0370,Isotomurus,standard,TRUE,FALSE,ISOTOMURUS,,,,Arthropoda,Collembola,Collembola,Isotomidae,,,Isotomurus,,,,4.8,,1995,FALSE
+T0371,Iswaeon,standard,FALSE,TRUE,,Iswaeon,7,0.002492877492877493,,,,,,,,,,,,,,
+T0372,Kiefferulus,standard,TRUE,FALSE,KIEFFERULUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Kiefferulus,Collector,7,bu,6.6,,1995,FALSE
+T0373,Kloosia,standard,TRUE,FALSE,KLOOSIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,,Chironomini,Kloosia,,7,,,"AA County Addition, confirmed by Neal",2025,FALSE
+T0374,Krenopelopia,standard,TRUE,FALSE,KRENOPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Krenopelopia,Predator,7,sp,6.6,,1995,FALSE
+T0375,Krenosmittia,standard,TRUE,FALSE,KRENOSMITTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Krenosmittia,Collector,7,,1,"Added May 2015 by MTK, addition",2015,FALSE
+T0376,Labiobaetis,standard,TRUE,FALSE,LABIOBAETIS,,,,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Labiobaetis,Collector,5,"sw,cn",6,Split from Pseudocloeon in 2017,2017,FALSE
+T0377,Labrundinia,standard,TRUE,FALSE,LABRUNDINIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Labrundinia,Predator,7,sp,6.6,,1995,FALSE
+T0378,Laccobius,standard,FALSE,TRUE,,Laccobius,1,3.5612535612535614e-4,,,,,,,,,,,,,,
+T0379,Laccophilus,standard,TRUE,FALSE,LACCOPHILUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Laccophilus,Predator,5,"sw, dv",5.4,,2000,FALSE
+T0380,Laccornis,standard,TRUE,FALSE,LACCORNIS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Laccornis,,5,sw,5.4,,2001,FALSE
+T0381,Laevapex,standard,TRUE,FALSE,LAEVAPEX,,,,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,Laevapex,Scraper,7,cb,,"AA County Addition, confirmed by Neal",2023,FALSE
+T0382,Lanthus,standard,TRUE,TRUE,LANTHUS,Lanthus,111,0.03952991452991453,Arthropoda,Insecta,Odonata,Gomphidae,,,Lanthus,Predator,5,bu,1.1,,1995,FALSE
+T0383,Larsia,standard,TRUE,FALSE,LARSIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Larsia,Predator,7,sp,8.5,,1995,FALSE
+T0384,Lepidoptera,standard,TRUE,TRUE,LEPIDOPTERA,Lepidoptera,3,0.0010683760683760685,Arthropoda,Insecta,Lepidoptera,,,,,,6,,6.7,,1997,FALSE
+T0385,Lepidostoma,standard,TRUE,TRUE,LEPIDOSTOMA,Lepidostoma,352,0.12535612535612536,Arthropoda,Insecta,Trichoptera,Lepidostomatidae,,,Lepidostoma,Shredder,2,"cb, sp, cn",0,,1995,FALSE
+T0386,Lepidostomatidae,standard,TRUE,FALSE,LEPIDOSTOMATIDAE,,,,Arthropoda,Insecta,Trichoptera,Lepidostomatidae,,,,,2,,,,2002,FALSE
+T0387,Leptoceridae,standard,TRUE,TRUE,LEPTOCERIDAE,Leptoceridae,4,0.0014245014245014246,Arthropoda,Insecta,Trichoptera,Leptoceridae,,,,Collector,4,,4.1,,1997,FALSE
+T0388,Leptohyphidae,standard,TRUE,FALSE,LEPTOHYPHIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Leptohyphidae,,,,Collector,6,"cn, sp",6,Change to Leptohyphidae from Tricorythidae per EF's memo of 2007,2007,FALSE
+T0389,Leptophlebia,standard,TRUE,TRUE,LEPTOPHLEBIA,Leptophlebia,29,0.010327635327635327,Arthropoda,Insecta,Ephemeroptera,Leptophlebiidae,,,Leptophlebia,Collector,3,"sw, cn, sp",1.8,,1995,FALSE
+T0390,Leptophlebiidae,standard,TRUE,TRUE,LEPTOPHLEBIIDAE,Leptophlebiidae,201,0.07158119658119658,Arthropoda,Insecta,Ephemeroptera,Leptophlebiidae,,,,Collector,3,"sw, cn",1.7,,1995,FALSE
+T0391,Leptoxis,standard,TRUE,FALSE,LEPTOXIS,,,,Mollusca,Gastropoda,Neotaenioglossa,Pleuroceridae,,,Leptoxis,Scraper,6,cb,10,,1995,FALSE
+T0392,Lestes,standard,TRUE,FALSE,LESTES,,,,Arthropoda,Insecta,Odonata,Lestidae,,,Lestes,Predator,,cb,9,,2001,FALSE
+T0393,Lestidae,standard,TRUE,FALSE,LESTIDAE,,,,Arthropoda,Insecta,Odonata,Lestidae,,,,Predator,,,,,2008,FALSE
+T0394,Lethocerus,standard,TRUE,FALSE,LETHOCERUS,,,,Arthropoda,Insecta,Hemiptera,Belostomatidae,,,Lethocerus,Predator,10,sw,,"Added Sept 2009 by MTK, addition",2009,FALSE
+T0395,Leucorrhinia,standard,TRUE,FALSE,LEUCORRHINIA,,,,Arthropoda,Insecta,Odonata,Libellulidae,,,Leucorrhinia,Predator,9,cb,7,,1995,FALSE
+T0396,Leucotrichia,standard,TRUE,TRUE,LEUCOTRICHIA,Leucotrichia,109,0.03881766381766382,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,Leucotrichiini,Leucotrichia,Scraper,4,cn,5,,1995,FALSE
+T0397,Leucrocuta,standard,TRUE,TRUE,LEUCROCUTA,Leucrocuta,1272,0.452991452991453,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Leucrocuta,Scraper,3,cn,1.8,,1995,FALSE
+T0398,Leuctra,standard,TRUE,TRUE,LEUCTRA,Leuctra,905,0.3222934472934473,Arthropoda,Insecta,Plecoptera,Leuctridae,,,Leuctra,Shredder,0,cn,0.4,,1995,FALSE
+T0399,Leuctridae,standard,TRUE,TRUE,LEUCTRIDAE,Leuctridae,17,0.006054131054131054,Arthropoda,Insecta,Plecoptera,Leuctridae,,,,Shredder,0,"sp, cn",0.8,,1995,FALSE
+T0400,Libellula,standard,TRUE,FALSE,LIBELLULA,,,,Arthropoda,Insecta,Odonata,Libellulidae,,,Libellula,Predator,9,sp,7,,1995,FALSE
+T0401,Libellulidae,standard,TRUE,FALSE,LIBELLULIDAE,,,,Arthropoda,Insecta,Odonata,Libellulidae,,,,Predator,9,,9,,1995,FALSE
+T0402,Limnephilidae,standard,TRUE,TRUE,LIMNEPHILIDAE,Limnephilidae,61,0.021723646723646725,Arthropoda,Insecta,Trichoptera,Limnephilidae,,,,Shredder,4,"cb, sp, cn",3.4,,1995,FALSE
+T0403,Limnephilus,standard,TRUE,FALSE,LIMNEPHILUS,,,,Arthropoda,Insecta,Trichoptera,Limnephilidae,,Limnephilini,Limnephilus,Shredder,4,"cb, sp, cn",3.4,,1995,FALSE
+T0404,Limnodrilus,standard,TRUE,FALSE,LIMNODRILUS,,,,Annelida,Clitellata,Tubificida,Naididae,,,Limnodrilus,Collector,10,cn,8.6,,1995,FALSE
+T0405,Limnophila,standard,TRUE,TRUE,LIMNOPHILA,Limnophila,23,0.00819088319088319,Arthropoda,Insecta,Diptera,Limoniidae,,,Limnophila,Predator,4,bu,4.8,,1995,FALSE
+T0406,Limnophora,standard,TRUE,FALSE,LIMNOPHORA,,,,Arthropoda,Insecta,Diptera,Muscidae,,Limnophorini,Limnophora,Predator,7,bu,7,,1997,FALSE
+T0407,Limnophyes,standard,TRUE,FALSE,LIMNOPHYES,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Limnophyes,Collector,7,sp,8.6,,1995,FALSE
+T0408,Limnoporus,standard,TRUE,FALSE,LIMNOPORUS,,,,Arthropoda,Insecta,Hemiptera,Gerridae,,,Limnoporus,Predator,5,sk,6,,2000,FALSE
+T0409,Limonia,standard,TRUE,TRUE,LIMONIA,Limonia,7,0.002492877492877493,Arthropoda,Insecta,Diptera,Limoniidae,,,Limonia,Shredder,4,"bu, sp",4.8,Split to Dicranomyia/Geranomyia in 2025,1995,FALSE
+T0410,Limoniidae,standard,TRUE,FALSE,LIMONIIDAE,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,,,4,,,,2024,FALSE
+T0411,Liodessus,standard,TRUE,FALSE,LIODESSUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,Hydroporinae,Bidessini,Liodessus,Predator,5,"sw, cb",,,2026,FALSE
+T0412,Liogma,standard,TRUE,FALSE,LIOGMA,,,,Arthropoda,Insecta,Diptera,Cylindrotomidae,,,Liogma,,4,,4.8,,2002,FALSE
+T0413,Lipsothrix,standard,TRUE,FALSE,LIPSOTHRIX,,,,Arthropoda,Insecta,Diptera,Limoniidae,Limoniinae,Eriopterini,Lipsothrix,Shredder,4,bu,,,2025,FALSE
+T0414,Lirceus,standard,TRUE,TRUE,LIRCEUS,Lirceus,36,0.01282051282051282,Arthropoda,Malacostraca,Isopoda,Asellidae,,,Lirceus,Collector,8,sp,3.3,,1995,FALSE
+T0415,Litobrancha,standard,TRUE,TRUE,LITOBRANCHA,Litobrancha,6,0.002136752136752137,Arthropoda,Insecta,Ephemeroptera,Ephemeridae,,,Litobrancha,,4,bu,0,Addition,2004,FALSE
+T0416,Lopescladius,standard,TRUE,FALSE,LOPESCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Lopescladius,Collector,7,sp,6.6,,1995,FALSE
+T0417,Lumbricina,standard,TRUE,FALSE,LUMBRICINA,,,,Annelida,Clitellata,,,,,,Collector,10,bu,,,1995,FALSE
+T0418,Lumbriculidae,standard,TRUE,FALSE,LUMBRICULIDAE,,,,Annelida,Clitellata,Lumbriculida,Lumbriculidae,,,,Collector,10,bu,6.6,,1995,FALSE
+T0419,Lymnaea,standard,TRUE,FALSE,LYMNAEA,,,,Mollusca,Gastropoda,Lymnaeida,Lymnaeidae,,,Lymnaea,Scraper,6,cb,6.9,,2007,FALSE
+T0420,Lymnaeidae,standard,TRUE,TRUE,LYMNAEIDAE,Lymnaeidae,34,0.012108262108262107,Mollusca,Gastropoda,Lymnaeida,Lymnaeidae,,,,Scraper,6,cb,6.9,,1996,FALSE
+T0421,Lype,standard,TRUE,TRUE,LYPE,Lype,11,0.003917378917378918,Arthropoda,Insecta,Trichoptera,Psychomyiidae,,,Lype,Scraper,2,cn,4.7,,1995,FALSE
+T0422,Maccaffertium,standard,TRUE,TRUE,MACCAFFERTIUM,Maccaffertium,1806,0.6431623931623932,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Maccaffertium,Scraper,3,cn,,"Split from Stenonema in 2008, then lumped back to Stenonema in 2020",2008,FALSE
+T0423,Macromia,standard,TRUE,TRUE,MACROMIA,Macromia,9,0.003205128205128205,Arthropoda,Insecta,Odonata,Corduliidae,,,Macromia,Predator,3,sp,3,,1995,FALSE
+T0424,Macromiidae,standard,TRUE,TRUE,MACROMIIDAE,Macromiidae,1,3.5612535612535614e-4,Arthropoda,Insecta,Odonata,Macromiidae,,,,Predator,,sp,,"Added Jan 2011 by MTK, new family",2011,FALSE
+T0425,Macronychus,standard,TRUE,TRUE,MACRONYCHUS,Macronychus,110,0.03917378917378917,Arthropoda,Insecta,Coleoptera,Elmidae,,,Macronychus,Scraper,5,cn,6.8,,1995,FALSE
+T0426,Macropelopia,standard,TRUE,FALSE,MACROPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Macropelopiini,Macropelopia,Predator,7,sp,6.6,,1995,FALSE
+T0427,Macrostemum,standard,TRUE,TRUE,MACROSTEMUM,Macrostemum,129,0.045940170940170943,Arthropoda,Insecta,Trichoptera,Hydropsychidae,Macronematinae,Macronematini,Macrostemum,Filterer,5,cn,3,"Added 7 Oct 2008 MTK, addition",2008,FALSE
+T0428,Malirekus,standard,TRUE,TRUE,MALIREKUS,Malirekus,22,0.007834757834757835,Arthropoda,Insecta,Plecoptera,Perlodidae,,Perlodini,Malirekus,Predator,2,cn,2.2,,1997,FALSE
+T0429,Mallochohelea,standard,TRUE,FALSE,MALLOCHOHELEA,,,,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Mallochohelea,Predator,6,bu,3.6,Lumped with Bezzia/Palpomyia/Probezzia in 2008,1997,FALSE
+T0430,Matus,standard,TRUE,FALSE,MATUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Matus,,5,,5.4,,2002,FALSE
+T0431,Megaloptera,standard,TRUE,FALSE,MEGALOPTERA,,,,Arthropoda,Insecta,Megaloptera,,,,,,,,,,2005,FALSE
+T0432,Menetus,standard,TRUE,FALSE,MENETUS,,,,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,Menetus,Scraper,7,cb,7.6,Name Change to Micromenetus in 2025,1995,FALSE
+T0433,Meropelopia,standard,TRUE,FALSE,MEROPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Meropelopia,,7,,6.8,,2014,FALSE
+T0434,Merycomyia,standard,TRUE,FALSE,MERYCOMYIA,,,,Arthropoda,Insecta,Diptera,Tabanidae,,,Merycomyia,,6,"sp, bu",,,2023,FALSE
+T0435,Mesocricotopus,standard,TRUE,FALSE,MESOCRICOTOPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Mesocricotopus,,7,,6.6,,2001,FALSE
+T0436,Mesosmittia,standard,TRUE,FALSE,MESOSMITTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Mesosmittia,,7,sp,6.6,,2001,FALSE
+T0437,Mesovelia,standard,TRUE,TRUE,MESOVELIA,Mesovelia,4,0.0014245014245014246,Arthropoda,Insecta,Hemiptera,Mesoveliidae,,,Mesovelia,Predator,6,"sk, cb, sp",8,"Added February 2014 by MTK, addition",2014,FALSE
+T0438,Mesoveliidae,standard,TRUE,FALSE,MESOVELIIDAE,,,,Arthropoda,Insecta,Hemiptera,Mesoveliidae,,,,Predator,6,cn,6,,2014,FALSE
+T0439,Metretopodidae,standard,TRUE,FALSE,METRETOPODIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Metretopodidae,,,,,2,,2,,1995,FALSE
+T0440,Metriocnemus,standard,TRUE,FALSE,METRIOCNEMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Metriocnemus,,7,,,,2003,FALSE
+T0441,Metrobates,standard,TRUE,FALSE,METROBATES,,,,Arthropoda,Insecta,Hemiptera,Gerridae,,,Metrobates,Predator,5,sk,,,2004,FALSE
+T0442,Micrasema,standard,TRUE,TRUE,MICRASEMA,Micrasema,102,0.03632478632478633,Arthropoda,Insecta,Trichoptera,Brachycentridae,,,Micrasema,Shredder,1,"cn, sp",2.3,,1995,FALSE
+T0443,Microcylloepus,standard,TRUE,TRUE,MICROCYLLOEPUS,Microcylloepus,15,0.005341880341880342,Arthropoda,Insecta,Coleoptera,Elmidae,,,Microcylloepus,Collector,5,,4.8,,2002,FALSE
+T0444,Micromenetus,standard,TRUE,FALSE,MICROMENETUS,,,,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,Micromenetus,Scraper,7,cb,7.6,Name change from Menetus,2024,FALSE
+T0445,Micropsectra,standard,TRUE,FALSE,MICROPSECTRA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Micropsectra,Collector,7,"cb, sp",2.1,,1995,FALSE
+T0446,Microtendipes,standard,TRUE,FALSE,MICROTENDIPES,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Microtendipes,Filterer,7,cn,4.9,,1995,FALSE
+T0447,Microvelia,standard,TRUE,TRUE,MICROVELIA,Microvelia,9,0.003205128205128205,Arthropoda,Insecta,Hemiptera,Veliidae,,,Microvelia,Predator,6,sk,6,,1995,FALSE
+T0448,Mochlonyx,standard,TRUE,FALSE,MOCHLONYX,,,,Arthropoda,Insecta,Diptera,Chaoboridae,,,Mochlonyx,,,,,"Added Nov 6 07 by DB; No ecological information available, addition",2006,FALSE
+T0449,Molanna,standard,TRUE,TRUE,MOLANNA,Molanna,4,0.0014245014245014246,Arthropoda,Insecta,Trichoptera,Molannidae,,,Molanna,Scraper,6,"sp, cn",6,,2000,FALSE
+T0450,Molannidae,standard,TRUE,FALSE,MOLANNIDAE,,,,Arthropoda,Insecta,Trichoptera,Molannidae,,,,,6,,6,,2017,FALSE
+T0451,Molannodes,standard,TRUE,FALSE,MOLANNODES,,,,Arthropoda,Insecta,Trichoptera,Molannidae,,,Molannodes,,6,,6,Likely mistaken for Molanna,2001,FALSE
+T0452,Mollusca,standard,TRUE,FALSE,MOLLUSCA,,,,Mollusca,,,,,,,,,,,,1995,FALSE
+T0453,Molophilus,standard,TRUE,TRUE,MOLOPHILUS,Molophilus,14,0.004985754985754986,Arthropoda,Insecta,Diptera,Limoniidae,,,Molophilus,,4,bu,4.8,,1995,FALSE
+T0454,Monodiamesa,standard,TRUE,FALSE,MONODIAMESA,,,,Arthropoda,Insecta,Diptera,Chironomidae,,,Monodiamesa,Shredder,7,sp,7,"Added Sept 2010 by MTK, addition",2010,FALSE
+T0455,Monopelopia,standard,TRUE,FALSE,MONOPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,,Monopelopia,Predator,7,sp,,,2024,FALSE
+T0456,Mooreobdella,standard,TRUE,FALSE,MOOREOBDELLA,,,,Annelida,Hirudinea,Arhynchobdellida,Erpobdellidae,,,Mooreobdella,Predator,10,sp,8,Lumped with Erpobdella in 2010,1996,FALSE
+T0457,Muscidae,standard,TRUE,TRUE,MUSCIDAE,Muscidae,6,0.002136752136752137,Arthropoda,Insecta,Diptera,Muscidae,,,,Predator,7,sp,7,,1995,FALSE
+T0458,Musculium,standard,TRUE,FALSE,MUSCULIUM,,,,Mollusca,Bivalvia,Veneroida,Pisidiidae,,,Musculium,Filterer,8,bu,5.5,"Lumped with Sphaerium in 2025, taxon should be Musculium/Sphaerium",2000,FALSE
+T0459,Musculium/Sphaerium,slash,TRUE,FALSE,MUSCULIUM/SPHAERIUM,,,,Mollusca,Bivalvia,Veneroida,Pisidiidae,,,Musculium/Sphaerium,Filterer,8,bu,5.5,Lumping in 2025,2025,FALSE
+T0460,Mystacides,standard,TRUE,TRUE,MYSTACIDES,Mystacides,23,0.00819088319088319,Arthropoda,Insecta,Trichoptera,Leptoceridae,,Mystacidini,Mystacides,Collector,4,"sp, cb",4.1,,1995,FALSE
+T0461,Myxosargus,standard,TRUE,FALSE,MYXOSARGUS,,,,Arthropoda,Insecta,Diptera,Stratiomyidae,,Prosopochrysini,Myxosargus,Collector,4,"sp, bu",,"Added by ESF 2019, addition",2019,FALSE
+T0462,Naididae,standard,TRUE,FALSE,NAIDIDAE,,,,Annelida,Clitellata,Haplotaxida,Naididae,,,,Collector,10,bu,8.5,,1995,FALSE
+T0463,Nanocladius,standard,TRUE,FALSE,NANOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Nanocladius,Collector,7,sp,7.6,,1995,FALSE
+T0464,Nasiaeschna,standard,TRUE,FALSE,NASIAESCHNA,,,,Arthropoda,Insecta,Odonata,Aeshnidae,,,Nasiaeschna,Predator,3,"cb, cn",8,,2004,FALSE
+T0465,Natarsia,standard,TRUE,FALSE,NATARSIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Natarsiini,Natarsia,Predator,7,sp,6.6,,1997,FALSE
+T0466,Naucoridae,standard,TRUE,FALSE,NAUCORIDAE,,,,Arthropoda,Insecta,Hemiptera,Naucoridae,,,,Predator,5,"cb, sw",5,,2006,FALSE
+T0467,Nectopsyche,standard,TRUE,TRUE,NECTOPSYCHE,Nectopsyche,5,0.0017806267806267807,Arthropoda,Insecta,Trichoptera,Leptoceridae,,Nectopsychini,Nectopsyche,Shredder,4,"cb, sw",4.1,,1995,FALSE
+T0468,Nehalennia,standard,TRUE,FALSE,NEHALENNIA,,,,Arthropoda,Insecta,Odonata,Coenagrionidae,,,Nehalennia,Predator,8,cb,9,,1995,FALSE
+T0469,Nematoda,standard,TRUE,TRUE,NEMATODA,Nematoda,331,0.11787749287749288,Nematoda,,,,,,,,,,,,2014,FALSE
+T0470,Nematomorpha,standard,TRUE,FALSE,NEMATOMORPHA,,,,Nematomorpha,Nematomorpha,,,,,,,,bu,,,1995,FALSE
+T0471,Nemertea,standard,TRUE,TRUE,NEMERTEA,Nemertea,162,0.057692307692307696,Nemertea,,,,,,,Predator,,,7.3,,2025,FALSE
+T0472,Nemocapnia,standard,FALSE,TRUE,,Nemocapnia,4,0.0014245014245014246,,,,,,,,,,,,,,
+T0473,Nemotelus,standard,TRUE,FALSE,NEMOTELUS,,,,Arthropoda,Insecta,Diptera,Stratiomyidae,,,Nemotelus,Collector,4,"sw, sp",,"AA County Addition, confirmed by Neal",2024,FALSE
+T0474,Nemoura,standard,TRUE,TRUE,NEMOURA,Nemoura,15,0.005341880341880342,Arthropoda,Insecta,Plecoptera,Nemouridae,,,Nemoura,Shredder,2,"sp, cn",2.9,,1995,FALSE
+T0475,Nemouridae,standard,TRUE,TRUE,NEMOURIDAE,Nemouridae,20,0.007122507122507123,Arthropoda,Insecta,Plecoptera,Nemouridae,,,,Shredder,2,"sp, cn",2.9,,1995,FALSE
+T0476,Neocloeon,standard,TRUE,FALSE,NEOCLOEON,,,,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Neocloeon,Collector,5,"sw, cn",2.3,Split from Centroptilum in 2021,2021,FALSE
+T0477,Neohermes,standard,TRUE,FALSE,NEOHERMES,,,,Arthropoda,Insecta,Megaloptera,Corydalidae,Chauliodinae,,Neohermes,Predator,2,"cn, cb",,"Montgomery County Addition, Confirmed by Neal in 2022 via picture",2022,FALSE
+T0478,Neoleptophlebia,standard,TRUE,TRUE,NEOLEPTOPHLEBIA,Neoleptophlebia,6,0.002136752136752137,Arthropoda,Insecta,Ephemeroptera,Leptophlebiidae,,,Neoleptophlebia,Collector,3,"sw, cn, sp",1,Split from Paraleptophlebia in 2020,2020,FALSE
+T0479,Neoperla,standard,TRUE,TRUE,NEOPERLA,Neoperla,168,0.05982905982905983,Arthropoda,Insecta,Plecoptera,Perlidae,,Neoperlini,Neoperla,Predator,2,cn,2.2,,1996,FALSE
+T0480,Neophylax,standard,TRUE,TRUE,NEOPHYLAX,Neophylax,431,0.1534900284900285,Arthropoda,Insecta,Trichoptera,Thremmatidae,,,Neophylax,Scraper,3,cn,2.7,,1995,FALSE
+T0481,Neoplasta,standard,TRUE,TRUE,NEOPLASTA,Neoplasta,117,0.041666666666666664,Arthropoda,Insecta,Diptera,Empididae,,,Neoplasta,Predator,6,"sp, bu",,Split from Chelifera due to key updates in 2010,2010,FALSE
+T0482,Neoplerla,standard,FALSE,TRUE,,Neoplerla,1,3.5612535612535614e-4,,,,,,,,,,,,,,
+T0483,Neoporus,standard,TRUE,FALSE,NEOPORUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Neoporus,Predator,5,"sw, cb",5,Split from Hydroporus in 2008,2008,FALSE
+T0484,Neostempellina,standard,TRUE,FALSE,NEOSTEMPELLINA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Neostempellina,Collector,7,cb,6.6,name change from Stempellina as of 2024,2024,FALSE
+T0485,Neotrichia,standard,FALSE,TRUE,,Neotrichia,4,0.0014245014245014246,,,,,,,,,,,,,,
+T0486,Neozavrelia,standard,TRUE,FALSE,NEOZAVRELIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,,Tanytarsini,Neozavrelia,,7,,,"Added April 2014 by MTK, addition",2014,FALSE
+T0487,Nepidae,standard,TRUE,FALSE,NEPIDAE,,,,Arthropoda,Insecta,Hemiptera,Nepidae,,,,Predator,,,,,2007,FALSE
+T0488,Neureclipsis,standard,TRUE,TRUE,NEURECLIPSIS,Neureclipsis,18,0.00641025641025641,Arthropoda,Insecta,Trichoptera,Polycentropodidae,,,Neureclipsis,Filterer,6,cn,0.2,,1995,FALSE
+T0489,Neurocordulia,standard,TRUE,FALSE,NEUROCORDULIA,,,,Arthropoda,Insecta,Odonata,Corduliidae,,,Neurocordulia,Predator,3,,,"Added by ESF 2019, addition",2016,FALSE
+T0490,Nigronia,standard,TRUE,TRUE,NIGRONIA,Nigronia,522,0.1858974358974359,Arthropoda,Insecta,Megaloptera,Corydalidae,,,Nigronia,Predator,2,"cn, cb",1.4,,1995,FALSE
+T0491,Nilotanypus,standard,TRUE,FALSE,NILOTANYPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Nilotanypus,Predator,7,sp,6.6,,1997,FALSE
+T0492,Nilothauma,standard,TRUE,FALSE,NILOTHAUMA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Nilothauma,,7,,6.6,,2017,FALSE
+T0493,Nixe,standard,TRUE,TRUE,NIXE,Nixe,18,0.00641025641025641,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Nixe,Scraper,3,cn,2.6,,1995,FALSE
+T0494,Noctuidae,standard,TRUE,FALSE,NOCTUIDAE,,,,Arthropoda,Insecta,Lepidoptera,Noctuidae,,,,Shredder,,bu,6.7,,2002,FALSE
+T0495,Noteridae,standard,TRUE,FALSE,NOTERIDAE,,,,Arthropoda,Insecta,Coleoptera,Noteridae,,,,,,,,,2004,FALSE
+T0496,Notonecta,standard,TRUE,FALSE,NOTONECTA,,,,Arthropoda,Insecta,Hemiptera,Notonectidae,,,Notonecta,Predator,10,"sw, cb",10,,1995,FALSE
+T0497,Notonectidae,standard,TRUE,FALSE,NOTONECTIDAE,,,,Arthropoda,Insecta,Hemiptera,Notonectidae,,,,,10,,10,,1995,FALSE
+T0498,Nyctiophylax,standard,TRUE,TRUE,NYCTIOPHYLAX,Nyctiophylax,9,0.003205128205128205,Arthropoda,Insecta,Trichoptera,Polycentropodidae,,,Nyctiophylax,Filterer,6,cn,0.2,,1995,FALSE
+T0499,Nymphomyia,standard,TRUE,TRUE,NYMPHOMYIA,Nymphomyia,1,3.5612535612535614e-4,Arthropoda,Insecta,Diptera,Nymphomyiidae,,,Nymphomyia,,,cn,,"Added by ESF 2019, addition",2016,FALSE
+T0500,Ochrotrichia,standard,TRUE,TRUE,OCHROTRICHIA,Ochrotrichia,7,0.002492877492877493,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,Ochrotrichiini,Ochrotrichia,Scraper,4,cn,4,,1995,FALSE
+T0501,Odonata,standard,TRUE,FALSE,ODONATA,,,,Arthropoda,Insecta,Odonata,,,,,Predator,,,6.6,,1997,FALSE
+T0502,Odontoceridae,standard,TRUE,FALSE,ODONTOCERIDAE,,,,Arthropoda,Insecta,Trichoptera,Odontoceridae,,,,,0,,0,,1995,FALSE
+T0503,Odontomesa,standard,TRUE,FALSE,ODONTOMESA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Prodiamesinae,,Odontomesa,Collector,7,sp,6.6,,1997,FALSE
+T0504,Odontomyia,standard,TRUE,TRUE,ODONTOMYIA,Odontomyia,2,7.122507122507123e-4,Arthropoda,Insecta,Diptera,Stratiomyidae,,,Odontomyia,Collector,4,sp,7,,2023,FALSE
+T0505,Oecetis,standard,TRUE,TRUE,OECETIS,Oecetis,41,0.0146011396011396,Arthropoda,Insecta,Trichoptera,Leptoceridae,,Oecetini,Oecetis,Predator,4,"cn, sp, cb",4.7,,1995,FALSE
+T0506,Oemopteryx,standard,TRUE,TRUE,OEMOPTERYX,Oemopteryx,2,7.122507122507123e-4,Arthropoda,Insecta,Plecoptera,Taeniopterygidae,,,Oemopteryx,Shredder,2,"sp, cn",1.8,Recommend lumping to Oemopteryx/Taenionema in 2025,1995,FALSE
+T0507,Oemopteryx/Taenionema,slash,TRUE,FALSE,OEMOPTERYX/TAENIONEMA,,,,Arthropoda,Insecta,Plecoptera,Taeniopterygidae,,,Oemopteryx/Taenionema,Scraper,2,"sp, cn",2,Lumping in 2025,2025,FALSE
+T0508,Oligochaeta,standard,TRUE,TRUE,OLIGOCHAETA,Oligochaeta,1254,0.4465811965811966,Annelida,Oligochaeta,,,,,,Collector,10,bu,10,,1995,FALSE
+T0509,Oligostomis,standard,TRUE,TRUE,OLIGOSTOMIS,Oligostomis,3,0.0010683760683760685,Arthropoda,Insecta,Trichoptera,Phryganeidae,,,Oligostomis,,5,,2,Addition,2001,FALSE
+T0510,Omisus,standard,TRUE,FALSE,OMISUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Omisus,,7,,6.6,,1997,FALSE
+T0511,Onychiuridae,standard,TRUE,FALSE,ONYCHIURIDAE,,,,Arthropoda,Collembola,Collembola,Onychiuridae,,,,,,,,,2025,FALSE
+T0512,Ophiogomphus,standard,TRUE,TRUE,OPHIOGOMPHUS,Ophiogomphus,101,0.03596866096866097,Arthropoda,Insecta,Odonata,Gomphidae,,,Ophiogomphus,Predator,5,bu,6.2,Added 6 Nov 06 by DB; addition,2007,FALSE
+T0513,Optioservus,standard,TRUE,TRUE,OPTIOSERVUS,Optioservus,1994,0.7101139601139601,Arthropoda,Insecta,Coleoptera,Elmidae,,,Optioservus,Scraper,5,cn,5.4,,1995,FALSE
+T0514,Orconectes,standard,TRUE,TRUE,ORCONECTES,Orconectes,357,0.12713675213675213,Arthropoda,Malacostraca,Decapoda,Cambaridae,,,Orconectes,Shredder,6,sp,2.8,Name Change to Faxononius in 2019,1995,FALSE
+T0515,Ordobrevia,standard,FALSE,TRUE,,Ordobrevia,4,0.0014245014245014246,,,,,,,,,,,,,,
+T0516,Oreodytes,standard,FALSE,TRUE,,Oreodytes,4,0.0014245014245014246,,,,,,,,,,,,,,
+T0517,Oreogeton,standard,TRUE,TRUE,OREOGETON,Oreogeton,7,0.002492877492877493,Arthropoda,Insecta,Diptera,Empididae,,,Oreogeton,Predator,6,"sp, bu",6,"Added February 2014 by MTK, addition",2014,FALSE
+T0518,Orimarga,standard,TRUE,FALSE,ORIMARGA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Orimarga,Shredder,4,bu,,,2024,FALSE
+T0519,Ormosia,standard,TRUE,FALSE,ORMOSIA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Ormosia,Collector,4,bu,6.3,,1995,FALSE
+T0520,Orthocladiinae,standard,TRUE,FALSE,ORTHOCLADIINAE,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,,Collector,7,bu,7.6,,1995,FALSE
+T0521,Orthocladiinae A,informal,TRUE,FALSE,ORTHOCLADIINAE A,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Orthocladiinae A,Collector,7,,8.4,,1995,FALSE
+T0522,Orthocladiinae B,informal,TRUE,FALSE,ORTHOCLADIINAE B,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Orthocladiinae B,Collector,7,,6.6,,1997,FALSE
+T0523,Orthocladiinae C,informal,TRUE,FALSE,ORTHOCLADIINAE C,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Orthocladiinae C,Collector,7,,,,2023,FALSE
+T0524,Orthocladiinae D,informal,TRUE,FALSE,ORTHOCLADIINAE D,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Orthocladiinae D,Collector,7,,,"Unsure if different from Orthocladiinae A or B, different from C",2025,FALSE
+T0525,Orthocladius,standard,TRUE,FALSE,ORTHOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Orthocladius,Collector,7,"sp, bu",9.2,,1995,FALSE
+T0526,Orthotrichia,standard,TRUE,TRUE,ORTHOTRICHIA,Orthotrichia,5,0.0017806267806267807,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,Orthotrichiini,Orthotrichia,Piercer,4,,5,,2000,FALSE
+T0527,Ostracoda,standard,TRUE,TRUE,OSTRACODA,Ostracoda,18,0.00641025641025641,Arthropoda,Crustacea,Ostracoda,,,,,Collector,8,,8,Do not use for BIBI calculations,1995,TRUE
+T0528,Ostrocerca,standard,TRUE,TRUE,OSTROCERCA,Ostrocerca,8,0.002849002849002849,Arthropoda,Insecta,Plecoptera,Nemouridae,,,Ostrocerca,Shredder,2,"sp, cn",1.7,,1995,FALSE
+T0529,Oulimnius,standard,TRUE,TRUE,OULIMNIUS,Oulimnius,584,0.20797720797720798,Arthropoda,Insecta,Coleoptera,Elmidae,,,Oulimnius,Scraper,5,cn,2.7,,1995,FALSE
+T0530,Oxyethira,standard,TRUE,TRUE,OXYETHIRA,Oxyethira,3,0.0010683760683760685,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,Hydroptilini,Oxyethira,Collector,4,cb,3,,1995,FALSE
+T0531,Pachydiplax,standard,TRUE,FALSE,PACHYDIPLAX,,,,Arthropoda,Insecta,Odonata,Libellulidae,,,Pachydiplax,Predator,9,,8,,2001,FALSE
+T0532,Padunia,standard,TRUE,FALSE,PADUNIA,,,,Arthropoda,Insecta,Trichoptera,Glossosomatidae,,,Padunia,Scraper,1,cn,,Name change from Matrioptila in 2019,2019,FALSE
+T0533,Pagastia,standard,TRUE,FALSE,PAGASTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Diamesinae,Diamesini,Pagastia,Collector,7,,6.6,,1995,FALSE
+T0534,Pagastiella,standard,TRUE,FALSE,PAGASTIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Pagastiella,Collector,7,sp,,,2018,FALSE
+T0535,Palaeagapetus,standard,TRUE,TRUE,PALAEAGAPETUS,Palaeagapetus,6,0.002136752136752137,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,,Palaeagapetus,Shredder,4,sp,,"Added Sept 2010 by MTK, addition",2010,FALSE
+T0536,Palaemon,standard,TRUE,FALSE,PALAEMON,,,,Arthropoda,Malacostraca,Decapoda,Palaemonidae,,,Palaemon,,7,sp,7,Name Change from Palaemonetes in 2025,2025,FALSE
+T0537,Palaemonetes,standard,TRUE,FALSE,PALAEMONETES,,,,Arthropoda,Malacostraca,Decapoda,Palaemonidae,,,Palaemonetes,,7,sp,7,Name Change to Palaemon in 2025,1995,FALSE
+T0538,Palaemonidae,standard,TRUE,FALSE,PALAEMONIDAE,,,,Arthropoda,Malacostraca,Decapoda,Palaemonidae,,,,,7,,7,,1995,FALSE
+T0539,Palmacorixa,standard,TRUE,FALSE,PALMACORIXA,,,,Arthropoda,Insecta,Hemiptera,Corixidae,,,Palmacorixa,Predator,5,,5.6,,1995,FALSE
+T0540,Paraboreochlus,standard,TRUE,FALSE,PARABOREOCHLUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Podonominae,Boreochlini,Paraboreochlus,Collector,7,sp,,"Howard County Addition, confirmed by Neal",2025,FALSE
+T0541,Paracapnia,standard,TRUE,TRUE,PARACAPNIA,Paracapnia,96,0.03418803418803419,Arthropoda,Insecta,Plecoptera,Capniidae,,,Paracapnia,Shredder,2,,2.8,,1995,FALSE
+T0542,Parachaetocladius,standard,TRUE,FALSE,PARACHAETOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Parachaetocladius,Collector,7,sp,3.3,,1995,FALSE
+T0543,Parachironomus,standard,TRUE,FALSE,PARACHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Parachironomus,Predator,7,sp,6.6,,1995,FALSE
+T0544,Paracladopelma,standard,TRUE,FALSE,PARACLADOPELMA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Paracladopelma,Collector,7,sp,6.6,,1995,FALSE
+T0545,Paracloeodes,standard,TRUE,FALSE,PARACLOEODES,,,,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Paracloeodes,Scraper,5,,,"Added Aug 2012 by MTK, addition",2012,FALSE
+T0546,Paracricotopus,standard,TRUE,FALSE,PARACRICOTOPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Paracricotopus,Collector,7,sp,,,2022,FALSE
+T0547,Paracymus,standard,TRUE,TRUE,PARACYMUS,Paracymus,1,3.5612535612535614e-4,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Paracymus,Collector,5,"sw, cb",,"Baltimore County Addition, confirmed by Neal",2024,FALSE
+T0548,Paragnetina,standard,TRUE,TRUE,PARAGNETINA,Paragnetina,391,0.13924501424501423,Arthropoda,Insecta,Plecoptera,Perlidae,,Perlini,Paragnetina,Predator,2,cn,2.2,,1995,FALSE
+T0549,Parakiefferiella,standard,TRUE,FALSE,PARAKIEFFERIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Parakiefferiella,Collector,7,sp,2.1,,1995,FALSE
+T0550,Paralauterborniella,standard,TRUE,FALSE,PARALAUTERBORNIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Paralauterborniella,Collector,7,cn,6.6,,1995,FALSE
+T0551,Paraleptophlebia,standard,TRUE,TRUE,PARALEPTOPHLEBIA,Paraleptophlebia,857,0.3051994301994302,Arthropoda,Insecta,Ephemeroptera,Leptophlebiidae,,,Paraleptophlebia,Collector,3,"sw, cn, sp",2,,1995,FALSE
+T0552,Paraleuctra,standard,TRUE,FALSE,PARALEUCTRA,,,,Arthropoda,Insecta,Plecoptera,Leuctridae,,,Paraleuctra,Shredder,0,"sp, cn",0.8,,1995,FALSE
+T0553,Paramerina,standard,TRUE,FALSE,PARAMERINA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Paramerina,Predator,7,sp,6.6,Lumped with Zavrelimyia in 2025,1995,FALSE
+T0554,Parametriocnemus,standard,TRUE,FALSE,PARAMETRIOCNEMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Parametriocnemus,Collector,7,sp,4.6,,1995,FALSE
+T0555,Paranemoura,standard,TRUE,TRUE,PARANEMOURA,Paranemoura,3,0.0010683760683760685,Arthropoda,Insecta,Plecoptera,Nemouridae,,,Paranemoura,,2,,2.9,,2000,FALSE
+T0556,Paraphaenocladius,standard,TRUE,FALSE,PARAPHAENOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Paraphaenocladius,Collector,7,sp,4,,1995,FALSE
+T0557,Parapsyche,standard,TRUE,TRUE,PARAPSYCHE,Parapsyche,9,0.003205128205128205,Arthropoda,Insecta,Trichoptera,Hydropsychidae,,,Parapsyche,Filterer,5,cn,5.7,,1997,FALSE
+T0558,Parasmittia,standard,TRUE,FALSE,PARASMITTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Parasmittia,,7,,6.6,,2000,FALSE
+T0559,Paratanytarsus,standard,TRUE,FALSE,PARATANYTARSUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Paratanytarsus,Collector,7,sp,7.7,,1995,FALSE
+T0560,Paratendipes,standard,TRUE,FALSE,PARATENDIPES,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Paratendipes,Collector,7,bu,6.6,,1995,FALSE
+T0561,Paratrichocladius,standard,TRUE,FALSE,PARATRICHOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Paratrichocladius,Collector,7,sp,6.6,Lumped with Cricotopus/Orthocladius in 2014,1995,FALSE
+T0562,Pedicia,standard,TRUE,TRUE,PEDICIA,Pedicia,5,0.0017806267806267807,Arthropoda,Insecta,Diptera,Pediciidae,,,Pedicia,Predator,4,bu,4.8,,2002,FALSE
+T0563,Pediciidae,standard,TRUE,FALSE,PEDICIIDAE,,,,Arthropoda,Insecta,Diptera,Pediciidae,,,,Predator,4,,,,2024,FALSE
+T0564,Pelecorhynchidae,standard,TRUE,FALSE,PELECORHYNCHIDAE,,,,Arthropoda,Insecta,Diptera,Pelecorhynchidae,,,,Predator,3,,,,,FALSE
+T0565,Pelocoris,standard,TRUE,FALSE,PELOCORIS,,,,Arthropoda,Insecta,Hemiptera,Naucoridae,,,Pelocoris,Predator,5,,7,"Added on 6 Nov 07 by DB. Tol val from RBP Appendix B/MACS, addition",2006,FALSE
+T0566,Peltodytes,standard,TRUE,TRUE,PELTODYTES,Peltodytes,3,0.0010683760683760685,Arthropoda,Insecta,Coleoptera,Haliplidae,,,Peltodytes,Shredder,5,"cb, cn",8.9,,1995,FALSE
+T0567,Peltoperla,standard,TRUE,TRUE,PELTOPERLA,Peltoperla,45,0.016025641025641024,Arthropoda,Insecta,Plecoptera,Peltoperlidae,,,Peltoperla,Shredder,2,"cn, sp",1.1,,1995,FALSE
+T0568,Peltoperlidae,standard,TRUE,TRUE,PELTOPERLIDAE,Peltoperlidae,15,0.005341880341880342,Arthropoda,Insecta,Plecoptera,Peltoperlidae,,,,Shredder,2,"cn, sp",1.3,,1995,FALSE
+T0569,Penelomax,standard,TRUE,FALSE,PENELOMAX,,,,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Penelomax,Collector,2,,2,Split from Ephemerella in 2010,2010,FALSE
+T0570,Pentagenia,standard,TRUE,FALSE,PENTAGENIA,,,,Arthropoda,Insecta,Ephemeroptera,Palingeniidae,,,Pentagenia,Collector,4,,3,,2000,FALSE
+T0571,Pentaneura,standard,TRUE,FALSE,PENTANEURA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Pentaneura,Predator,7,sp,6.6,,1995,FALSE
+T0572,Pericoma,standard,TRUE,TRUE,PERICOMA,Pericoma,9,0.003205128205128205,Arthropoda,Insecta,Diptera,Psychodidae,Psychodinae,Pericomaini,Pericoma,Collector,4,,4,,1997,FALSE
+T0573,Pericomaini,standard,TRUE,FALSE,PERICOMAINI,,,,Arthropoda,Insecta,Diptera,Psychodidae,Psychodinae,Pericomaini,,Collector,4,bu,4,,2026,FALSE
+T0574,Pericomini,standard,TRUE,FALSE,PERICOMINI,,,,Arthropoda,Insecta,Diptera,Psychodidae,Psychodinae,Pericomini,,Collector,4,,4,,2025,FALSE
+T0575,Perithemis,standard,TRUE,FALSE,PERITHEMIS,,,,Arthropoda,Insecta,Odonata,Libellulidae,,,Perithemis,Predator,9,sp,4,,2024,FALSE
+T0576,Perlesta,standard,TRUE,TRUE,PERLESTA,Perlesta,258,0.09188034188034189,Arthropoda,Insecta,Plecoptera,Perlidae,,Acroneuriini,Perlesta,Predator,2,cn,1.6,,1995,FALSE
+T0577,Perlidae,standard,TRUE,TRUE,PERLIDAE,Perlidae,51,0.018162393162393164,Arthropoda,Insecta,Plecoptera,Perlidae,,,,Predator,2,cn,2.2,,1995,FALSE
+T0578,Perlinella,standard,TRUE,TRUE,PERLINELLA,Perlinella,2,7.122507122507123e-4,Arthropoda,Insecta,Plecoptera,Perlidae,,Acroneuriini,Perlinella,Predator,1,cn,1.6,,1997,FALSE
+T0579,Perlodidae,standard,TRUE,TRUE,PERLODIDAE,Perlodidae,71,0.025284900284900286,Arthropoda,Insecta,Plecoptera,Perlodidae,,,,Predator,2,cn,2.2,,1995,FALSE
+T0580,Petasidae,standard,FALSE,TRUE,,Petasidae,4,0.0014245014245014246,,,,,,,,,,,,,,
+T0581,Petrophila,standard,TRUE,TRUE,PETROPHILA,Petrophila,64,0.022792022792022793,Arthropoda,Insecta,Lepidoptera,Crambidae,Nymphulinae,Argyractini,Petrophila,Scraper,5,"cb, sw",5,Split from Pyralidae in 2008,2008,FALSE
+T0582,Phaenopsectra,standard,TRUE,FALSE,PHAENOPSECTRA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Phaenopsectra,Collector,7,cn,8.7,,1995,FALSE
+T0583,Phagocata,standard,TRUE,FALSE,PHAGOCATA,,,,Platyhelminthes,Turbellaria,Tricladida,Planariidae,,,Phagocata,Predator,6,sp,8.4,,2000,FALSE
+T0584,Phanogomphus,standard,TRUE,FALSE,PHANOGOMPHUS,,,,Arthropoda,Insecta,Odonata,Gomphidae,,,Phanogomphus,Predator,5,bu,2.2,Split from Gomphus in 2022,2022,FALSE
+T0585,Phasganophora,standard,TRUE,FALSE,PHASGANOPHORA,,,,Arthropoda,Insecta,Plecoptera,Perlidae,,,Phasganophora,Predator,2,cn,2.2,Synonomous with Agnetina,,FALSE
+T0586,Philopotamidae,standard,TRUE,TRUE,PHILOPOTAMIDAE,Philopotamidae,12,0.004273504273504274,Arthropoda,Insecta,Trichoptera,Philopotamidae,,,,Filterer,3,cn,2.6,,1995,FALSE
+T0587,Phryganeidae,standard,TRUE,FALSE,PHRYGANEIDAE,,,,Arthropoda,Insecta,Trichoptera,Phryganeidae,,,,Shredder,5,,4.3,,2000,FALSE
+T0588,Phylocentropus,standard,TRUE,TRUE,PHYLOCENTROPUS,Phylocentropus,5,0.0017806267806267807,Arthropoda,Insecta,Trichoptera,Dipseudopsidae,,,Phylocentropus,Collector,5,bu,5,,1995,FALSE
+T0589,Physa,standard,TRUE,FALSE,PHYSA,,,,Mollusca,Gastropoda,Lymnaeida,Physidae,,,Physa,Scraper,8,cb,7,Name Change to Physa/Physella in 2025,1995,FALSE
+T0590,Physa/Physella,slash,TRUE,FALSE,PHYSA/PHYSELLA,,,,Mollusca,Gastropoda,Lymnaeida,Physidae,,,Physa/Physella,Scraper,8,cb,7,Name Change from Physa in 2025,2025,FALSE
+T0591,Physella,standard,TRUE,TRUE,PHYSELLA,Physella,4,0.0014245014245014246,Mollusca,Gastropoda,Lymnaeida,Physidae,,,Physella,Scraper,8,cb,8,,2007,FALSE
+T0592,Physidae,standard,TRUE,TRUE,PHYSIDAE,Physidae,238,0.08475783475783476,Mollusca,Gastropoda,Lymnaeida,Physidae,,,,Scraper,8,cb,7,,1996,FALSE
+T0593,Pilaria,standard,TRUE,TRUE,PILARIA,Pilaria,5,0.0017806267806267807,Arthropoda,Insecta,Diptera,Limoniidae,,,Pilaria,Predator,4,bu,4.8,,1995,FALSE
+T0594,Piscicola,standard,TRUE,TRUE,PISCICOLA,Piscicola,1,3.5612535612535614e-4,Annelida,Hirudinea,Rhynchobdellida,Piscicolidae,,,Piscicola,Predator,7,sp,,,1995,FALSE
+T0595,Piscicolidae,standard,TRUE,FALSE,PISCICOLIDAE,,,,Annelida,Hirudinea,Rhynchobdellida,Piscicolidae,,,,,7,,7,,2006,FALSE
+T0596,Pisidiidae,standard,TRUE,TRUE,PISIDIIDAE,Pisidiidae,9,0.003205128205128205,Mollusca,Bivalvia,Veneroida,Pisidiidae,,,,Filterer,8,bu,6.5,Consider changing to Sphaeridae in 2025,2011,FALSE
+T0597,Pisidium,standard,TRUE,TRUE,PISIDIUM,Pisidium,4,0.0014245014245014246,Mollusca,Bivalvia,Veneroida,Pisidiidae,,,Pisidium,Filterer,8,bu,5.7,,1995,FALSE
+T0598,Placobdella,standard,TRUE,FALSE,PLACOBDELLA,,,,Annelida,Hirudinea,Rhynchobdellida,Glossiphoniidae,,,Placobdella,Predator,8,,6,,2001,FALSE
+T0599,Planariidae,standard,TRUE,FALSE,PLANARIIDAE,,,,Platyhelminthes,Turbellaria,Tricladida,Planariidae,,,,Predator,6,sp,8.4,,1996,FALSE
+T0600,Planorbella,standard,TRUE,FALSE,PLANORBELLA,,,,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,Planorbella,Scraper,7,cb,7.6,Lumped with Helisoma in 2015,1995,FALSE
+T0601,Planorbidae,standard,TRUE,TRUE,PLANORBIDAE,Planorbidae,127,0.04522792022792023,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,,Scraper,7,cb,7.6,,1995,FALSE
+T0602,Planorbula,standard,TRUE,FALSE,PLANORBULA,,,,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,Planorbula,Scraper,7,cb,,,2025,FALSE
+T0603,Platambus,standard,TRUE,FALSE,PLATAMBUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,Agabinae,Agabini,Platambus,Predator,5,"sw, dv",,,2026,FALSE
+T0604,Plathemis,standard,TRUE,FALSE,PLATHEMIS,,,,Arthropoda,Insecta,Odonata,Libellulidae,,,Plathemis,Predator,9,,3,Addition,2002,FALSE
+T0605,Platycentropus,standard,TRUE,FALSE,PLATYCENTROPUS,,,,Arthropoda,Insecta,Trichoptera,Limnephilidae,,Limnephilini,Platycentropus,Shredder,4,cb,3.4,,1997,FALSE
+T0606,Platysmittia,standard,TRUE,FALSE,PLATYSMITTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Platysmittia,,7,,6.6,,2002,FALSE
+T0607,Plauditus,standard,TRUE,TRUE,PLAUDITUS,Plauditus,101,0.03596866096866097,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Plauditus,Collector,5,"sw, cn",,"Addition due to key change, split from Baetis in 2007",2007,FALSE
+T0608,Plecoptera,standard,TRUE,TRUE,PLECOPTERA,Plecoptera,3,0.0010683760683760685,Arthropoda,Insecta,Plecoptera,,,,,,,,2.4,Addition,2001,FALSE
+T0609,Plectrocnemia,standard,TRUE,TRUE,PLECTROCNEMIA,Plectrocnemia,19,0.006766381766381766,Arthropoda,Insecta,Trichoptera,Polycentropodidae,,,Plectrocnemia,Filterer,6,cn,1.1,"Split from Polycentropus in 2021, recommend lump to Polycentropus SL/Cernotina in 2025",2021,FALSE
+T0610,Pleurocera,standard,TRUE,FALSE,PLEUROCERA,,,,Mollusca,Gastropoda,Neotaenioglossa,Pleuroceridae,,,Pleurocera,Scraper,6,cb,10,Name Change from Goniobasis in 2022,2023,FALSE
+T0611,Pleuroceridae,standard,TRUE,TRUE,PLEUROCERIDAE,Pleuroceridae,183,0.06517094017094018,Mollusca,Gastropoda,Mesogastropoda,Pleuroceridae,,,,,6,,6,,2007,FALSE
+T0612,Podonominae,standard,TRUE,FALSE,PODONOMINAE,,,,Arthropoda,Insecta,Diptera,Chironomidae,,Podonominae,,,7,,,,2004,FALSE
+T0613,Podura,standard,TRUE,FALSE,PODURA,,,,Arthropoda,Collembola,Poduromorpha,Poduridae,,,Podura,Collector,,sk,,,2026,FALSE
+T0614,Polycentropodidae,standard,TRUE,TRUE,POLYCENTROPODIDAE,Polycentropodidae,24,0.008547008547008548,Arthropoda,Insecta,Trichoptera,Polycentropodidae,,,,,6,cn,0.2,,1995,FALSE
+T0615,Polycentropus,standard,TRUE,TRUE,POLYCENTROPUS,Polycentropus,546,0.19444444444444445,Arthropoda,Insecta,Trichoptera,Polycentropodidae,,,Polycentropus,Filterer,6,cn,1.1,recommend lump to Polycentropus SL/Cernotina in 2025,1995,FALSE
+T0616,Polycentropus group,informal,TRUE,FALSE,POLYCENTROPUS GROUP,,,,Arthropoda,Insecta,Trichoptera,Polycentropodidae,,,Polycentropus group,Filterer,6,cn,1.1,"Lumping, added by ESF",2018,FALSE
+T0617,Polycentropus s.l./Cernotina,slash,TRUE,FALSE,POLYCENTROPUS SL/CERNOTINA,,,,Arthropoda,Insecta,Trichoptera,Polycentropodidae,,,Polycentropus SL/Cernotina,Filterer,6,cn,1.1,Lumping of Polycentropus and Plectrocnemia in 2025,2025,FALSE
+T0618,Polymitarcyidae,standard,TRUE,FALSE,POLYMITARCYIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Polymitarcyidae,,,,Collector,2,bu,2,,1995,FALSE
+T0619,Polypedilum,standard,TRUE,FALSE,POLYPEDILUM,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Polypedilum,Shredder,7,"cb, cn",6.3,,1995,FALSE
+T0620,Potamanthidae,standard,TRUE,FALSE,POTAMANTHIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Potamanthidae,,,,,4,,4,,1996,FALSE
+T0621,Potamopyrgus,standard,TRUE,FALSE,POTAMOPYRGUS,,,,Mollusca,Gastropoda,Littorinimorpha,Tateidae,,,Potamopyrgus,Scraper,,,,"Added by ESF 2019, addition",2018,FALSE
+T0622,Potamyia,standard,TRUE,TRUE,POTAMYIA,Potamyia,14,0.004985754985754986,Arthropoda,Insecta,Trichoptera,Hydropsychidae,,,Potamyia,Filterer,5,cn,5.7,,2001,FALSE
+T0623,Potthastia,standard,TRUE,FALSE,POTTHASTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Diamesinae,Diamesini,Potthastia,Collector,7,sp,0,,1995,FALSE
+T0624,Probezzia,standard,TRUE,TRUE,PROBEZZIA,Probezzia,62,0.02207977207977208,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Probezzia,Predator,6,bu,3,Lumped with Bezzia/Palpomyia/Probezzia in 2019,1995,FALSE
+T0625,Procambarus,standard,TRUE,FALSE,PROCAMBARUS,,,,Arthropoda,Malacostraca,Decapoda,Cambaridae,,,Procambarus,Collector,6,,2.8,,2000,FALSE
+T0626,Procladius,standard,TRUE,FALSE,PROCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Procladiini,Procladius,Predator,7,sp,1.2,,1995,FALSE
+T0627,Procloeon,standard,TRUE,TRUE,PROCLOEON,Procloeon,36,0.01282051282051282,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Procloeon,Collector,5,,2.3,,1997,FALSE
+T0628,Prodiamesa,standard,TRUE,FALSE,PRODIAMESA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Prodiamesinae,,Prodiamesa,Collector,7,"bu, sp",6.6,,1995,FALSE
+T0629,Progomphus,standard,TRUE,FALSE,PROGOMPHUS,,,,Arthropoda,Insecta,Odonata,Gomphidae,,,Progomphus,Predator,5,bu,2.2,,1995,FALSE
+T0630,Promenetus,standard,TRUE,FALSE,PROMENETUS,,,,Mollusca,Gastropoda,Lymnaeida,Planorbidae,,,Promenetus,Scraper,7,cb,7.6,,1995,FALSE
+T0631,Promoresia,standard,TRUE,TRUE,PROMORESIA,Promoresia,333,0.11858974358974358,Arthropoda,Insecta,Coleoptera,Elmidae,,,Promoresia,Scraper,5,cn,0,,1995,FALSE
+T0632,Prosimulium,standard,TRUE,TRUE,PROSIMULIUM,Prosimulium,370,0.13176638176638178,Arthropoda,Insecta,Diptera,Simuliidae,,Prosimuliini,Prosimulium,Filterer,7,cn,2.4,,1995,FALSE
+T0633,Prostoia,standard,TRUE,TRUE,PROSTOIA,Prostoia,50,0.017806267806267807,Arthropoda,Insecta,Plecoptera,Nemouridae,,,Prostoia,Shredder,2,"sp, cn",4.5,,1995,FALSE
+T0634,Prostoma,standard,TRUE,TRUE,PROSTOMA,Prostoma,16,0.005698005698005698,Nemertea,Enopla,Hoplonemertea,Tetrastemmatidae,,,Prostoma,Predator,,,7.3,,1995,FALSE
+T0635,Protoplasa,standard,TRUE,TRUE,PROTOPLASA,Protoplasa,2,7.122507122507123e-4,Arthropoda,Insecta,Diptera,Tanyderidae,,,Protoplasa,Collector,,,5,,2003,FALSE
+T0636,Protoptila,standard,TRUE,TRUE,PROTOPTILA,Protoptila,13,0.004629629629629629,Arthropoda,Insecta,Trichoptera,Glossosomatidae,,,Protoptila,Scraper,1,cn,2.8,"Added Oct 2011 by MTK, addition",2011,FALSE
+T0637,Psectrocladius,standard,TRUE,FALSE,PSECTROCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Psectrocladius,Shredder,7,"sp, bu",6.6,,1995,FALSE
+T0638,Psectrotanypus,standard,TRUE,FALSE,PSECTROTANYPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Macropelopiini,Psectrotanypus,Predator,7,bu,6.6,,2000,FALSE
+T0639,Psephenidae,standard,TRUE,FALSE,PSEPHENIDAE,,,,Arthropoda,Insecta,Coleoptera,Psephenidae,,,,,4,,4,,1995,FALSE
+T0640,Psephenus,standard,TRUE,TRUE,PSEPHENUS,Psephenus,1795,0.6392450142450142,Arthropoda,Insecta,Coleoptera,Psephenidae,,,Psephenus,Scraper,4,cn,4.4,,1995,FALSE
+T0641,Pseudochironomus,standard,TRUE,FALSE,PSEUDOCHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Pseudochironomini,Pseudochironomus,Collector,7,,6.6,,2002,FALSE
+T0642,Pseudocloeon,standard,TRUE,TRUE,PSEUDOCLOEON,Pseudocloeon,12,0.004273504273504274,Arthropoda,Insecta,Ephemeroptera,Baetidae,,,Pseudocloeon,Scraper,5,"sw,cn",4,"Split from Baetis in 2015, Split to Labiobaetis in 2018",2012,FALSE
+T0643,Pseudolimnophila,standard,TRUE,TRUE,PSEUDOLIMNOPHILA,Pseudolimnophila,46,0.01638176638176638,Arthropoda,Insecta,Diptera,Limoniidae,,,Pseudolimnophila,Predator,4,bu,2.8,,1995,FALSE
+T0644,Pseudorthocladius,standard,TRUE,FALSE,PSEUDORTHOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Pseudorthocladius,Collector,7,sp,6,,1995,FALSE
+T0645,Pseudosmittia,standard,TRUE,FALSE,PSEUDOSMITTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Pseudosmittia,Collector,7,sp,6.6,,2002,FALSE
+T0646,Pseudosuccinea,standard,TRUE,FALSE,PSEUDOSUCCINEA,,,,Mollusca,Gastropoda,Lymnaeida,Lymnaeidae,,,Pseudosuccinea,Collector,6,cb,6.3,Lumped with Lymnaea in 2022,1995,FALSE
+T0647,Psilometriocnemus,standard,TRUE,FALSE,PSILOMETRIOCNEMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Psilometriocnemus,Collector,7,sp,6.6,,1995,FALSE
+T0648,Psilotreta,standard,TRUE,TRUE,PSILOTRETA,Psilotreta,158,0.05626780626780627,Arthropoda,Insecta,Trichoptera,Odontoceridae,,,Psilotreta,Scraper,0,sp,0.9,,1995,FALSE
+T0649,Psychoda,standard,TRUE,TRUE,PSYCHODA,Psychoda,3,0.0010683760683760685,Arthropoda,Insecta,Diptera,Psychodidae,,,Psychoda,Collector,4,bu,4,,2000,FALSE
+T0650,Psychodidae,standard,TRUE,FALSE,PSYCHODIDAE,,,,Arthropoda,Insecta,Diptera,Psychodidae,,,,Collector,4,,4,,2001,FALSE
+T0651,Psychodini,standard,TRUE,FALSE,PSYCHODINI,,,,Arthropoda,Insecta,Diptera,Psychodidae,,Psychodini,,Collector,4,,4,,2025,FALSE
+T0652,Psychomyia,standard,TRUE,TRUE,PSYCHOMYIA,Psychomyia,154,0.054843304843304845,Arthropoda,Insecta,Trichoptera,Psychomyiidae,,,Psychomyia,Collector,2,cn,4.9,,1995,FALSE
+T0653,Psychomyiidae,standard,TRUE,TRUE,PSYCHOMYIIDAE,Psychomyiidae,3,0.0010683760683760685,Arthropoda,Insecta,Trichoptera,Psychomyiidae,,,,,2,,4.9,,2002,FALSE
+T0654,Pteronarcyidae,standard,TRUE,FALSE,PTERONARCYIDAE,,,,Arthropoda,Insecta,Plecoptera,Pteronarcyidae,,,,,2,,2,,2007,FALSE
+T0655,Pteronarcys,standard,TRUE,TRUE,PTERONARCYS,Pteronarcys,257,0.09152421652421652,Arthropoda,Insecta,Plecoptera,Pteronarcyidae,,Pteronarcini,Pteronarcys,Shredder,2,"cn, sp",1.1,,1995,FALSE
+T0656,Ptilodactylidae,standard,TRUE,FALSE,PTILODACTYLIDAE,,,,Arthropoda,Insecta,Coleoptera,Ptilodactylidae,,,,,4,,4,,1995,FALSE
+T0657,Ptilostomis,standard,TRUE,FALSE,PTILOSTOMIS,,,,Arthropoda,Insecta,Trichoptera,Phryganeidae,,,Ptilostomis,Shredder,5,cb,4.3,,1995,FALSE
+T0658,Ptychoptera,standard,TRUE,FALSE,PTYCHOPTERA,,,,Arthropoda,Insecta,Diptera,Ptychopteridae,,,Ptychoptera,Collector,7,,4,,2000,FALSE
+T0659,Ptychopteridae,standard,TRUE,FALSE,PTYCHOPTERIDAE,,,,Arthropoda,Insecta,Diptera,Ptychopteridae,,,,,8,,8,,2003,FALSE
+T0660,Pycnopsyche,standard,TRUE,TRUE,PYCNOPSYCHE,Pycnopsyche,55,0.019586894586894586,Arthropoda,Insecta,Trichoptera,Limnephilidae,,Stenophylacini,Pycnopsyche,Shredder,4,"sp, cb, cn",3.1,,1995,FALSE
+T0661,Pyralidae,standard,TRUE,TRUE,PYRALIDAE,Pyralidae,2,7.122507122507123e-4,Arthropoda,Insecta,Lepidoptera,Pyralidae,,,,Shredder,5,cb,6.7,,1995,FALSE
+T0662,Pyroderces,standard,TRUE,FALSE,PYRODERCES,,,,Arthropoda,Insecta,Lepidoptera,Cosmopterygidae,,,Pyroderces,Shredder,6,bu,6.7,,1995,FALSE
+T0663,Quistradrilus,standard,TRUE,FALSE,QUISTRADRILUS,,,,Annelida,Clitellata,Tubificida,Naididae,,,Quistradrilus,,10,,,"Entered on Nov 6 07 by DB; no ecological information available, addition",2006,FALSE
+T0664,Radix,standard,TRUE,FALSE,RADIX,,,,Mollusca,Gastropoda,Lymnaeida,Lymnaeidae,,,Radix,Collector,6,cb,6.9,,1995,FALSE
+T0665,Ranatra,standard,TRUE,FALSE,RANATRA,,,,Arthropoda,Insecta,Hemiptera,Nepidae,,,Ranatra,Predator,,,5.6,,2000,FALSE
+T0666,Remenus,standard,TRUE,TRUE,REMENUS,Remenus,21,0.007478632478632479,Arthropoda,Insecta,Plecoptera,Perlodidae,,,Remenus,,2,,,,2019,FALSE
+T0667,Rhabdomastix,standard,TRUE,TRUE,RHABDOMASTIX,Rhabdomastix,2,7.122507122507123e-4,Arthropoda,Insecta,Diptera,Limoniidae,,,Rhabdomastix,,4,bu,4.8,,2001,FALSE
+T0668,Rhagovelia,standard,TRUE,TRUE,RHAGOVELIA,Rhagovelia,15,0.005341880341880342,Arthropoda,Insecta,Hemiptera,Veliidae,,,Rhagovelia,Predator,6,sk,6,,1995,FALSE
+T0669,Rhantus,standard,TRUE,FALSE,RHANTUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Rhantus,Predator,5,sw,5.4,,2001,FALSE
+T0670,Rheocricotopus,standard,TRUE,FALSE,RHEOCRICOTOPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Rheocricotopus,Collector,7,sp,6.2,,1995,FALSE
+T0671,Rheopelopia,standard,TRUE,FALSE,RHEOPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Rheopelopia,Predator,7,sp,6.6,,1995,FALSE
+T0672,Rheosmittia,standard,TRUE,FALSE,RHEOSMITTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Rheosmittia,,7,,6.6,,1997,FALSE
+T0673,Rheotanytarsus,standard,TRUE,FALSE,RHEOTANYTARSUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Rheotanytarsus,Filterer,7,cn,7.2,,1995,FALSE
+T0674,Rhithrogena,standard,TRUE,TRUE,RHITHROGENA,Rhithrogena,184,0.06552706552706553,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Rhithrogena,Collector,3,cn,0,Addition,2005,FALSE
+T0675,Rhithrogenia,standard,FALSE,TRUE,,Rhithrogenia,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0676,Rhyacophila,standard,TRUE,TRUE,RHYACOPHILA,Rhyacophila,712,0.2535612535612536,Arthropoda,Insecta,Trichoptera,Rhyacophilidae,,,Rhyacophila,Predator,1,cn,2.1,,1995,FALSE
+T0677,Rhyacophilidae,standard,TRUE,FALSE,RHYACOPHILIDAE,,,,Arthropoda,Insecta,Trichoptera,Rhyacophilidae,,,,,1,,1,,1995,FALSE
+T0678,Robackia,standard,TRUE,FALSE,ROBACKIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Robackia,Collector,7,,,,2003,FALSE
+T0679,Roederiodes,standard,FALSE,TRUE,,Roederiodes,12,0.004273504273504274,,,,,,,,,,,,,,
+T0680,Saetheria,standard,TRUE,FALSE,SAETHERIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Saetheria,Collector,7,bu,6.6,,1997,FALSE
+T0681,Saldidae,standard,TRUE,FALSE,SALDIDAE,,,,Arthropoda,Insecta,Hemiptera,Saldidae,,,,Predator,10,,6,,2000,FALSE
+T0682,Sarcophagidae,standard,TRUE,FALSE,SARCOPHAGIDAE,,,,Arthropoda,Insecta,Diptera,Sarcophagidae,,,,,,,,"Found in CT data only, not MBSS",2001,FALSE
+T0683,Sciomyzidae,standard,TRUE,FALSE,SCIOMYZIDAE,,,,Arthropoda,Insecta,Diptera,Sciomyzidae,,,,Predator,10,bu,6,,2001,FALSE
+T0684,Scirtidae,standard,TRUE,FALSE,SCIRTIDAE,,,,Arthropoda,Insecta,Coleoptera,Scirtidae,,,,Collector,7,"cb, sp",4,,1995,FALSE
+T0685,Scleroprocta,standard,TRUE,FALSE,SCLEROPROCTA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Scleroprocta,Collector,4,bu,,,2022,FALSE
+T0686,Sericostomatidae,standard,TRUE,FALSE,SERICOSTOMATIDAE,,,,Arthropoda,Insecta,Trichoptera,Sericostomatidae,,,,,3,,3,,2001,FALSE
+T0687,Serratella,standard,TRUE,TRUE,SERRATELLA,Serratella,681,0.24252136752136752,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Serratella,Collector,2,cn,2.8,,1995,FALSE
+T0688,Setodes,standard,FALSE,TRUE,,Setodes,4,0.0014245014245014246,,,,,,,,,,,,,,
+T0689,Shipsa,standard,TRUE,FALSE,SHIPSA,,,,Arthropoda,Insecta,Plecoptera,Nemouridae,,,Shipsa,Shredder,2,"sp, cn",2.9,,1995,FALSE
+T0690,Sialidae,standard,TRUE,FALSE,SIALIDAE,,,,Arthropoda,Insecta,Megaloptera,Sialidae,,,,Predator,4,"bu, cb, cn",1.9,,1995,FALSE
+T0691,Sialis,standard,TRUE,TRUE,SIALIS,Sialis,288,0.10256410256410256,Arthropoda,Insecta,Megaloptera,Sialidae,,,Sialis,Predator,4,"bu, cb, cn",1.9,,1995,FALSE
+T0692,Sigara,standard,TRUE,FALSE,SIGARA,,,,Arthropoda,Insecta,Hemiptera,Corixidae,,,Sigara,Collector,5,"sw, cb",9,,2023,FALSE
+T0693,Simuliidae,standard,TRUE,TRUE,SIMULIIDAE,Simuliidae,9,0.003205128205128205,Arthropoda,Insecta,Diptera,Simuliidae,,,,Filterer,7,cn,3.2,,1995,FALSE
+T0694,Simulium,standard,TRUE,TRUE,SIMULIUM,Simulium,907,0.323005698005698,Arthropoda,Insecta,Diptera,Simuliidae,,Simuliini,Simulium,Filterer,7,cn,5.7,,1995,FALSE
+T0695,Siphlonuridae,standard,TRUE,FALSE,SIPHLONURIDAE,,,,Arthropoda,Insecta,Ephemeroptera,Siphlonuridae,,,,Collector,7,"sw, cb",7,,2004,FALSE
+T0696,Siphlonurus,standard,TRUE,TRUE,SIPHLONURUS,Siphlonurus,3,0.0010683760683760685,Arthropoda,Insecta,Ephemeroptera,Siphlonuridae,,,Siphlonurus,Collector,7,"sw, cb",7,,1995,FALSE
+T0697,Siphloplecton,standard,TRUE,FALSE,SIPHLOPLECTON,,,,Arthropoda,Insecta,Ephemeroptera,Metretopodidae,,,Siphloplecton,Predator,2,"sw, cn",2,,1995,FALSE
+T0698,Sisyridae,standard,TRUE,FALSE,SISYRIDAE,,,,Arthropoda,Insecta,Neuroptera,Sisyridae,,,,,,,,,1995,FALSE
+T0699,Sminthuridae,standard,TRUE,FALSE,SMINTHURIDAE,,,,Arthropoda,Collembola,Collembola,Sminthuridae,,,,,,,,,2017,FALSE
+T0700,Smittia,standard,TRUE,FALSE,SMITTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Smittia,Collector,7,bu,6.6,,2000,FALSE
+T0701,Somatochlora,standard,TRUE,FALSE,SOMATOCHLORA,,,,Arthropoda,Insecta,Odonata,Corduliidae,,,Somatochlora,Predator,3,sp,1,,1995,FALSE
+T0702,Soyedina,standard,TRUE,TRUE,SOYEDINA,Soyedina,22,0.007834757834757835,Arthropoda,Insecta,Plecoptera,Nemouridae,,,Soyedina,Shredder,2,"sp, cn",2.9,,1995,FALSE
+T0703,Sperchopsis,standard,TRUE,FALSE,SPERCHOPSIS,,,,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Sperchopsis,Collector,5,cn,4.1,,1995,FALSE
+T0704,Sphaeriidae,standard,TRUE,TRUE,SPHAERIIDAE,Sphaeriidae,387,0.13782051282051283,Mollusca,Bivalvia,Veneroida,Sphaeriidae,,,,Filterer,8,bu,6.5,,1995,FALSE
+T0705,Sphaerium,standard,TRUE,FALSE,SPHAERIUM,,,,Mollusca,Bivalvia,Veneroida,Pisidiidae,,,Sphaerium,Filterer,8,bu,5.5,Recommend lump to Musculium/Spharium in 2025,1995,FALSE
+T0706,Sphaeromias,standard,TRUE,FALSE,SPHAEROMIAS,,,,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Sphaeromias,Predator,6,bu,3.6,Lumped with Bezzia/Palpomyia/Probezzia in 2018,1995,FALSE
+T0707,Spirosperma,standard,TRUE,FALSE,SPIROSPERMA,,,,Annelida,Clitellata,Tubificida,Naididae,,,Spirosperma,Collector,10,cn,6.6,,1996,FALSE
+T0708,Stactobiella,standard,TRUE,TRUE,STACTOBIELLA,Stactobiella,18,0.00641025641025641,Arthropoda,Insecta,Trichoptera,Hydroptilidae,,,Stactobiella,Shredder,4,"cb,sp",2,"Added Sept. 7, 2017, addition",2012,FALSE
+T0709,Stagnicola,standard,TRUE,FALSE,STAGNICOLA,,,,Mollusca,Gastropoda,Lymnaeida,Lymnaeidae,,,Stagnicola,Scraper,6,cb,7.8,Lumped with Lymnaea in 2019,1995,FALSE
+T0710,Stegopterna,standard,TRUE,TRUE,STEGOPTERNA,Stegopterna,11,0.003917378917378918,Arthropoda,Insecta,Diptera,Simuliidae,,Prosimuliini,Stegopterna,Filterer,7,cn,2.4,,1995,FALSE
+T0711,Stempellina,standard,TRUE,FALSE,STEMPELLINA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Stempellina,Collector,7,cb,6.6,,2000,FALSE
+T0712,Stempellinella,standard,TRUE,FALSE,STEMPELLINELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Stempellinella,Collector,7,"cb, sp, cn",4.2,,1995,FALSE
+T0713,Stenacron,standard,TRUE,TRUE,STENACRON,Stenacron,722,0.2571225071225071,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Stenacron,Collector,3,cn,2,,1995,FALSE
+T0714,Stenelmis,standard,TRUE,TRUE,STENELMIS,Stenelmis,1818,0.6474358974358975,Arthropoda,Insecta,Coleoptera,Elmidae,,,Stenelmis,Scraper,5,cn,7.1,,1995,FALSE
+T0715,Stenochironomus,standard,TRUE,FALSE,STENOCHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Stenochironomus,Shredder,7,bu,7.9,,1995,FALSE
+T0716,Stenonema,standard,TRUE,TRUE,STENONEMA,Stenonema,379,0.13497150997150997,Arthropoda,Insecta,Ephemeroptera,Heptageniidae,,,Stenonema,Scraper,3,cn,4.6,,1995,FALSE
+T0717,Stenopelmus,standard,TRUE,FALSE,STENOPELMUS,,,,Arthropoda,Insecta,Coleoptera,Curculionidae,,,Stenopelmus,Shredder,,cn,6,"Added February 2014 by MTK, addition",2014,FALSE
+T0718,Stictochironomus,standard,TRUE,FALSE,STICTOCHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Stictochironomus,Collector,7,bu,9.2,,1995,FALSE
+T0719,Stilobezzia,standard,TRUE,TRUE,STILOBEZZIA,Stilobezzia,4,0.0014245014245014246,Arthropoda,Insecta,Diptera,Ceratopogonidae,,,Stilobezzia,Predator,6,sp,3.6,Lumped with Ceratopogon/Culicoides/Stilobezzia in 2021,2000,FALSE
+T0720,Stilocladius,standard,TRUE,FALSE,STILOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Stilocladius,Collector,7,sp,6.6,,2000,FALSE
+T0721,Stratiomyidae,standard,TRUE,FALSE,STRATIOMYIDAE,,,,Arthropoda,Insecta,Diptera,Stratiomyidae,,,,Collector,4,,,,2004,FALSE
+T0722,Stratiomys,standard,TRUE,FALSE,STRATIOMYS,,,,Arthropoda,Insecta,Diptera,Stratiomyidae,,,Stratiomys,Collector,4,"sp, bu",2.8,,1995,FALSE
+T0723,Strophopteryx,standard,TRUE,TRUE,STROPHOPTERYX,Strophopteryx,39,0.013888888888888888,Arthropoda,Insecta,Plecoptera,Taeniopterygidae,,,Strophopteryx,Shredder,2,"sp, cn",3.3,,1995,FALSE
+T0724,Stygobromus,standard,TRUE,FALSE,STYGOBROMUS,,,,Arthropoda,Malacostraca,Amphipoda,Crangonyctidae,,,Stygobromus,Collector,4,,4,"Added 7 Oct 2008 MTK, name change from Stygonectes",2008,FALSE
+T0725,Stygonectes,standard,FALSE,TRUE,,Stygonectes,4,0.0014245014245014246,,,,,,,,,,,,,,
+T0726,Stylogomphus,standard,TRUE,TRUE,STYLOGOMPHUS,Stylogomphus,146,0.051994301994301995,Arthropoda,Insecta,Odonata,Gomphidae,,,Stylogomphus,Predator,5,bu,2.2,,1995,FALSE
+T0727,Stylurus,standard,TRUE,TRUE,STYLURUS,Stylurus,4,0.0014245014245014246,Arthropoda,Insecta,Odonata,Gomphidae,,,Stylurus,Predator,5,bu,,,2023,FALSE
+T0728,Sublettea,standard,TRUE,FALSE,SUBLETTEA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Sublettea,Collector,7,,10,,1995,FALSE
+T0729,Suphisellus,standard,TRUE,FALSE,SUPHISELLUS,,,,Arthropoda,Insecta,Coleoptera,Noteridae,,,Suphisellus,Predator,,cb,,"AA County Addition, confirmed by Neal",2024,FALSE
+T0730,Suwallia,standard,FALSE,TRUE,,Suwallia,6,0.002136752136752137,,,,,,,,,,,,,,
+T0731,Sweltsa,standard,TRUE,TRUE,SWELTSA,Sweltsa,391,0.13924501424501423,Arthropoda,Insecta,Plecoptera,Chloroperlidae,,,Sweltsa,Predator,1,cn,1.9,,1995,FALSE
+T0732,Symposiocladius,standard,TRUE,FALSE,SYMPOSIOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Symposiocladius,Predator,7,sp,4.8,,2016,FALSE
+T0733,Sympotthastia,standard,TRUE,FALSE,SYMPOTTHASTIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Diamesinae,Diamesini,Sympotthastia,Collector,7,sp,8.2,,1995,FALSE
+T0734,Syndiamesa,standard,TRUE,FALSE,SYNDIAMESA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Diamesinae,Diamesini,Syndiamesa,,7,sp,6.6,,1996,FALSE
+T0735,Synorthocladius,standard,TRUE,FALSE,SYNORTHOCLADIUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Synorthocladius,Collector,7,,6.6,,2001,FALSE
+T0736,Synurella,standard,TRUE,FALSE,SYNURELLA,,,,Arthropoda,Malacostraca,Amphipoda,Crangonyctidae,,,Synurella,,4,,0.4,,2000,FALSE
+T0737,Syrphidae,standard,TRUE,FALSE,SYRPHIDAE,,,,Arthropoda,Insecta,Diptera,Syrphidae,,,,Collector,10,,,,2000,FALSE
+T0738,Tabanidae,standard,TRUE,TRUE,TABANIDAE,Tabanidae,11,0.003917378917378918,Arthropoda,Insecta,Diptera,Tabanidae,,,,Predator,6,,2.8,,1995,FALSE
+T0739,Tabanus,standard,TRUE,TRUE,TABANUS,Tabanus,18,0.00641025641025641,Arthropoda,Insecta,Diptera,Tabanidae,,,Tabanus,Predator,6,"sp, bu",2.8,,1995,FALSE
+T0740,Taenionema,standard,TRUE,TRUE,TAENIONEMA,Taenionema,33,0.011752136752136752,Arthropoda,Insecta,Plecoptera,Taeniopterygidae,,,Taenionema,Scraper,2,"sp, cn",2,Recommend lump to Oemopteryx/Taenionema in 2025,2008,FALSE
+T0741,Taeniopterygidae,standard,TRUE,TRUE,TAENIOPTERYGIDAE,Taeniopterygidae,61,0.021723646723646725,Arthropoda,Insecta,Plecoptera,Taeniopterygidae,,,,Shredder,2,,3.1,,1996,FALSE
+T0742,Taeniopteryx,standard,TRUE,TRUE,TAENIOPTERYX,Taeniopteryx,325,0.11574074074074074,Arthropoda,Insecta,Plecoptera,Taeniopterygidae,,,Taeniopteryx,Shredder,2,"sp, cn",4.8,,1995,FALSE
+T0743,Tallaperla,standard,TRUE,TRUE,TALLAPERLA,Tallaperla,53,0.018874643874643875,Arthropoda,Insecta,Plecoptera,Peltoperlidae,,,Tallaperla,Shredder,2,"cn, sp",1.5,,1995,FALSE
+T0744,Tanyderidae,standard,TRUE,FALSE,TANYDERIDAE,,,,Arthropoda,Insecta,Diptera,Tanyderidae,,,,,,,,,2003,FALSE
+T0745,Tanypodinae,standard,TRUE,FALSE,TANYPODINAE,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,,,Predator,7,,7.5,,1995,FALSE
+T0746,Tanypus,standard,TRUE,FALSE,TANYPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Tanypodini,Tanypus,Predator,7,,6.6,,1997,FALSE
+T0747,Tanytarsini,standard,TRUE,FALSE,TANYTARSINI,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,,Collector,7,,3.5,,1995,FALSE
+T0748,Tanytarsini genus A,informal,TRUE,FALSE,TANYTARSINI GENUS A,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Tanytarsini Genus A,,7,,,"Charles County Addition, confirmed by Neal",2025,FALSE
+T0749,Tanytarsus,standard,TRUE,FALSE,TANYTARSUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Tanytarsus,Filterer,7,"cb, cn",4.9,,1995,FALSE
+T0750,Teloganopsis,standard,TRUE,TRUE,TELOGANOPSIS,Teloganopsis,83,0.02955840455840456,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Teloganopsis,Collector,2,,,Split from Serratella deficiens in 2011,2011,FALSE
+T0751,Tetragoneuria,standard,TRUE,FALSE,TETRAGONEURIA,,,,Arthropoda,Insecta,Odonata,Corduliidae,,,Tetragoneuria,Predator,3,sp,8.5,"Added 6 November 07 DB, addition",2007,FALSE
+T0752,Tetrastemmatidae,standard,TRUE,FALSE,TETRASTEMMATIDAE,,,,Nemertea,Enopla,Hoplonemertea,Tetrastemmatidae,,,,Predator,,,7.3,,1997,FALSE
+T0753,Thienemanniella,standard,TRUE,FALSE,THIENEMANNIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Thienemanniella,Collector,7,sp,5.1,,1995,FALSE
+T0754,Thienemannimyia,standard,TRUE,FALSE,THIENEMANNIMYIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Thienemannimyia,Predator,7,sp,6.7,,1995,FALSE
+T0755,Thienemannimyia group,informal,TRUE,FALSE,THIENEMANNIMYIA GROUP,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,,Thienemannimyia group,Predator,7,sp,8.2,,2001,FALSE
+T0756,Timpanoga,standard,TRUE,FALSE,TIMPANOGA,,,,Arthropoda,Insecta,Ephemeroptera,Ephemerellidae,,,Timpanoga,Collector,2,sp,2.6,Name Change to Danella in 2008,1996,FALSE
+T0757,Tipula,standard,TRUE,TRUE,TIPULA,Tipula,220,0.07834757834757834,Arthropoda,Insecta,Diptera,Tipulidae,,,Tipula,Shredder,4,bu,6.7,,1995,FALSE
+T0758,Tipulidae,standard,TRUE,TRUE,TIPULIDAE,Tipulidae,7,0.002492877492877493,Arthropoda,Insecta,Diptera,Tipulidae,,,,Predator,4,"bu, sp",4.8,,1995,FALSE
+T0759,Tortricidae,standard,TRUE,FALSE,TORTRICIDAE,,,,Arthropoda,Insecta,Lepidoptera,Tortricidae,,,,Shredder,5,"bu, cb",6.7,,1995,FALSE
+T0760,Trepaxonemata,standard,TRUE,FALSE,TREPAXONEMATA,,,,Platyhelminthes,Turbellaria,,,,,,Predator,,sp,,,2025,FALSE
+T0761,Trepobates,standard,TRUE,FALSE,TREPOBATES,,,,Arthropoda,Insecta,Hemiptera,Gerridae,,,Trepobates,Predator,5,sk,6,,1995,FALSE
+T0762,Triaenodes,standard,TRUE,TRUE,TRIAENODES,Triaenodes,9,0.003205128205128205,Arthropoda,Insecta,Trichoptera,Leptoceridae,,Triaenodini,Triaenodes,Shredder,4,"sw, cb",5,,1995,FALSE
+T0763,Tribelos,standard,TRUE,FALSE,TRIBELOS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Tribelos,Collector,7,bu,7,,1995,FALSE
+T0764,Trichoclinocera,standard,TRUE,TRUE,TRICHOCLINOCERA,Trichoclinocera,46,0.01638176638176638,Arthropoda,Insecta,Diptera,Empididae,,,Trichoclinocera,Predator,6,cn,,,2025,FALSE
+T0765,Trichocorixa,standard,TRUE,TRUE,TRICHOCORIXA,Trichocorixa,2,7.122507122507123e-4,Arthropoda,Insecta,Hemiptera,Corixidae,,,Trichocorixa,Predator,5,"sw, cb",5.6,,1995,FALSE
+T0766,Trichoptera,standard,TRUE,TRUE,TRICHOPTERA,Trichoptera,2,7.122507122507123e-4,Arthropoda,Insecta,Trichoptera,,,,,,,,4.6,,1995,FALSE
+T0767,Tricorythodes,standard,TRUE,TRUE,TRICORYTHODES,Tricorythodes,270,0.09615384615384616,Arthropoda,Insecta,Ephemeroptera,Leptohyphidae,,,Tricorythodes,Collector,6,"sp, cn",4,"Added 6 November 07 DB, addition",2007,FALSE
+T0768,Tricyphona,standard,TRUE,FALSE,TRICYPHONA,,,,Arthropoda,Insecta,Diptera,Limoniidae,Pediciinae,Pediciini,Tricyphona,Predator,4,bu,,,2026,FALSE
+T0769,Trissopelopia,standard,TRUE,FALSE,TRISSOPELOPIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Trissopelopia,Predator,7,sp,4.1,,1995,FALSE
+T0770,Tropisternus,standard,TRUE,TRUE,TROPISTERNUS,Tropisternus,2,7.122507122507123e-4,Arthropoda,Insecta,Coleoptera,Hydrophilidae,,,Tropisternus,Collector,5,cb,4.1,,1997,FALSE
+T0771,Truncatelloidea,standard,TRUE,FALSE,TRUNCATELLOIDEA,,,,Mollusca,Gastropoda,Neotaenioglossa,,,Truncatelloidea,,Scraper,,cb,9,,2025,FALSE
+T0772,Tubifex,standard,TRUE,FALSE,TUBIFEX,,,,Annelida,Clitellata,Tubificida,Naididae,,,Tubifex,Collector,10,,,Addition,2005,FALSE
+T0773,Tubificidae,standard,TRUE,TRUE,TUBIFICIDAE,Tubificidae,31,0.01103988603988604,Annelida,Clitellata,Tubificida,Tubificidae,,,,Collector,10,cn,8.4,,1995,FALSE
+T0774,Tubificinae,standard,TRUE,FALSE,TUBIFICINAE,,,,Annelida,Clitellata,Tubificida,Naididae,Tubificinae,,,Collector,10,cn,8.4,,2025,FALSE
+T0775,Turbellaria,standard,TRUE,TRUE,TURBELLARIA,Turbellaria,458,0.1631054131054131,Platyhelminthes,Turbellaria,,,,,,Predator,4,sp,4,,1995,FALSE
+T0776,Tvetenia,standard,TRUE,FALSE,TVETENIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Tvetenia,Collector,7,sp,5.1,,1995,FALSE
+T0777,Twinnia,standard,FALSE,TRUE,,Twinnia,7,0.002492877492877493,,,,,,,,,,,,,,
+T0778,Uenoidae,standard,TRUE,FALSE,UENOIDAE,,,,Arthropoda,Insecta,Trichoptera,Uenoidae,,,,,3,cn,2.7,,1996,FALSE
+T0779,Ulomorpha,standard,TRUE,FALSE,ULOMORPHA,,,,Arthropoda,Insecta,Diptera,Limoniidae,,,Ulomorpha,Predator,4,bu,,,2023,FALSE
+T0780,Unionidae,standard,TRUE,TRUE,UNIONIDAE,Unionidae,3,0.0010683760683760685,Mollusca,Bivalvia,Unionoida,Unionidae,,,,Filterer,6,bu,6,,1995,FALSE
+T0781,Unniella,standard,TRUE,FALSE,UNNIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Unniella,Collector,7,,6.6,,1995,FALSE
+T0782,Utaperla,standard,FALSE,TRUE,,Utaperla,2,7.122507122507123e-4,,,,,,,,,,,,,,
+T0783,Uvarus,standard,TRUE,FALSE,UVARUS,,,,Arthropoda,Insecta,Coleoptera,Dytiscidae,,,Uvarus,Predator,5,"sw, cb",5.4,,,FALSE
+T0784,Valvata,standard,TRUE,FALSE,VALVATA,,,,Mollusca,Gastropoda,Heterostropha,Valvatidae,,,Valvata,,,,9,,1995,FALSE
+T0785,Valvatidae,standard,TRUE,TRUE,VALVATIDAE,Valvatidae,5,0.0017806267806267807,Mollusca,Gastropoda,Mesogastropoda,Valvatidae,,,,,,,,,1995,FALSE
+T0786,Veliidae,standard,TRUE,FALSE,VELIIDAE,,,,Arthropoda,Insecta,Hemiptera,Veliidae,,,,,6,,6,,1995,FALSE
+T0787,Veneroida,standard,TRUE,FALSE,VENEROIDA,,,,Mollusca,Bivalvia,Veneroida,,,,,,,,,,1995,FALSE
+T0788,Viviparidae,standard,TRUE,TRUE,VIVIPARIDAE,Viviparidae,21,0.007478632478632479,Mollusca,Gastropoda,Architaenioglossa,Viviparidae,,,,,6,,,,2003,FALSE
+T0789,Viviparus,standard,TRUE,FALSE,VIVIPARUS,,,,Mollusca,Gastropoda,Architaenioglossa,Viviparidae,,,Viviparus,Scraper,6,cb,1,,1995,FALSE
+T0790,Wormaldia,standard,TRUE,TRUE,WORMALDIA,Wormaldia,16,0.005698005698005698,Arthropoda,Insecta,Trichoptera,Philopotamidae,,,Wormaldia,Filterer,3,cn,1.8,,1995,FALSE
+T0791,Xenochironomus,standard,TRUE,FALSE,XENOCHIRONOMUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Chironomini,Xenochironomus,Predator,7,bu,,,2004,FALSE
+T0792,Xylotopus,standard,TRUE,FALSE,XYLOTOPUS,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Xylotopus,Shredder,7,bu,6.6,,1995,FALSE
+T0793,Yugus,standard,TRUE,TRUE,YUGUS,Yugus,26,0.009259259259259259,Arthropoda,Insecta,Plecoptera,Perlodidae,,Perlodini,Yugus,Predator,2,cn,2,,2003,FALSE
+T0794,Zalutschia,standard,TRUE,FALSE,ZALUTSCHIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Orthocladiinae,,Zalutschia,Shredder,7,,6.6,,2001,FALSE
+T0795,Zavrelia,standard,TRUE,FALSE,ZAVRELIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Zavrelia,Collector,7,"cb, sp, cn",6.6,,1995,FALSE
+T0796,Zavreliella,standard,TRUE,FALSE,ZAVRELIELLA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Chironominae,Tanytarsini,Zavreliella,,7,bu,,,2023,FALSE
+T0797,Zavrelimyia,standard,TRUE,FALSE,ZAVRELIMYIA,,,,Arthropoda,Insecta,Diptera,Chironomidae,Tanypodinae,Pentaneurini,Zavrelimyia,Predator,7,sp,5.3,,1995,FALSE
+T0798,Zoraena,standard,TRUE,FALSE,ZORAENA,,,,Arthropoda,Insecta,Odonata,Cordulegastridae,,,Zoraena,Predator,3,bu,2.4,Name Change from Cordulegaster in 2026,2026,FALSE

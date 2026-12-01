@@ -1,0 +1,2259 @@
+unit_id,taxon_id,list_name,query_name,search_name,label,source,counts_strict,counts_broad
+T0001_1,T0001,Ablabesmyia,Ablabesmyia,Ablabesmyia,listed,list (after overrides),TRUE,TRUE
+T0001_1,T0001,Ablabesmyia,Ablabesmyia,Asaia,same_taxon,GBIF synonym,TRUE,TRUE
+T0001_1,T0001,Ablabesmyia,Ablabesmyia,Karelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0001_1,T0001,Ablabesmyia,Ablabesmyia,Sartaia,same_taxon,GBIF synonym,TRUE,TRUE
+T0002_1,T0002,Acentrella,Acentrella,Acentrella,listed,list (after overrides),TRUE,TRUE
+T0003_1,T0003,Acerpenna,Acerpenna,Acerpenna,listed,list (after overrides),TRUE,TRUE
+T0004_1,T0004,Acilius,Acilius,Acilius,listed,list (after overrides),TRUE,TRUE
+T0004_1,T0004,Acilius,Acilius,Acillius,same_taxon,GBIF synonym,TRUE,TRUE
+T0004_1,T0004,Acilius,Acilius,Acilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0004_1,T0004,Acilius,Acilius,Heteroelytrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0004_1,T0004,Acilius,Acilius,Homaeolytrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0004_1,T0004,Acilius,Acilius,Homoeolytrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0005_1,T0005,Acricotopus,Acricotopus,Acricotopus,listed,list (after overrides),TRUE,TRUE
+T0006_1,T0006,Acroneuria,Acroneuria,Acroneuria,listed,list (after overrides),TRUE,TRUE
+T0006_1,T0006,Acroneuria,Acroneuria,Acroneura,same_taxon,GBIF synonym,TRUE,TRUE
+T0006_1,T0006,Acroneuria,Acroneuria,Nosatura,same_taxon,GBIF synonym,TRUE,TRUE
+T0007_1,T0007,Adicrophleps,Adicrophleps,Adicrophleps,listed,list (after overrides),TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Aedes,listed,list (after overrides),TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Bohartius,same_taxon,GBIF synonym,TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Cornetius,same_taxon,GBIF synonym,TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Heteraspidion,same_taxon,GBIF synonym,TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Huangmyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Mukwaya,same_taxon,GBIF synonym,TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Xyele,same_taxon,GBIF synonym,TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Zoromorphus,same_taxon,GBIF synonym,TRUE,TRUE
+T0008_1,T0008,Aedes,Aedes,Coetzeemyia,broader,GBIF synonym,FALSE,TRUE
+T0009_1,T0009,Aeshna,Aeshna,Aeshna,listed,list (after overrides),TRUE,TRUE
+T0009_1,T0009,Aeshna,Aeshna,Aeschna,same_taxon,GBIF synonym,TRUE,TRUE
+T0009_1,T0009,Aeshna,Aeshna,Oeshna,same_taxon,GBIF synonym,TRUE,TRUE
+T0010_1,T0010,Aeshnidae,Aeshnidae,Aeshnidae,listed,list (after overrides),TRUE,TRUE
+T0010_1,T0010,Aeshnidae,Aeshnidae,Aeschnidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0011_1,T0011,Agabetes,Agabetes,Agabetes,listed,list (after overrides),TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Agabus,listed,list (after overrides),TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Acathodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Acatodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Agabinectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Allonychus,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Apator,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Arctodytes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Badynectus,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Dichodytes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Dichonectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Eriglenus,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Gabinectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Gaurodytes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Mesogabus,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Metronectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Necticus,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Neonecticus,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Scytodytes,same_taxon,GBIF synonym,TRUE,TRUE
+T0012_1,T0012,Agabus,Agabus,Xanthodytes,same_taxon,GBIF synonym,TRUE,TRUE
+T0013_1,T0013,Agapetus,Agapetus,Agapetus,listed,list (after overrides),TRUE,TRUE
+T0014_1,T0014,Agarodes,Agarodes,Agarodes,listed,list (after overrides),TRUE,TRUE
+T0015_1,T0015,Agnetina,Agnetina,Agnetina,listed,list (after overrides),TRUE,TRUE
+T0015_1,T0015,Agnetina,Agnetina,Harrisiola,same_taxon,GBIF synonym,TRUE,TRUE
+T0015_1,T0015,Agnetina,Agnetina,Neophasganophora,same_taxon,GBIF synonym,TRUE,TRUE
+T0015_1,T0015,Agnetina,Agnetina,Phasganophora,same_taxon,GBIF synonym; relabeled broader -> same_taxon (manual),TRUE,TRUE
+T0016_1,T0016,Agraylea,Agraylea,Agraylea,listed,list (after overrides),TRUE,TRUE
+T0016_1,T0016,Agraylea,Agraylea,Agraules,same_taxon,GBIF synonym,TRUE,TRUE
+T0017_1,T0017,Alboglossiphonia,Alboglossiphonia,Alboglossiphonia,listed,list (after overrides),TRUE,TRUE
+T0018_1,T0018,Allocapnia,Allocapnia,Allocapnia,listed,list (after overrides),TRUE,TRUE
+T0018_1,T0018,Allocapnia,Allocapnia,Capnellula,same_taxon,GBIF synonym,TRUE,TRUE
+T0019_1,T0019,Allognosta,Allognosta,Allognosta,listed,list (after overrides),TRUE,TRUE
+T0019_1,T0019,Allognosta,Allognosta,Allognista,same_taxon,GBIF synonym,TRUE,TRUE
+T0019_1,T0019,Allognosta,Allognosta,Anacanthoberis,same_taxon,GBIF synonym,TRUE,TRUE
+T0019_1,T0019,Allognosta,Allognosta,Metoponia,same_taxon,GBIF synonym,TRUE,TRUE
+T0020_1,T0020,Alloperla,Alloperla,Alloperla,listed,list (after overrides),TRUE,TRUE
+T0021_1,T0021,Alluaudomyia,Alluaudomyia,Alluaudomyia,listed,list (after overrides),TRUE,TRUE
+T0022_1,T0022,Alotanypus,Alotanypus,Alotanypus,listed,list (after overrides),TRUE,TRUE
+T0023_1,T0023,Ameletidae,Ameletidae,Ameletidae,listed,list (after overrides),TRUE,TRUE
+T0024_1,T0024,Ameletus,Ameletus,Ameletus,listed,list (after overrides),TRUE,TRUE
+T0024_1,T0024,Ameletus,Ameletus,Chimura,same_taxon,GBIF synonym,TRUE,TRUE
+T0024_1,T0024,Ameletus,Ameletus,Paleoameletus,same_taxon,GBIF synonym,TRUE,TRUE
+T0025_1,T0025,Amnicola,Amnicola,Amnicola,listed,list (after overrides),TRUE,TRUE
+T0025_1,T0025,Amnicola,Amnicola,Euamnicola,same_taxon,GBIF synonym,TRUE,TRUE
+T0026_1,T0026,Amphiagrion,Amphiagrion,Amphiagrion,listed,list (after overrides),TRUE,TRUE
+T0027_1,T0027,Amphinemura,Amphinemura,Amphinemura,listed,list (after overrides),TRUE,TRUE
+T0028_1,T0028,Amphipoda,Amphipoda,Amphipoda,listed,list (after overrides),TRUE,TRUE
+T0029_1,T0029,Ampullaridae,Ampullariidae,Ampullariidae,listed,list (after overrides),TRUE,TRUE
+T0029_1,T0029,Ampullaridae,Ampullariidae,Pilidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0030_1,T0030,Anabolia,Anabolia,Anabolia,listed,list (after overrides),TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Anacaena,listed,list (after overrides),TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Creniphilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Crenophilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Cryniphilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Enigmata,same_taxon,GBIF synonym,TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Hebauerina,same_taxon,GBIF synonym,TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Laccobiellus,same_taxon,GBIF synonym,TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Metacymus,same_taxon,GBIF synonym,TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Omniops,same_taxon,GBIF synonym,TRUE,TRUE
+T0031_1,T0031,Anacaena,Anacaena,Grodum,broader,GBIF synonym,FALSE,TRUE
+T0032_1,T0032,Anafroptilum,Anafroptilum,Anafroptilum,listed,list (after overrides),TRUE,TRUE
+T0032_1,T0032,Anafroptilum,Anafroptilum,Centroptilum,broader,manual: North American species moved to Anafroptilum from Centroptilum/Procloeon; older records likely under those names (Dan's decision),FALSE,TRUE
+T0032_1,T0032,Anafroptilum,Anafroptilum,Procloeon,broader,manual: North American species moved to Anafroptilum from Centroptilum/Procloeon; older records likely under those names (Dan's decision),FALSE,TRUE
+T0033_1,T0033,Anax,Anax,Anax,listed,list (after overrides),TRUE,TRUE
+T0034_1,T0034,Anchytarsus,Anchytarsus,Anchytarsus,listed,list (after overrides),TRUE,TRUE
+T0034_1,T0034,Anchytarsus,Anchytarsus,Anchitarsus,same_taxon,GBIF synonym,TRUE,TRUE
+T0034_1,T0034,Anchytarsus,Anchytarsus,Tetraglossa,same_taxon,GBIF synonym,TRUE,TRUE
+T0035_1,T0035,Ancylidae,Ancylinae,Ancylinae,listed,list (after overrides),TRUE,TRUE
+T0035_1,T0035,Ancylidae,Ancylinae,Ancylidae,same_taxon,manual: Also search the listed name Ancylidae in the databases (Dan's decision),TRUE,TRUE
+T0035_1,T0035,Ancylidae,Ancylinae,Planorbidae,broader,manual: NCBI does not use Ancylinae; freshwater limpets are within Planorbidae (Dan's decision),FALSE,TRUE
+T0036_1,T0036,Ancylinae,Ancylinae,Ancylinae,listed,list (after overrides),TRUE,TRUE
+T0036_1,T0036,Ancylinae,Ancylinae,Planorbidae,broader,manual: NCBI does not use Ancylinae; freshwater limpets are within Planorbidae (Dan's decision),FALSE,TRUE
+T0037_1,T0037,Ancyronyx,Ancyronyx,Ancyronyx,listed,list (after overrides),TRUE,TRUE
+T0038_1,T0038,Anisocentropus,Anisocentropus,Anisocentropus,listed,list (after overrides),TRUE,TRUE
+T0039_1,T0039,Anopheles,Anopheles,Anopheles,listed,list (after overrides),TRUE,TRUE
+T0039_1,T0039,Anopheles,Anopheles,Baimaia,same_taxon,GBIF synonym,TRUE,TRUE
+T0039_1,T0039,Anopheles,Anopheles,Paramyzomyia,broader,GBIF synonym,FALSE,TRUE
+T0040_1,T0040,Anthopotamus,Anthopotamus,Anthopotamus,listed,list (after overrides),TRUE,TRUE
+T0041_1,T0041,Antocha,Antocha,Antocha,listed,list (after overrides),TRUE,TRUE
+T0041_1,T0041,Antocha,Antocha,Taphrophila,same_taxon,GBIF synonym,TRUE,TRUE
+T0042_1,T0042,Apatania,Apatania,Apatania,listed,list (after overrides),TRUE,TRUE
+T0043_1,T0043,Apsectrotanypus,Apsectrotanypus,Apsectrotanypus,listed,list (after overrides),TRUE,TRUE
+T0044_1,T0044,Aquarius,Aquarius,Aquarius,listed,list (after overrides),TRUE,TRUE
+T0044_1,T0044,Aquarius,Aquarius,Hygrotrechus,same_taxon,GBIF synonym,TRUE,TRUE
+T0046_1,T0046,Argia,Argia,Argia,listed,list (after overrides),TRUE,TRUE
+T0046_1,T0046,Argia,Argia,Hyponeura,same_taxon,GBIF synonym,TRUE,TRUE
+T0047_1,T0047,Arigomphus,Arigomphus,Arigomphus,listed,list (after overrides),TRUE,TRUE
+T0048_1,T0048,Asellidae,Asellidae,Asellidae,listed,list (after overrides),TRUE,TRUE
+T0049_1,T0049,Athericidae,Athericidae,Athericidae,listed,list (after overrides),TRUE,TRUE
+T0050_1,T0050,Atherix,Atherix,Atherix,listed,list (after overrides),TRUE,TRUE
+T0051_1,T0051,Atrichopogon,Atrichopogon,Atrichopogon,listed,list (after overrides),TRUE,TRUE
+T0052_1,T0052,Attaneuria,Attaneuria,Attaneuria,listed,list (after overrides),TRUE,TRUE
+T0053_1,T0053,Attenella,Attenella,Attenella,listed,list (after overrides),TRUE,TRUE
+T0053_1,T0053,Attenella,Attenella,Attenuatella,same_taxon,GBIF synonym,TRUE,TRUE
+T0054_1,T0054,Baetidae,Baetidae,Baetidae,listed,list (after overrides),TRUE,TRUE
+T0054_1,T0054,Baetidae,Baetidae,Callibaetidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0054_1,T0054,Baetidae,Baetidae,Cloeonidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Baetis,listed,list (after overrides),TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Boetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Brachyphlebia,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Holobaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Montobaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Neobaetiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Patites,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Rhodobaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Tatubaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0055_1,T0055,Baetis,Baetis,Vernobaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0056_1,T0056,Baetisca,Baetisca,Baetisca,listed,list (after overrides),TRUE,TRUE
+T0056_1,T0056,Baetisca,Baetisca,Fascioculus,same_taxon,GBIF synonym,TRUE,TRUE
+T0057_1,T0057,Baetiscidae,Baetiscidae,Baetiscidae,listed,list (after overrides),TRUE,TRUE
+T0058_1,T0058,Barbaetis,Barbaetis,Barbaetis,listed,list (after overrides),TRUE,TRUE
+T0059_1,T0059,Basiaeschna,Basiaeschna,Basiaeschna,listed,list (after overrides),TRUE,TRUE
+T0060_1,T0060,Batracobdella,Batracobdella,Batracobdella,listed,list (after overrides),TRUE,TRUE
+T0061_1,T0061,Belostoma,Belostoma,Belostoma,listed,list (after overrides),TRUE,TRUE
+T0061_1,T0061,Belostoma,Belostoma,Belostomum,same_taxon,GBIF synonym,TRUE,TRUE
+T0061_1,T0061,Belostoma,Belostoma,Perthostoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0061_1,T0061,Belostoma,Belostoma,Zaitha,same_taxon,GBIF synonym,TRUE,TRUE
+T0062_1,T0062,Belostomatidae,Belostomatidae,Belostomatidae,listed,list (after overrides),TRUE,TRUE
+T0062_1,T0062,Belostomatidae,Belostomatidae,Paranoikidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0063_1,T0063,Benthalia,Benthalia,Benthalia,listed,list (after overrides),TRUE,TRUE
+T0064_1,T0064,Berosus,Berosus,Berosus,listed,list (after overrides),TRUE,TRUE
+T0064_1,T0064,Berosus,Berosus,Acanthoberosus,same_taxon,GBIF synonym,TRUE,TRUE
+T0064_1,T0064,Berosus,Berosus,Anchialus,same_taxon,GBIF synonym,TRUE,TRUE
+T0064_1,T0064,Berosus,Berosus,Enoplurus,same_taxon,GBIF synonym,TRUE,TRUE
+T0064_1,T0064,Berosus,Berosus,Euberosus,same_taxon,GBIF synonym,TRUE,TRUE
+T0064_1,T0064,Berosus,Berosus,Hygrotrophus,same_taxon,GBIF synonym,TRUE,TRUE
+T0064_1,T0064,Berosus,Berosus,Paraberosus,same_taxon,GBIF synonym,TRUE,TRUE
+T0065_1,T0065,Bethbilbeckia,Bethbilbeckia,Bethbilbeckia,listed,list (after overrides),TRUE,TRUE
+T0066_1,T0066,Bezzia,Bezzia,Bezzia,listed,list (after overrides),TRUE,TRUE
+T0067_1,T0067,Bezzia/Palpomyia,Bezzia,Bezzia,listed,list (after overrides),TRUE,TRUE
+T0067_2,T0067,Bezzia/Palpomyia,Palpomyia,Palpomyia,listed,list (after overrides),TRUE,TRUE
+T0068_1,T0068,Bezzia/Palpomyia/Probezzia,Bezzia,Bezzia,listed,list (after overrides),TRUE,TRUE
+T0068_2,T0068,Bezzia/Palpomyia/Probezzia,Palpomyia,Palpomyia,listed,list (after overrides),TRUE,TRUE
+T0068_3,T0068,Bezzia/Palpomyia/Probezzia,Probezzia,Probezzia,listed,list (after overrides),TRUE,TRUE
+T0068_3,T0068,Bezzia/Palpomyia/Probezzia,Probezzia,Dicrobezzia,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bithynia,listed,list (after overrides),TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bithiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bithinia,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bithynio,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bitinia,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Blimus,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Buldimus,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bulemus,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bulimuls,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bulimus,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bulmimus,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bythiia,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bythina,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bythinea,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bythynia,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Bytinia,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Codiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Digoniostoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Digyrcidum,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Lutella,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Paraelona,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Pithynia,same_taxon,GBIF synonym,TRUE,TRUE
+T0069_1,T0069,Bithynia,Bithynia,Opisthorchophorus,broader,GBIF synonym,FALSE,TRUE
+T0070_1,T0070,Bithyniidae,Bithyniidae,Bithyniidae,listed,list (after overrides),TRUE,TRUE
+T0070_1,T0070,Bithyniidae,Bithyniidae,Bithynidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0071_1,T0071,Bittacomorpha,Bittacomorpha,Bittacomorpha,listed,list (after overrides),TRUE,TRUE
+T0072_1,T0072,Bivalvia,Bivalvia,Bivalvia,listed,list (after overrides),TRUE,TRUE
+T0072_1,T0072,Bivalvia,Bivalvia,Conchifera,same_taxon,GBIF synonym,TRUE,TRUE
+T0072_1,T0072,Bivalvia,Bivalvia,Lamellibranchiata,same_taxon,GBIF synonym,TRUE,TRUE
+T0072_1,T0072,Bivalvia,Bivalvia,Pelecypoda,same_taxon,GBIF synonym,TRUE,TRUE
+T0073_1,T0073,Blepharicera,Blepharicera,Blepharicera,listed,list (after overrides),TRUE,TRUE
+T0073_1,T0073,Blepharicera,Blepharicera,Astenia,same_taxon,GBIF synonym,TRUE,TRUE
+T0073_1,T0073,Blepharicera,Blepharicera,Asthenia,broader,GBIF synonym,FALSE,TRUE
+T0074_1,T0074,Blephariceridae,Blephariceridae,Blephariceridae,listed,list (after overrides),TRUE,TRUE
+T0074_1,T0074,Blephariceridae,Blephariceridae,Blepharoceridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0075_1,T0075,Bolotoperla,Bolotoperla,Bolotoperla,listed,list (after overrides),TRUE,TRUE
+T0076_1,T0076,Boreonectes,Boreonectes,Boreonectes,listed,list (after overrides),TRUE,TRUE
+T0077_1,T0077,Boyeria,Boyeria,Boyeria,listed,list (after overrides),TRUE,TRUE
+T0078_1,T0078,Brachycentridae,Brachycentridae,Brachycentridae,listed,list (after overrides),TRUE,TRUE
+T0079_1,T0079,Brachycentrus,Brachycentrus,Brachycentrus,listed,list (after overrides),TRUE,TRUE
+T0079_1,T0079,Brachycentrus,Brachycentrus,Hydronautia,same_taxon,GBIF synonym,TRUE,TRUE
+T0079_1,T0079,Brachycentrus,Brachycentrus,Meroe,same_taxon,GBIF synonym,TRUE,TRUE
+T0079_1,T0079,Brachycentrus,Brachycentrus,Oligoplectrum,same_taxon,GBIF synonym,TRUE,TRUE
+T0079_1,T0079,Brachycentrus,Brachycentrus,Sphinctogaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0080_1,T0080,Brachycercus,Brachycercus,Brachycercus,listed,list (after overrides),TRUE,TRUE
+T0080_1,T0080,Brachycercus,Brachycercus,Eurycaenis,same_taxon,GBIF synonym,TRUE,TRUE
+T0081_1,T0081,Brachypremna,Brachypremna,Brachypremna,listed,list (after overrides),TRUE,TRUE
+T0082_1,T0082,Braconidae,Braconidae,Braconidae,listed,list (after overrides),TRUE,TRUE
+T0082_1,T0082,Braconidae,Braconidae,Aphidiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0082_1,T0082,Braconidae,Braconidae,Braconoidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0083_1,T0083,Branchiobdellida,Branchiobdellida,Branchiobdellida,listed,list (after overrides),TRUE,TRUE
+T0084_1,T0084,Branchiura,Branchiura,Branchiura,listed,list (after overrides),TRUE,TRUE
+T0084_1,T0084,Branchiura,Branchiura,Kawamuria,same_taxon,GBIF synonym,TRUE,TRUE
+T0085_1,T0085,Brillia,Brillia,Brillia,listed,list (after overrides),TRUE,TRUE
+T0086_1,T0086,Brundiniella,Brundiniella,Brundiniella,listed,list (after overrides),TRUE,TRUE
+T0087_1,T0087,Bryophaenocladius,Bryophaenocladius,Bryophaenocladius,listed,list (after overrides),TRUE,TRUE
+T0087_1,T0087,Bryophaenocladius,Bryophaenocladius,Kuroyonyusurika,same_taxon,GBIF synonym,TRUE,TRUE
+T0087_1,T0087,Bryophaenocladius,Bryophaenocladius,Mongolyusurika,same_taxon,GBIF synonym,TRUE,TRUE
+T0087_1,T0087,Bryophaenocladius,Bryophaenocladius,Odontocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0087_1,T0087,Bryophaenocladius,Bryophaenocladius,Okinawayusurika,same_taxon,GBIF synonym,TRUE,TRUE
+T0087_1,T0087,Bryophaenocladius,Bryophaenocladius,Omuracladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0087_1,T0087,Bryophaenocladius,Bryophaenocladius,Tusimayusurika,same_taxon,GBIF synonym,TRUE,TRUE
+T0088_1,T0088,Buenoa,Buenoa,Buenoa,listed,list (after overrides),TRUE,TRUE
+T0089_1,T0089,Caecidotea,Caecidotea,Caecidotea,listed,list (after overrides),TRUE,TRUE
+T0089_1,T0089,Caecidotea,Caecidotea,Caesidotea,same_taxon,GBIF synonym,TRUE,TRUE
+T0089_1,T0089,Caecidotea,Caecidotea,Cecidotaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0089_1,T0089,Caecidotea,Caecidotea,Coecidotea,same_taxon,GBIF synonym,TRUE,TRUE
+T0089_1,T0089,Caecidotea,Caecidotea,Pseudobaicalasellus,same_taxon,GBIF synonym,TRUE,TRUE
+T0089_1,T0089,Caecidotea,Caecidotea,Pseudobaicasellus,same_taxon,GBIF synonym,TRUE,TRUE
+T0089_1,T0089,Caecidotea,Caecidotea,Conasellus,broader,GBIF synonym,FALSE,TRUE
+T0090_1,T0090,Caenidae,Caenidae,Caenidae,listed,list (after overrides),TRUE,TRUE
+T0090_1,T0090,Caenidae,Caenidae,Brachycercidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0090_1,T0090,Caenidae,Caenidae,Coenidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Caenis,listed,list (after overrides),TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Austrocaenis,same_taxon,GBIF synonym,TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Caeneus,same_taxon,GBIF synonym,TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Caenodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Caenomedea,same_taxon,GBIF synonym,TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Caenus,same_taxon,GBIF synonym,TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Coenis,same_taxon,GBIF synonym,TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Ordella,same_taxon,GBIF synonym,TRUE,TRUE
+T0091_1,T0091,Caenis,Caenis,Pseudocaenis,same_taxon,GBIF synonym,TRUE,TRUE
+T0092_1,T0092,Calamoceratidae,Calamoceratidae,Calamoceratidae,listed,list (after overrides),TRUE,TRUE
+T0093_1,T0093,Callibaetis,Callibaetis,Callibaetis,listed,list (after overrides),TRUE,TRUE
+T0093_1,T0093,Callibaetis,Callibaetis,Neobaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0094_1,T0094,Calopterygidae,Calopterygidae,Calopterygidae,listed,list (after overrides),TRUE,TRUE
+T0094_1,T0094,Calopterygidae,Calopterygidae,Agrionidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0095_1,T0095,Calopteryx,Calopteryx,Calopteryx,listed,list (after overrides),TRUE,TRUE
+T0096_1,T0096,Cambaridae,Cambaridae,Cambaridae,listed,list (after overrides),TRUE,TRUE
+T0097_1,T0097,Cambarus,Cambarus,Cambarus,listed,list (after overrides),TRUE,TRUE
+T0097_1,T0097,Cambarus,Cambarus,Bartonius,same_taxon,GBIF synonym,TRUE,TRUE
+T0098_1,T0098,Campeloma,Campeloma,Campeloma,listed,list (after overrides),TRUE,TRUE
+T0098_1,T0098,Campeloma,Campeloma,Ambloxis,same_taxon,GBIF synonym,TRUE,TRUE
+T0099_1,T0099,Camptocladius,Camptocladius,Camptocladius,listed,list (after overrides),TRUE,TRUE
+T0100_1,T0100,Cantopelopia,Cantopelopia,Cantopelopia,listed,list (after overrides),TRUE,TRUE
+T0101_1,T0101,Capnia,Capnia,Capnia,listed,list (after overrides),TRUE,TRUE
+T0102_1,T0102,Capniidae,Capniidae,Capniidae,listed,list (after overrides),TRUE,TRUE
+T0102_1,T0102,Capniidae,Capniidae,Apteroperlidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0102_1,T0102,Capniidae,Capniidae,Capniinae,same_taxon,GBIF synonym,TRUE,TRUE
+T0102_1,T0102,Capniidae,Capniidae,Capnini,same_taxon,GBIF synonym,TRUE,TRUE
+T0103_1,T0103,Cardiocladius,Cardiocladius,Cardiocladius,listed,list (after overrides),TRUE,TRUE
+T0104_1,T0104,Celina,Celina,Celina,listed,list (after overrides),TRUE,TRUE
+T0104_1,T0104,Celina,Celina,Hydroporomorpha,same_taxon,GBIF synonym,TRUE,TRUE
+T0105_1,T0105,Centroptilum,Centroptilum,Centroptilum,listed,list (after overrides),TRUE,TRUE
+T0105_1,T0105,Centroptilum,Centroptilum,Centoptilum,same_taxon,GBIF synonym,TRUE,TRUE
+T0106_1,T0106,Ceraclea,Ceraclea,Ceraclea,listed,list (after overrides),TRUE,TRUE
+T0107_1,T0107,Ceratocombus,Ceratocombus,Ceratocombus,listed,list (after overrides),TRUE,TRUE
+T0108_1,T0108,Ceratopogon,Ceratopogon,Ceratopogon,listed,list (after overrides),TRUE,TRUE
+T0109_1,T0109,Ceratopogon/Culicoides/Stilobezzia,Ceratopogon,Ceratopogon,listed,list (after overrides),TRUE,TRUE
+T0109_2,T0109,Ceratopogon/Culicoides/Stilobezzia,Culicoides,Culicoides,listed,list (after overrides),TRUE,TRUE
+T0109_3,T0109,Ceratopogon/Culicoides/Stilobezzia,Stilobezzia,Stilobezzia,listed,list (after overrides),TRUE,TRUE
+T0109_3,T0109,Ceratopogon/Culicoides/Stilobezzia,Stilobezzia,Acanthohelea,same_taxon,GBIF synonym,TRUE,TRUE
+T0109_3,T0109,Ceratopogon/Culicoides/Stilobezzia,Stilobezzia,Debenhamia,same_taxon,GBIF synonym,TRUE,TRUE
+T0109_3,T0109,Ceratopogon/Culicoides/Stilobezzia,Stilobezzia,Eukraiohelea,same_taxon,GBIF synonym,TRUE,TRUE
+T0109_3,T0109,Ceratopogon/Culicoides/Stilobezzia,Stilobezzia,Hartomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0109_3,T0109,Ceratopogon/Culicoides/Stilobezzia,Stilobezzia,Neostilobezzia,same_taxon,GBIF synonym,TRUE,TRUE
+T0109_3,T0109,Ceratopogon/Culicoides/Stilobezzia,Stilobezzia,Paleotetragoneura,same_taxon,GBIF synonym,TRUE,TRUE
+T0110_1,T0110,Ceratopogonidae,Ceratopogonidae,Ceratopogonidae,listed,list (after overrides),TRUE,TRUE
+T0110_1,T0110,Ceratopogonidae,Ceratopogonidae,Heleidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0111_1,T0111,Ceratopogoninae,Ceratopogoninae,Ceratopogoninae,listed,list (after overrides),TRUE,TRUE
+T0111_1,T0111,Ceratopogoninae,Ceratopogoninae,Heleidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0112_1,T0112,Ceratopsyche,Ceratopsyche,Ceratopsyche,listed,list (after overrides),TRUE,TRUE
+T0113_1,T0113,Cernotina,Cernotina,Cernotina,listed,list (after overrides),TRUE,TRUE
+T0113_1,T0113,Cernotina,Cernotina,Cerotina,same_taxon,GBIF synonym,TRUE,TRUE
+T0114_1,T0114,Chaetocladius,Chaetocladius,Chaetocladius,listed,list (after overrides),TRUE,TRUE
+T0114_1,T0114,Chaetocladius,Chaetocladius,Dyscamptocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0114_1,T0114,Chaetocladius,Chaetocladius,Pachycladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0115_1,T0115,Chaetogaster,Chaetogaster,Chaetogaster,listed,list (after overrides),TRUE,TRUE
+T0115_1,T0115,Chaetogaster,Chaetogaster,Chatogaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0115_1,T0115,Chaetogaster,Chaetogaster,Choetogaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0115_1,T0115,Chaetogaster,Chaetogaster,Copopteroma,same_taxon,GBIF synonym,TRUE,TRUE
+T0115_1,T0115,Chaetogaster,Chaetogaster,Matzia,same_taxon,GBIF synonym,TRUE,TRUE
+T0115_1,T0115,Chaetogaster,Chaetogaster,Mutzia,same_taxon,GBIF synonym,TRUE,TRUE
+T0115_1,T0115,Chaetogaster,Chaetogaster,Pseudochaetogaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0115_1,T0115,Chaetogaster,Chaetogaster,Vetrovermis,same_taxon,GBIF synonym,TRUE,TRUE
+T0116_1,T0116,Chaoboridae,Chaoboridae,Chaoboridae,listed,list (after overrides),TRUE,TRUE
+T0116_1,T0116,Chaoboridae,Chaoboridae,Dixamimidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0116_1,T0116,Chaoboridae,Chaoboridae,Tanyderophryneidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0117_1,T0117,Chaoborus,Chaoborus,Chaoborus,listed,list (after overrides),TRUE,TRUE
+T0117_1,T0117,Chaoborus,Chaoborus,Corehtra,same_taxon,GBIF synonym,TRUE,TRUE
+T0117_1,T0117,Chaoborus,Chaoborus,Corethra,same_taxon,GBIF synonym,TRUE,TRUE
+T0117_1,T0117,Chaoborus,Chaoborus,Culicites,same_taxon,GBIF synonym,TRUE,TRUE
+T0117_1,T0117,Chaoborus,Chaoborus,Proboscistoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0118_1,T0118,Chauliodes,Chauliodes,Chauliodes,listed,list (after overrides),TRUE,TRUE
+T0118_1,T0118,Chauliodes,Chauliodes,Chauleodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0119_1,T0119,Chelifera,Chelifera,Chelifera,listed,list (after overrides),TRUE,TRUE
+T0119_1,T0119,Chelifera,Chelifera,Mantipeza,same_taxon,GBIF synonym,TRUE,TRUE
+T0119_1,T0119,Chelifera,Chelifera,Polydromia,same_taxon,GBIF synonym,TRUE,TRUE
+T0119_1,T0119,Chelifera,Chelifera,Polydromya,same_taxon,GBIF synonym,TRUE,TRUE
+T0120_1,T0120,Chelifera/Metachela,Chelifera,Chelifera,listed,list (after overrides),TRUE,TRUE
+T0120_1,T0120,Chelifera/Metachela,Chelifera,Mantipeza,same_taxon,GBIF synonym,TRUE,TRUE
+T0120_1,T0120,Chelifera/Metachela,Chelifera,Polydromia,same_taxon,GBIF synonym,TRUE,TRUE
+T0120_1,T0120,Chelifera/Metachela,Chelifera,Polydromya,same_taxon,GBIF synonym,TRUE,TRUE
+T0120_2,T0120,Chelifera/Metachela,Metachela,Metachela,listed,list (after overrides),TRUE,TRUE
+T0121_1,T0121,Chelipoda,Chelipoda,Chelipoda,listed,list (after overrides),TRUE,TRUE
+T0121_1,T0121,Chelipoda,Chelipoda,Chyromantis,same_taxon,GBIF synonym,TRUE,TRUE
+T0121_1,T0121,Chelipoda,Chelipoda,Litanomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0121_1,T0121,Chelipoda,Chelipoda,Thamnodromia,same_taxon,GBIF synonym,TRUE,TRUE
+T0122_1,T0122,Cheumatopsyche,Cheumatopsyche,Cheumatopsyche,listed,list (after overrides),TRUE,TRUE
+T0123_1,T0123,Chimarra,Chimarra,Chimarra,listed,list (after overrides),TRUE,TRUE
+T0124_1,T0124,Chironomidae,Chironomidae,Chironomidae,listed,list (after overrides),TRUE,TRUE
+T0124_1,T0124,Chironomidae,Chironomidae,Tendipedidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0125_1,T0125,Chironominae,Chironominae,Chironominae,listed,list (after overrides),TRUE,TRUE
+T0125_1,T0125,Chironominae,Chironominae,Tendipedidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0126_1,T0126,Chironomini,Chironomini,Chironomini,listed,list (after overrides),TRUE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Chironomus,listed,list (after overrides),TRUE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Cheironomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Chioronomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Holtedahlia,same_taxon,GBIF synonym,TRUE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Limnochironomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Tendipes,same_taxon,GBIF synonym,TRUE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Camptochironomus,broader,GBIF synonym,FALSE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Chaetolabis,broader,GBIF synonym,FALSE,TRUE
+T0127_1,T0127,Chironomus,Chironomus,Lobochironomus,broader,GBIF synonym,FALSE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chlaenius,listed,list (after overrides),TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Achlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Aeacus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Afrochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Agilochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Agostenus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Agreuter,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Agrochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Aleptocerus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Amblygenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Amomoglossus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Anomoglossus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Aulacosomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Baidochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Barymorphus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Basilewskyellus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Brachylobus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Callistometus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Calochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Capsochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chaelinus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chinelaus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chlaeniodromus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chlaenionus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chlaeniopus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chlaeniostenodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chlaeniostenus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chlaenites,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Chlaenitidius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Compsochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Cyaneodinodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Diaphoropsophus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Dibolochilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Dilobochilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Epomis,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Eudinodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Eurydactylus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Glyptoderus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Goniodinoides,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Hemichlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Iberodinodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Ilaenchus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Laenichus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Leptodinodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Lissauchenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Lissauchenus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Lithochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Merochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Naelichus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Nectochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Ocybatoides,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Ocybatus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Oochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Pachychlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Pachydinodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Parachlaenites,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Paradinodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Paratrachelus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Pelasmomimus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Pelasmus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Platychlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Prochlaeniellus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Pseudanomoglossus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Pseudochlaeniellus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Randallius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Rhizotrachelus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Rhyzotrachelus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Sericochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Spilochlaenius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Stenodinodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Syntelestes,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Terraleus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Tomochilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Trachychlaenites,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Umtalius,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Wilmernstus,same_taxon,GBIF synonym,TRUE,TRUE
+T0128_1,T0128,Chlaenius,Chlaenius,Ocydromus,broader,GBIF synonym,FALSE,TRUE
+T0129_1,T0129,Chloroperlidae,Chloroperlidae,Chloroperlidae,listed,list (after overrides),TRUE,TRUE
+T0129_1,T0129,Chloroperlidae,Chloroperlidae,Siphonoperlidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0130_1,T0130,Choroterpes,Choroterpes,Choroterpes,listed,list (after overrides),TRUE,TRUE
+T0130_1,T0130,Choroterpes,Choroterpes,Dilatognathus,same_taxon,GBIF synonym,TRUE,TRUE
+T0130_1,T0130,Choroterpes,Choroterpes,Monochoroterpes,same_taxon,GBIF synonym,TRUE,TRUE
+T0131_1,T0131,Chromagrion,Chromagrion,Chromagrion,listed,list (after overrides),TRUE,TRUE
+T0132_1,T0132,Chrysogaster,Chrysogaster,Chrysogaster,listed,list (after overrides),TRUE,TRUE
+T0132_1,T0132,Chrysogaster,Chrysogaster,Chryogaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0133_1,T0133,Chrysomelidae,Chrysomelidae,Chrysomelidae,listed,list (after overrides),TRUE,TRUE
+T0133_1,T0133,Chrysomelidae,Chrysomelidae,Clytridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0133_1,T0133,Chrysomelidae,Chrysomelidae,Crioceridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0133_1,T0133,Chrysomelidae,Chrysomelidae,Cryptocephalidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0133_1,T0133,Chrysomelidae,Chrysomelidae,Eumolpidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0133_1,T0133,Chrysomelidae,Chrysomelidae,Hispidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0133_1,T0133,Chrysomelidae,Chrysomelidae,Sagridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0134_1,T0134,Chrysops,Chrysops,Chrysops,listed,list (after overrides),TRUE,TRUE
+T0135_1,T0135,Cingymula,Cinygmula,Cinygmula,listed,list (after overrides),TRUE,TRUE
+T0135_1,T0135,Cingymula,Cinygmula,Epeiron,same_taxon,GBIF synonym,TRUE,TRUE
+T0135_1,T0135,Cingymula,Cinygmula,Ororotsia,same_taxon,GBIF synonym,TRUE,TRUE
+T0136_1,T0136,Cinygmula,Cinygmula,Cinygmula,listed,list (after overrides),TRUE,TRUE
+T0136_1,T0136,Cinygmula,Cinygmula,Epeiron,same_taxon,GBIF synonym,TRUE,TRUE
+T0136_1,T0136,Cinygmula,Cinygmula,Ororotsia,same_taxon,GBIF synonym,TRUE,TRUE
+T0137_1,T0137,Cladocera,Cladocera,Cladocera,listed,list (after overrides),TRUE,TRUE
+T0138_1,T0138,Cladopelma,Cladopelma,Cladopelma,listed,list (after overrides),TRUE,TRUE
+T0139_1,T0139,Cladotanytarsus,Cladotanytarsus,Cladotanytarsus,listed,list (after overrides),TRUE,TRUE
+T0140_1,T0140,Climacia,Climacia,Climacia,listed,list (after overrides),TRUE,TRUE
+T0141_1,T0141,Clinocera,Clinocera,Clinocera,listed,list (after overrides),TRUE,TRUE
+T0141_1,T0141,Clinocera,Clinocera,Hydrodromia,same_taxon,GBIF synonym,TRUE,TRUE
+T0142_1,T0142,Clinotanypus,Clinotanypus,Clinotanypus,listed,list (after overrides),TRUE,TRUE
+T0142_1,T0142,Clinotanypus,Clinotanypus,Aponteus,same_taxon,GBIF synonym,TRUE,TRUE
+T0143_1,T0143,Clioperla,Clioperla,Clioperla,listed,list (after overrides),TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Cloeon,listed,list (after overrides),TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Austrocloeon,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Chleon,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Chloe,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Chloeon,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Chloeopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Cleon,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Cloe,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Cloeopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Intercloeon,same_taxon,GBIF synonym,TRUE,TRUE
+T0144_1,T0144,Cloeon,Cloeon,Neocloeon,broader,GBIF synonym,FALSE,TRUE
+T0145_1,T0145,Cnephia,Cnephia,Cnephia,listed,list (after overrides),TRUE,TRUE
+T0146_1,T0146,Coenagrionidae,Coenagrionidae,Coenagrionidae,listed,list (after overrides),TRUE,TRUE
+T0146_1,T0146,Coenagrionidae,Coenagrionidae,Agriidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0147_1,T0147,Coleoptera,Coleoptera,Coleoptera,listed,list (after overrides),TRUE,TRUE
+T0148_1,T0148,Collembola,Collembola,Collembola,listed,list (after overrides),TRUE,TRUE
+T0149_1,T0149,Conchapelopia,Conchapelopia,Conchapelopia,listed,list (after overrides),TRUE,TRUE
+T0149_1,T0149,Conchapelopia,Conchapelopia,Helopelopia,same_taxon,GBIF synonym,TRUE,TRUE
+T0149_1,T0149,Conchapelopia,Conchapelopia,Mesoelopia,same_taxon,GBIF synonym,TRUE,TRUE
+T0150_1,T0150,Constempellina,Constempellina,Constempellina,listed,list (after overrides),TRUE,TRUE
+T0151_1,T0151,Copelatus,Copelatus,Copelatus,listed,list (after overrides),TRUE,TRUE
+T0152_1,T0152,Copepoda,Copepoda,Copepoda,listed,list (after overrides),TRUE,TRUE
+T0153_1,T0153,Coptotomus,Coptotomus,Coptotomus,listed,list (after overrides),TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Corbicula,listed,list (after overrides),TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Cirena,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Cirene,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Corbiculina,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Corbiculla,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Corbulica,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Cyrena,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Cyrene,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Cyrenea,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Cyrenobatissa,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Hendersona,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Posostrea,same_taxon,GBIF synonym,TRUE,TRUE
+T0154_1,T0154,Corbicula,Corbicula,Serrilaminula,same_taxon,GBIF synonym,TRUE,TRUE
+T0155_1,T0155,Corbiculidae,Corbiculidae,Corbiculidae,listed,list (after overrides),TRUE,TRUE
+T0155_1,T0155,Corbiculidae,Corbiculidae,Cyrenidae,same_taxon,NCBI name; GBIF accepted name (GBIF treats listed name as synonym),TRUE,TRUE
+T0155_1,T0155,Corbiculidae,Corbiculidae,Geloinidae,broader,GBIF synonym,FALSE,TRUE
+T0156_1,T0156,Cordulegaster,Cordulegaster,Cordulegaster,listed,list (after overrides),TRUE,TRUE
+T0156_1,T0156,Cordulegaster,Cordulegaster,Cordrulegaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0156_1,T0156,Cordulegaster,Cordulegaster,Cordylegaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0156_1,T0156,Cordulegaster,Cordulegaster,Cordylogaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0156_1,T0156,Cordulegaster,Cordulegaster,Zoraena,broader,GBIF synonym,FALSE,TRUE
+T0157_1,T0157,Cordulegaster/Zoraena,Cordulegaster,Cordulegaster,listed,list (after overrides),TRUE,TRUE
+T0157_1,T0157,Cordulegaster/Zoraena,Cordulegaster,Cordrulegaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0157_1,T0157,Cordulegaster/Zoraena,Cordulegaster,Cordylegaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0157_1,T0157,Cordulegaster/Zoraena,Cordulegaster,Cordylogaster,same_taxon,GBIF synonym,TRUE,TRUE
+T0157_1,T0157,Cordulegaster/Zoraena,Cordulegaster,Zoraena,broader,GBIF synonym,FALSE,TRUE
+T0157_2,T0157,Cordulegaster/Zoraena,Zoraena,Zoraena,listed,list (after overrides),TRUE,TRUE
+T0157_2,T0157,Cordulegaster/Zoraena,Zoraena,Cordrulegaster,broader,GBIF synonym,FALSE,TRUE
+T0157_2,T0157,Cordulegaster/Zoraena,Zoraena,Cordulegaster,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0157_2,T0157,Cordulegaster/Zoraena,Zoraena,Cordylegaster,broader,GBIF synonym,FALSE,TRUE
+T0157_2,T0157,Cordulegaster/Zoraena,Zoraena,Cordylogaster,broader,GBIF synonym,FALSE,TRUE
+T0158_1,T0158,Cordulegastridae,Cordulegastridae,Cordulegastridae,listed,list (after overrides),TRUE,TRUE
+T0159_1,T0159,Corduliidae,Corduliidae,Corduliidae,listed,list (after overrides),TRUE,TRUE
+T0160_1,T0160,Corethrella,Corethrella,Corethrella,listed,list (after overrides),TRUE,TRUE
+T0161_1,T0161,Corixidae,Corixidae,Corixidae,listed,list (after overrides),TRUE,TRUE
+T0162_1,T0162,Corydalidae,Corydalidae,Corydalidae,listed,list (after overrides),TRUE,TRUE
+T0163_1,T0163,Corydalus,Corydalus,Corydalus,listed,list (after overrides),TRUE,TRUE
+T0163_1,T0163,Corydalus,Corydalus,Corydalia,same_taxon,GBIF synonym,TRUE,TRUE
+T0163_1,T0163,Corydalus,Corydalus,Corydalis,same_taxon,GBIF synonym,TRUE,TRUE
+T0164_1,T0164,Corynoneura,Corynoneura,Corynoneura,listed,list (after overrides),TRUE,TRUE
+T0164_1,T0164,Corynoneura,Corynoneura,Bauseia,same_taxon,GBIF synonym,TRUE,TRUE
+T0164_1,T0164,Corynoneura,Corynoneura,Corinonevra,same_taxon,GBIF synonym,TRUE,TRUE
+T0164_1,T0164,Corynoneura,Corynoneura,Eucorynoneura,same_taxon,GBIF synonym,TRUE,TRUE
+T0164_1,T0164,Corynoneura,Corynoneura,Paracorynoneura,same_taxon,GBIF synonym,TRUE,TRUE
+T0165_1,T0165,Cosmopterigidae,Cosmopterigidae,Cosmopterigidae,listed,list (after overrides),TRUE,TRUE
+T0165_1,T0165,Cosmopterigidae,Cosmopterigidae,Cosmopterygidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0165_1,T0165,Cosmopterigidae,Cosmopterigidae,Walshiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0166_1,T0166,Crambidae,Crambidae,Crambidae,listed,list (after overrides),TRUE,TRUE
+T0167_1,T0167,Crambus,Crambus,Crambus,listed,list (after overrides),TRUE,TRUE
+T0167_1,T0167,Crambus,Crambus,Argyroteuchia,same_taxon,GBIF synonym,TRUE,TRUE
+T0167_1,T0167,Crambus,Crambus,Chilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0167_1,T0167,Crambus,Crambus,Tetrachila,same_taxon,GBIF synonym,TRUE,TRUE
+T0167_1,T0167,Crambus,Crambus,Arequipa,broader,GBIF synonym,FALSE,TRUE
+T0168_1,T0168,Crangonyctidae,Crangonyctidae,Crangonyctidae,listed,list (after overrides),TRUE,TRUE
+T0168_1,T0168,Crangonyctidae,Crangonyctidae,Crangonycidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0169_1,T0169,Crangonyx,Crangonyx,Crangonyx,listed,list (after overrides),TRUE,TRUE
+T0169_1,T0169,Crangonyx,Crangonyx,Eucrangonyx,same_taxon,GBIF synonym,TRUE,TRUE
+T0170_1,T0170,Cricotopus,Cricotopus,Cricotopus,listed,list (after overrides),TRUE,TRUE
+T0170_1,T0170,Cricotopus,Cricotopus,Eucricotopus,same_taxon,GBIF synonym,TRUE,TRUE
+T0171_1,T0171,Cricotopus/Orthocladius,Cricotopus,Cricotopus,listed,list (after overrides),TRUE,TRUE
+T0171_1,T0171,Cricotopus/Orthocladius,Cricotopus,Eucricotopus,same_taxon,GBIF synonym,TRUE,TRUE
+T0171_2,T0171,Cricotopus/Orthocladius,Orthocladius,Orthocladius,listed,list (after overrides),TRUE,TRUE
+T0172_1,T0172,Cryptochironomus,Cryptochironomus,Cryptochironomus,listed,list (after overrides),TRUE,TRUE
+T0172_1,T0172,Cryptochironomus,Cryptochironomus,Chironozorina,same_taxon,GBIF synonym,TRUE,TRUE
+T0172_1,T0172,Cryptochironomus,Cryptochironomus,Miscellanea,same_taxon,GBIF synonym,TRUE,TRUE
+T0173_1,T0173,Cryptolabis,Cryptolabis,Cryptolabis,listed,list (after overrides),TRUE,TRUE
+T0174_1,T0174,Cryptotendipes,Cryptotendipes,Cryptotendipes,listed,list (after overrides),TRUE,TRUE
+T0175_1,T0175,Culex,Culex,Culex,listed,list (after overrides),TRUE,TRUE
+T0176_1,T0176,Culicidae,Culicidae,Culicidae,listed,list (after overrides),TRUE,TRUE
+T0177_1,T0177,Culicoides,Culicoides,Culicoides,listed,list (after overrides),TRUE,TRUE
+T0178_1,T0178,Culoptila,Culoptila,Culoptila,listed,list (after overrides),TRUE,TRUE
+T0179_1,T0179,Cultus,Cultus,Cultus,listed,list (after overrides),TRUE,TRUE
+T0180_1,T0180,Cura,Cura,Cura,listed,list (after overrides),TRUE,TRUE
+T0181_1,T0181,Curculionidae,Curculionidae,Curculionidae,listed,list (after overrides),TRUE,TRUE
+T0181_1,T0181,Curculionidae,Curculionidae,Brachycerides,same_taxon,GBIF synonym,TRUE,TRUE
+T0181_1,T0181,Curculionidae,Curculionidae,Curculioidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0181_1,T0181,Curculionidae,Curculionidae,Curcurionidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0181_1,T0181,Curculionidae,Curculionidae,Dryophthorides,same_taxon,GBIF synonym,TRUE,TRUE
+T0181_1,T0181,Curculionidae,Curculionidae,Ipidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0181_1,T0181,Curculionidae,Curculionidae,Platypodidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Cybister,listed,list (after overrides),TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Alocomerus,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Cybisteter,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Gschwendtnerhydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Megadytoides,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Meganectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Melanectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Nealocomerus,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Neocybister,same_taxon,GBIF synonym,TRUE,TRUE
+T0182_1,T0182,Cybister,Cybister,Scaphinectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0183_1,T0183,Cymbiodyta,Cymbiodyta,Cymbiodyta,listed,list (after overrides),TRUE,TRUE
+T0183_1,T0183,Cymbiodyta,Cymbiodyta,Cymbiodita,same_taxon,GBIF synonym,TRUE,TRUE
+T0183_1,T0183,Cymbiodyta,Cymbiodyta,Hydrocombus,same_taxon,GBIF synonym,TRUE,TRUE
+T0183_1,T0183,Cymbiodyta,Cymbiodyta,Helocombus,broader,GBIF synonym,FALSE,TRUE
+T0184_1,T0184,Cyphon,Cyphon,Cyphon,listed,list (after overrides),TRUE,TRUE
+T0184_1,T0184,Cyphon,Cyphon,Contacyphon,same_taxon,NCBI name,TRUE,TRUE
+T0184_1,T0184,Cyphon,Cyphon,Cyplwn,same_taxon,GBIF synonym,TRUE,TRUE
+T0184_1,T0184,Cyphon,Cyphon,Oreocyphon,same_taxon,GBIF synonym,TRUE,TRUE
+T0185_1,T0185,Cyrnellus,Cyrnellus,Cyrnellus,listed,list (after overrides),TRUE,TRUE
+T0186_1,T0186,Dannella,Dannella,Dannella,listed,list (after overrides),TRUE,TRUE
+T0187_1,T0187,Daphnia,Daphnia,Daphnia,listed,list (after overrides),TRUE,TRUE
+T0187_1,T0187,Daphnia,Daphnia,Dactylura,same_taxon,GBIF synonym,TRUE,TRUE
+T0187_1,T0187,Daphnia,Daphnia,Daphne,same_taxon,GBIF synonym,TRUE,TRUE
+T0187_1,T0187,Daphnia,Daphnia,Daphniopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0187_1,T0187,Daphnia,Daphnia,Hyalodaphnia,same_taxon,GBIF synonym,TRUE,TRUE
+T0187_1,T0187,Daphnia,Daphnia,Leiodaphnia,same_taxon,GBIF synonym,TRUE,TRUE
+T0188_1,T0188,Daphniidae,Daphniidae,Daphniidae,listed,list (after overrides),TRUE,TRUE
+T0189_1,T0189,Dasyhelea,Dasyhelea,Dasyhelea,listed,list (after overrides),TRUE,TRUE
+T0190_1,T0190,Demicryptochironomus,Demicryptochironomus,Demicryptochironomus,listed,list (after overrides),TRUE,TRUE
+T0190_1,T0190,Demicryptochironomus,Demicryptochironomus,Irmakia,same_taxon,GBIF synonym,TRUE,TRUE
+T0190_1,T0190,Demicryptochironomus,Demicryptochironomus,Schadinia,same_taxon,GBIF synonym,TRUE,TRUE
+T0191_1,T0191,Deronectes,Deronectes,Deronectes,listed,list (after overrides),TRUE,TRUE
+T0191_1,T0191,Deronectes,Deronectes,Bartheus,same_taxon,GBIF synonym,TRUE,TRUE
+T0192_1,T0192,Derovatellus,Derovatellus,Derovatellus,listed,list (after overrides),TRUE,TRUE
+T0192_1,T0192,Derovatellus,Derovatellus,Glessaria,same_taxon,GBIF synonym,TRUE,TRUE
+T0192_1,T0192,Derovatellus,Derovatellus,Varodetellus,same_taxon,GBIF synonym,TRUE,TRUE
+T0192_1,T0192,Derovatellus,Derovatellus,Mesovatellus,broader,GBIF synonym,FALSE,TRUE
+T0193_1,T0193,Diamesa,Diamesa,Diamesa,listed,list (after overrides),TRUE,TRUE
+T0193_1,T0193,Diamesa,Diamesa,Adiamesa,same_taxon,GBIF synonym,TRUE,TRUE
+T0193_1,T0193,Diamesa,Diamesa,Brachydiamesa,same_taxon,GBIF synonym,TRUE,TRUE
+T0193_1,T0193,Diamesa,Diamesa,Eutanypus,same_taxon,GBIF synonym,TRUE,TRUE
+T0193_1,T0193,Diamesa,Diamesa,Nesodiamesa,same_taxon,GBIF synonym,TRUE,TRUE
+T0193_1,T0193,Diamesa,Diamesa,Onychodiamesa,same_taxon,GBIF synonym,TRUE,TRUE
+T0193_1,T0193,Diamesa,Diamesa,Psilodiamesa,same_taxon,GBIF synonym,TRUE,TRUE
+T0194_1,T0194,Diamesinae,Diamesinae,Diamesinae,listed,list (after overrides),TRUE,TRUE
+T0195_1,T0195,Dibusa,Dibusa,Dibusa,listed,list (after overrides),TRUE,TRUE
+T0196_1,T0196,Dicranomyia,Dicranomyia,Dicranomyia,listed,list (after overrides),TRUE,TRUE
+T0196_1,T0196,Dicranomyia,Dicranomyia,Dohrnia,same_taxon,GBIF synonym,TRUE,TRUE
+T0196_1,T0196,Dicranomyia,Dicranomyia,Numantia,same_taxon,GBIF synonym,TRUE,TRUE
+T0196_1,T0196,Dicranomyia,Dicranomyia,Zelandoglochina,same_taxon,GBIF synonym,TRUE,TRUE
+T0197_1,T0197,Dicranomyia/Geranomyia,Dicranomyia,Dicranomyia,listed,list (after overrides),TRUE,TRUE
+T0197_1,T0197,Dicranomyia/Geranomyia,Dicranomyia,Dohrnia,same_taxon,GBIF synonym,TRUE,TRUE
+T0197_1,T0197,Dicranomyia/Geranomyia,Dicranomyia,Numantia,same_taxon,GBIF synonym,TRUE,TRUE
+T0197_1,T0197,Dicranomyia/Geranomyia,Dicranomyia,Zelandoglochina,same_taxon,GBIF synonym,TRUE,TRUE
+T0197_2,T0197,Dicranomyia/Geranomyia,Geranomyia,Geranomyia,listed,list (after overrides),TRUE,TRUE
+T0197_2,T0197,Dicranomyia/Geranomyia,Geranomyia,Aporosa,same_taxon,GBIF synonym,TRUE,TRUE
+T0197_2,T0197,Dicranomyia/Geranomyia,Geranomyia,Parageranomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0198_1,T0198,Dicranophragma,Dicranophragma,Dicranophragma,listed,list (after overrides),TRUE,TRUE
+T0199_1,T0199,Dicranota,Dicranota,Dicranota,listed,list (after overrides),TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Dicrotendipes,listed,list (after overrides),TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Calochironomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Carteria,same_taxon,GBIF synonym,TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Carteronica,same_taxon,GBIF synonym,TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Cladotendipes,same_taxon,GBIF synonym,TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Kimius,same_taxon,GBIF synonym,TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Limnochironomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Limnotendipes,same_taxon,GBIF synonym,TRUE,TRUE
+T0200_1,T0200,Dicrotendipes,Dicrotendipes,Sernowia,same_taxon,GBIF synonym,TRUE,TRUE
+T0201_1,T0201,Didymops,Didymops,Didymops,listed,list (after overrides),TRUE,TRUE
+T0201_1,T0201,Didymops,Didymops,Macromia,broader,NCBI name; relabeled same_taxon -> broader (manual),FALSE,TRUE
+T0202_1,T0202,Dinetus,Dinetus,Dinetus,listed,list (after overrides),TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Dineutus,listed,list (after overrides),TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Callistodineutus,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Cyclinus,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Cyclous,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Dineutes,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Gyrinodineutus,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Merodineutus,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Necticus,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Paracyclous,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Protodineutus,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Rhombodineutus,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Spinosodineutes,same_taxon,GBIF synonym,TRUE,TRUE
+T0203_1,T0203,Dineutus,Dineutus,Spinosodineutus,same_taxon,GBIF synonym,TRUE,TRUE
+T0204_1,T0204,Diphetor,Diphetor,Diphetor,listed,list (after overrides),TRUE,TRUE
+T0205_1,T0205,Diplectrona,Diplectrona,Diplectrona,listed,list (after overrides),TRUE,TRUE
+T0205_1,T0205,Diplectrona,Diplectrona,Diplectra,same_taxon,GBIF synonym,TRUE,TRUE
+T0206_1,T0206,Diplocladius,Diplocladius,Diplocladius,listed,list (after overrides),TRUE,TRUE
+T0207_1,T0207,Diploperla,Diploperla,Diploperla,listed,list (after overrides),TRUE,TRUE
+T0207_1,T0207,Diploperla,Diploperla,Diploplera,same_taxon,GBIF synonym,TRUE,TRUE
+T0208_1,T0208,Dipseudopsidae,Dipseudopsidae,Dipseudopsidae,listed,list (after overrides),TRUE,TRUE
+T0209_1,T0209,Diptera,Diptera,Diptera,listed,list (after overrides),TRUE,TRUE
+T0210_1,T0210,Diura,Diura,Diura,listed,list (after overrides),TRUE,TRUE
+T0210_1,T0210,Diura,Diura,Dictyopterygella,same_taxon,GBIF synonym,TRUE,TRUE
+T0210_1,T0210,Diura,Diura,Dolkrila,same_taxon,GBIF synonym,TRUE,TRUE
+T0211_1,T0211,Dixa,Dixa,Dixa,listed,list (after overrides),TRUE,TRUE
+T0211_1,T0211,Dixa,Dixa,Palaeodixa,same_taxon,GBIF synonym,TRUE,TRUE
+T0211_1,T0211,Dixa,Dixa,Paradixa,broader,GBIF synonym,FALSE,TRUE
+T0212_1,T0212,Dixella,Dixella,Dixella,listed,list (after overrides),TRUE,TRUE
+T0212_1,T0212,Dixella,Dixella,Dixina,same_taxon,GBIF synonym,TRUE,TRUE
+T0212_1,T0212,Dixella,Dixella,Pardixa,same_taxon,GBIF synonym,TRUE,TRUE
+T0212_1,T0212,Dixella,Dixella,Paradixa,broader,GBIF synonym,FALSE,TRUE
+T0213_1,T0213,Dixidae,Dixidae,Dixidae,listed,list (after overrides),TRUE,TRUE
+T0214_1,T0214,Djalmabatista,Djalmabatista,Djalmabatista,listed,list (after overrides),TRUE,TRUE
+T0215_1,T0215,Doithrix,Doithrix,Doithrix,listed,list (after overrides),TRUE,TRUE
+T0216_1,T0216,Dolichopeza,Dolichopeza,Dolichopeza,listed,list (after overrides),TRUE,TRUE
+T0216_1,T0216,Dolichopeza,Dolichopeza,Dolicopeza,same_taxon,GBIF synonym,TRUE,TRUE
+T0217_1,T0217,Dolichopodidae,Dolichopodidae,Dolichopodidae,listed,list (after overrides),TRUE,TRUE
+T0217_1,T0217,Dolichopodidae,Dolichopodidae,Dolichopidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0218_1,T0218,Dolophilodes,Dolophilodes,Dolophilodes,listed,list (after overrides),TRUE,TRUE
+T0218_1,T0218,Dolophilodes,Dolophilodes,Trentonius,same_taxon,GBIF synonym,TRUE,TRUE
+T0218_1,T0218,Dolophilodes,Dolophilodes,Sortosa,broader,GBIF synonym,FALSE,TRUE
+T0219_1,T0219,Dreissenidae,Dreissenidae,Dreissenidae,listed,list (after overrides),TRUE,TRUE
+T0219_1,T0219,Dreissenidae,Dreissenidae,Dreissensiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0219_1,T0219,Dreissenidae,Dreissenidae,Enocephalidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0219_1,T0219,Dreissenidae,Dreissenidae,Tichogoniidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0220_1,T0220,Dromogomphus,Dromogomphus,Dromogomphus,listed,list (after overrides),TRUE,TRUE
+T0221_1,T0221,Drunella,Drunella,Drunella,listed,list (after overrides),TRUE,TRUE
+T0221_1,T0221,Drunella,Drunella,Eatonella,same_taxon,GBIF synonym,TRUE,TRUE
+T0221_1,T0221,Drunella,Drunella,Myllonella,same_taxon,GBIF synonym,TRUE,TRUE
+T0221_1,T0221,Drunella,Drunella,Tribrochella,same_taxon,GBIF synonym,TRUE,TRUE
+T0221_1,T0221,Drunella,Drunella,Unirachella,same_taxon,GBIF synonym,TRUE,TRUE
+T0221_1,T0221,Drunella,Drunella,Unirhachella,same_taxon,GBIF synonym,TRUE,TRUE
+T0222_1,T0222,Dryopidae,Dryopidae,Dryopidae,listed,list (after overrides),TRUE,TRUE
+T0222_1,T0222,Dryopidae,Dryopidae,Chiloeidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0222_1,T0222,Dryopidae,Dryopidae,Parnidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0223_1,T0223,Dubiraphia,Dubiraphia,Dubiraphia,listed,list (after overrides),TRUE,TRUE
+T0223_1,T0223,Dubiraphia,Dubiraphia,Dubiraphai,same_taxon,GBIF synonym,TRUE,TRUE
+T0224_1,T0224,Dugesidae,Dugesiidae,Dugesiidae,listed,list (after overrides),TRUE,TRUE
+T0225_1,T0225,Dugesiidae,Dugesiidae,Dugesiidae,listed,list (after overrides),TRUE,TRUE
+T0226_1,T0226,Dytiscidae,Dytiscidae,Dytiscidae,listed,list (after overrides),TRUE,TRUE
+T0227_1,T0227,Dytiscus,Dytiscus,Dytiscus,listed,list (after overrides),TRUE,TRUE
+T0228_1,T0228,Eccoptura,Eccoptura,Eccoptura,listed,list (after overrides),TRUE,TRUE
+T0228_1,T0228,Eccoptura,Eccoptura,Croceneuria,same_taxon,GBIF synonym,TRUE,TRUE
+T0229_1,T0229,Ectopria,Ectopria,Ectopria,listed,list (after overrides),TRUE,TRUE
+T0229_1,T0229,Ectopria,Ectopria,Chilectopria,same_taxon,GBIF synonym,TRUE,TRUE
+T0229_1,T0229,Ectopria,Ectopria,Eurea,same_taxon,GBIF synonym,TRUE,TRUE
+T0229_1,T0229,Ectopria,Ectopria,Urumaeubria,same_taxon,GBIF synonym,TRUE,TRUE
+T0230_1,T0230,Einfeldia,Einfeldia,Einfeldia,listed,list (after overrides),TRUE,TRUE
+T0230_1,T0230,Einfeldia,Einfeldia,Enfeldia,same_taxon,GBIF synonym,TRUE,TRUE
+T0231_1,T0231,Ellipteroides,Ellipteroides,Ellipteroides,listed,list (after overrides),TRUE,TRUE
+T0232_1,T0232,Elmidae,Elmidae,Elmidae,listed,list (after overrides),TRUE,TRUE
+T0232_1,T0232,Elmidae,Elmidae,Elmididae,same_taxon,GBIF synonym,TRUE,TRUE
+T0232_1,T0232,Elmidae,Elmidae,Elminthidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0232_1,T0232,Elmidae,Elmidae,Helmidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0232_1,T0232,Elmidae,Elmidae,Helminthidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0232_1,T0232,Elmidae,Elmidae,Limniidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0233_1,T0233,Eloeophila,Eloeophila,Eloeophila,listed,list (after overrides),TRUE,TRUE
+T0233_1,T0233,Eloeophila,Eloeophila,Elaeophila,same_taxon,GBIF synonym,TRUE,TRUE
+T0233_1,T0233,Eloeophila,Eloeophila,Eloephila,same_taxon,GBIF synonym,TRUE,TRUE
+T0233_1,T0233,Eloeophila,Eloeophila,Ephelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0233_1,T0233,Eloeophila,Eloeophila,Idioptera,broader,NCBI name; relabeled same_taxon -> broader (manual),FALSE,TRUE
+T0234_1,T0234,Empididae,Empididae,Empididae,listed,list (after overrides),TRUE,TRUE
+T0234_1,T0234,Empididae,Empididae,Empedidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0235_1,T0235,Empididae genus A,Empididae,Empedidae,broader,GBIF synonym,FALSE,TRUE
+T0235_1,T0235,Empididae genus A,Empididae,Empididae,broader,list (after overrides),FALSE,TRUE
+T0236_1,T0236,Enallagma,Enallagma,Enallagma,listed,list (after overrides),TRUE,TRUE
+T0236_1,T0236,Enallagma,Enallagma,Aenallagma,same_taxon,GBIF synonym,TRUE,TRUE
+T0236_1,T0236,Enallagma,Enallagma,Teleallagma,same_taxon,GBIF synonym,TRUE,TRUE
+T0237_1,T0237,Enchytraeidae,Enchytraeidae,Enchytraeidae,listed,list (after overrides),TRUE,TRUE
+T0238_1,T0238,Endochironomus,Endochironomus,Endochironomus,listed,list (after overrides),TRUE,TRUE
+T0238_1,T0238,Endochironomus,Endochironomus,Endochironmus,same_taxon,GBIF synonym,TRUE,TRUE
+T0239_1,T0239,Endotribelos,Endotribelos,Endotribelos,listed,list (after overrides),TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Enochrus,listed,list (after overrides),TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Agraphilhydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Agraphilydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Agraphophilydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Farana,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Holcophilhydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Holcophilhydus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Holcophilydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Hugoscottia,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Hydatotrophis,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Hydrotrephis,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Lumetus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Methydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Philhydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Philydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0240_1,T0240,Enochrus,Enochrus,Pseudenochrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0241_1,T0241,Entomobryidae,Entomobryidae,Entomobryidae,listed,list (after overrides),TRUE,TRUE
+T0241_1,T0241,Entomobryidae,Entomobryidae,Catastylidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0241_1,T0241,Entomobryidae,Entomobryidae,Palpigeridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0242_1,T0242,Epeorus,Epeorus,Epeorus,listed,list (after overrides),TRUE,TRUE
+T0242_1,T0242,Epeorus,Epeorus,Alpiron,same_taxon,GBIF synonym,TRUE,TRUE
+T0242_1,T0242,Epeorus,Epeorus,Caucasiron,same_taxon,GBIF synonym,TRUE,TRUE
+T0242_1,T0242,Epeorus,Epeorus,Iron,same_taxon,GBIF synonym,TRUE,TRUE
+T0242_1,T0242,Epeorus,Epeorus,Ironopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0242_1,T0242,Epeorus,Epeorus,Proepeorus,same_taxon,GBIF synonym,TRUE,TRUE
+T0242_1,T0242,Epeorus,Epeorus,Siniron,same_taxon,GBIF synonym,TRUE,TRUE
+T0243_1,T0243,Ephemera,Ephemera,Ephemera,listed,list (after overrides),TRUE,TRUE
+T0243_1,T0243,Ephemera,Ephemera,Aethephemera,same_taxon,GBIF synonym,TRUE,TRUE
+T0243_1,T0243,Ephemera,Ephemera,Nirvius,same_taxon,GBIF synonym,TRUE,TRUE
+T0243_1,T0243,Ephemera,Ephemera,Sinephemera,same_taxon,GBIF synonym,TRUE,TRUE
+T0244_1,T0244,Ephemerella,Ephemerella,Ephemerella,listed,list (after overrides),TRUE,TRUE
+T0244_1,T0244,Ephemerella,Ephemerella,Amurella,same_taxon,GBIF synonym,TRUE,TRUE
+T0244_1,T0244,Ephemerella,Ephemerella,Chitonophora,same_taxon,GBIF synonym,TRUE,TRUE
+T0244_1,T0244,Ephemerella,Ephemerella,Draeconia,same_taxon,GBIF synonym,TRUE,TRUE
+T0244_1,T0244,Ephemerella,Ephemerella,Hosoba,same_taxon,GBIF synonym,TRUE,TRUE
+T0244_1,T0244,Ephemerella,Ephemerella,Scholitza,same_taxon,GBIF synonym,TRUE,TRUE
+T0244_1,T0244,Ephemerella,Ephemerella,Vittapallia,same_taxon,GBIF synonym,TRUE,TRUE
+T0244_1,T0244,Ephemerella,Ephemerella,Zonadia,same_taxon,GBIF synonym,TRUE,TRUE
+T0245_1,T0245,Ephemerellidae,Ephemerellidae,Ephemerellidae,listed,list (after overrides),TRUE,TRUE
+T0246_1,T0246,Ephemeridae,Ephemeridae,Ephemeridae,listed,list (after overrides),TRUE,TRUE
+T0247_1,T0247,Ephemeroptera,Ephemeroptera,Ephemeroptera,listed,list (after overrides),TRUE,TRUE
+T0248_1,T0248,Ephoron,Ephoron,Ephoron,listed,list (after overrides),TRUE,TRUE
+T0248_1,T0248,Ephoron,Ephoron,Polymitarcys,same_taxon,GBIF synonym,TRUE,TRUE
+T0249_1,T0249,Ephydridae,Ephydridae,Ephydridae,listed,list (after overrides),TRUE,TRUE
+T0250_1,T0250,Epiaeschna,Epiaeschna,Epiaeschna,listed,list (after overrides),TRUE,TRUE
+T0250_1,T0250,Epiaeschna,Epiaeschna,Mediaeschna,same_taxon,GBIF synonym,TRUE,TRUE
+T0251_1,T0251,Epiphragma,Epiphragma,Epiphragma,listed,list (after overrides),TRUE,TRUE
+T0251_1,T0251,Epiphragma,Epiphragma,Limnobia,same_taxon,GBIF synonym,TRUE,TRUE
+T0252_1,T0252,Epitheca,Epitheca,Epitheca,listed,list (after overrides),TRUE,TRUE
+T0253_1,T0253,Epoicocladius,Epoicocladius,Epoicocladius,listed,list (after overrides),TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Erioptera,listed,list (after overrides),TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Eriopteryx,same_taxon,GBIF synonym,TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Helobia,same_taxon,GBIF synonym,TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Lamnea,same_taxon,GBIF synonym,TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Limnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Limnoea,same_taxon,GBIF synonym,TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Limnoica,same_taxon,GBIF synonym,TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Octavia,same_taxon,GBIF synonym,TRUE,TRUE
+T0254_1,T0254,Erioptera,Erioptera,Polymeda,same_taxon,GBIF synonym,TRUE,TRUE
+T0255_1,T0255,Erpetogomphus,Erpetogomphus,Erpetogomphus,listed,list (after overrides),TRUE,TRUE
+T0256_1,T0256,Erpobdella,Erpobdella,Erpobdella,listed,list (after overrides),TRUE,TRUE
+T0256_1,T0256,Erpobdella,Erpobdella,Erpobdellis,same_taxon,GBIF synonym,TRUE,TRUE
+T0256_1,T0256,Erpobdella,Erpobdella,Erpopdell,same_taxon,GBIF synonym,TRUE,TRUE
+T0256_1,T0256,Erpobdella,Erpobdella,Herpobdella,same_taxon,GBIF synonym,TRUE,TRUE
+T0256_1,T0256,Erpobdella,Erpobdella,Nephalis,same_taxon,GBIF synonym,TRUE,TRUE
+T0256_1,T0256,Erpobdella,Erpobdella,Nephelis,same_taxon,GBIF synonym,TRUE,TRUE
+T0256_1,T0256,Erpobdella,Erpobdella,Nephilis,same_taxon,GBIF synonym,TRUE,TRUE
+T0257_1,T0257,Erpobdellidae,Erpobdellidae,Erpobdellidae,listed,list (after overrides),TRUE,TRUE
+T0257_1,T0257,Erpobdellidae,Erpobdellidae,Herpobdellidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0258_1,T0258,Erythemis,Erythemis,Erythemis,listed,list (after overrides),TRUE,TRUE
+T0259_1,T0259,Eubrianax,Eubrianax,Eubrianax,listed,list (after overrides),TRUE,TRUE
+T0259_1,T0259,Eubrianax,Eubrianax,Heibrianax,same_taxon,GBIF synonym,TRUE,TRUE
+T0259_1,T0259,Eubrianax,Eubrianax,Placonycha,same_taxon,GBIF synonym,TRUE,TRUE
+T0260_1,T0260,Eukiefferiella,Eukiefferiella,Eukiefferiella,listed,list (after overrides),TRUE,TRUE
+T0260_1,T0260,Eukiefferiella,Eukiefferiella,Adactylocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0260_1,T0260,Eukiefferiella,Eukiefferiella,Akiefferiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0261_1,T0261,Eurylophella,Eurylophella,Eurylophella,listed,list (after overrides),TRUE,TRUE
+T0261_1,T0261,Eurylophella,Eurylophella,Melanameletus,same_taxon,GBIF synonym,TRUE,TRUE
+T0262_1,T0262,Fallceon,Fallceon,Fallceon,listed,list (after overrides),TRUE,TRUE
+T0262_1,T0262,Fallceon,Fallceon,Caribaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0263_1,T0263,Faxonius,Faxonius,Faxonius,listed,list (after overrides),TRUE,TRUE
+T0264_1,T0264,Ferrissia,Ferrissia,Ferrissia,listed,list (after overrides),TRUE,TRUE
+T0264_1,T0264,Ferrissia,Ferrissia,Watsonula,same_taxon,GBIF synonym,TRUE,TRUE
+T0265_1,T0265,Forcipomyia,Forcipomyia,Forcipomyia,listed,list (after overrides),TRUE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Fossaria,listed,list (after overrides),TRUE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Afrogalba,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Bakerilymnaea,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Entochilius,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Fossoria,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Galba,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Montigalba,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Pseudogalba,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Sibirigalba,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Simpsonia,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Sphaerogalba,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Tossaria,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Truncatulana,broader,GBIF synonym,FALSE,TRUE
+T0266_1,T0266,Fossaria,Fossaria,Truncatuliana,broader,GBIF synonym,FALSE,TRUE
+T0267_1,T0267,Frenesia,Frenesia,Frenesia,listed,list (after overrides),TRUE,TRUE
+T0267_1,T0267,Frenesia,Frenesia,Frensia,same_taxon,GBIF synonym,TRUE,TRUE
+T0268_1,T0268,Gammaridae,Gammaridae,Gammaridae,listed,list (after overrides),TRUE,TRUE
+T0268_1,T0268,Gammaridae,Gammaridae,Beaudettiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0269_1,T0269,Gammarus,Gammarus,Gammarus,listed,list (after overrides),TRUE,TRUE
+T0269_1,T0269,Gammarus,Gammarus,Grammarus,same_taxon,GBIF synonym,TRUE,TRUE
+T0269_1,T0269,Gammarus,Gammarus,Lagunogammarus,same_taxon,GBIF synonym,TRUE,TRUE
+T0269_1,T0269,Gammarus,Gammarus,Rivulogammarus,same_taxon,GBIF synonym,TRUE,TRUE
+T0269_1,T0269,Gammarus,Gammarus,Fontogammarus,broader,GBIF synonym,FALSE,TRUE
+T0269_1,T0269,Gammarus,Gammarus,Sinogammarus,broader,GBIF synonym,FALSE,TRUE
+T0270_1,T0270,Gastropoda,Gastropoda,Gastropoda,listed,list (after overrides),TRUE,TRUE
+T0271_1,T0271,Georthocladius,Georthocladius,Georthocladius,listed,list (after overrides),TRUE,TRUE
+T0271_1,T0271,Georthocladius,Georthocladius,Atelopodella,same_taxon,GBIF synonym,TRUE,TRUE
+T0271_1,T0271,Georthocladius,Georthocladius,Toyamayusurika,same_taxon,GBIF synonym,TRUE,TRUE
+T0272_1,T0272,Geranomyia,Geranomyia,Geranomyia,listed,list (after overrides),TRUE,TRUE
+T0272_1,T0272,Geranomyia,Geranomyia,Aporosa,same_taxon,GBIF synonym,TRUE,TRUE
+T0272_1,T0272,Geranomyia,Geranomyia,Parageranomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0273_1,T0273,Gerridae,Gerridae,Gerridae,listed,list (after overrides),TRUE,TRUE
+T0273_1,T0273,Gerridae,Gerridae,Hydrobatida,same_taxon,GBIF synonym,TRUE,TRUE
+T0274_1,T0274,Gerris,Gerris,Gerris,listed,list (after overrides),TRUE,TRUE
+T0275_1,T0275,Girardia,Girardia,Girardia,listed,list (after overrides),TRUE,TRUE
+T0276_1,T0276,Glossiphoniidae,Glossiphoniidae,Glossiphoniidae,listed,list (after overrides),TRUE,TRUE
+T0276_1,T0276,Glossiphoniidae,Glossiphoniidae,Glossiphonidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0277_1,T0277,Glossosoma,Glossosoma,Glossosoma,listed,list (after overrides),TRUE,TRUE
+T0277_1,T0277,Glossosoma,Glossosoma,Glossoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0278_1,T0278,Glossosomatidae,Glossosomatidae,Glossosomatidae,listed,list (after overrides),TRUE,TRUE
+T0279_1,T0279,Glyptotendipes,Glyptotendipes,Glyptotendipes,listed,list (after overrides),TRUE,TRUE
+T0279_1,T0279,Glyptotendipes,Glyptotendipes,Caulochironomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0279_1,T0279,Glyptotendipes,Glyptotendipes,Heynotendipes,same_taxon,GBIF synonym,TRUE,TRUE
+T0279_1,T0279,Glyptotendipes,Glyptotendipes,Phytotendipes,same_taxon,GBIF synonym,TRUE,TRUE
+T0279_1,T0279,Glyptotendipes,Glyptotendipes,Trichotendipes,same_taxon,GBIF synonym,TRUE,TRUE
+T0280_1,T0280,Goera,Goera,Goera,listed,list (after overrides),TRUE,TRUE
+T0281_1,T0281,Goeridae,Goeridae,Goeridae,listed,list (after overrides),TRUE,TRUE
+T0282_1,T0282,Gomphidae,Gomphidae,Gomphidae,listed,list (after overrides),TRUE,TRUE
+T0283_1,T0283,Gomphurus,Gomphurus,Gomphurus,listed,list (after overrides),TRUE,TRUE
+T0283_1,T0283,Gomphurus,Gomphurus,Gomphus,broader,manual: Raised from a subgenus of Gomphus (~2017); older records likely filed under Gomphus (Dan's decision),FALSE,TRUE
+T0284_1,T0284,Gomphus,Gomphus,Gomphus,listed,list (after overrides),TRUE,TRUE
+T0285_1,T0285,Gonielmis,Gonielmis,Gonielmis,listed,list (after overrides),TRUE,TRUE
+T0286_1,T0286,Goniobasis,Goniobasis,Goniobasis,listed,list (after overrides),TRUE,TRUE
+T0286_1,T0286,Goniobasis,Goniobasis,Pleurocera,broader,NCBI name; relabeled same_taxon -> broader (manual),FALSE,TRUE
+T0287_1,T0287,Gonomyia,Gonomyia,Gonomyia,listed,list (after overrides),TRUE,TRUE
+T0287_1,T0287,Gonomyia,Gonomyia,Goniomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0287_1,T0287,Gonomyia,Gonomyia,Taphrosa,same_taxon,GBIF synonym,TRUE,TRUE
+T0288_1,T0288,Gonomyia/Idiocera/Ellipteroides,Gonomyia,Gonomyia,listed,list (after overrides),TRUE,TRUE
+T0288_1,T0288,Gonomyia/Idiocera/Ellipteroides,Gonomyia,Goniomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0288_1,T0288,Gonomyia/Idiocera/Ellipteroides,Gonomyia,Taphrosa,same_taxon,GBIF synonym,TRUE,TRUE
+T0288_2,T0288,Gonomyia/Idiocera/Ellipteroides,Idiocera,Idiocera,listed,list (after overrides),TRUE,TRUE
+T0288_3,T0288,Gonomyia/Idiocera/Ellipteroides,Ellipteroides,Ellipteroides,listed,list (after overrides),TRUE,TRUE
+T0289_1,T0289,Gordiidae,Gordiidae,Gordiidae,listed,list (after overrides),TRUE,TRUE
+T0290_1,T0290,Greniera,Greniera,Greniera,listed,list (after overrides),TRUE,TRUE
+T0291_1,T0291,Guttipelopia,Guttipelopia,Guttipelopia,listed,list (after overrides),TRUE,TRUE
+T0292_1,T0292,Gymnometriocnemus,Gymnometriocnemus,Gymnometriocnemus,listed,list (after overrides),TRUE,TRUE
+T0292_1,T0292,Gymnometriocnemus,Gymnometriocnemus,Rhaphidocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Gyraulus,listed,list (after overrides),TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Armigera,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Caillaudia,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Choanomphalodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Ggraulus,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Giraulus,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Glyptanisus,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Gyraulis,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Gyrulus,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Plananisus,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Ptychospira,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Pygmanisus,same_taxon,GBIF synonym,TRUE,TRUE
+T0293_1,T0293,Gyraulus,Gyraulus,Trochlea,same_taxon,GBIF synonym,TRUE,TRUE
+T0294_1,T0294,Gyrinidae,Gyrinidae,Gyrinidae,listed,list (after overrides),TRUE,TRUE
+T0295_1,T0295,Gyrinus,Gyrinus,Gyrinus,listed,list (after overrides),TRUE,TRUE
+T0295_1,T0295,Gyrinus,Gyrinus,Gyradelphus,same_taxon,GBIF synonym,TRUE,TRUE
+T0295_1,T0295,Gyrinus,Gyrinus,Gyrinidius,same_taxon,GBIF synonym,TRUE,TRUE
+T0295_1,T0295,Gyrinus,Gyrinus,Gyrinoides,same_taxon,GBIF synonym,TRUE,TRUE
+T0295_1,T0295,Gyrinus,Gyrinus,Gyrinulus,same_taxon,GBIF synonym,TRUE,TRUE
+T0295_1,T0295,Gyrinus,Gyrinus,Neogyrinus,same_taxon,GBIF synonym,TRUE,TRUE
+T0295_1,T0295,Gyrinus,Gyrinus,Oreogyrinus,same_taxon,GBIF synonym,TRUE,TRUE
+T0296_1,T0296,Habrophlebia,Habrophlebia,Habrophlebia,listed,list (after overrides),TRUE,TRUE
+T0296_1,T0296,Habrophlebia,Habrophlebia,Hesperaphlebia,same_taxon,GBIF synonym,TRUE,TRUE
+T0297_1,T0297,Habrophlebiodes,Habrophlebiodes,Habrophlebiodes,listed,list (after overrides),TRUE,TRUE
+T0298_1,T0298,Hagenius,Hagenius,Hagenius,listed,list (after overrides),TRUE,TRUE
+T0299_1,T0299,Haliplidae,Haliplidae,Haliplidae,listed,list (after overrides),TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Haliplus,listed,list (after overrides),TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Chemidotus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Cnemidotus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Cuemidotus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Haliaplus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Haliplidius,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Haliplinus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Halipus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Halyplus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Hopliatus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Hoplites,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Hoplitus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Liaphlus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Neohaliplus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Paraliaphlus,same_taxon,GBIF synonym,TRUE,TRUE
+T0300_1,T0300,Haliplus,Haliplus,Protohaliplus,same_taxon,GBIF synonym,TRUE,TRUE
+T0301_1,T0301,Haploperla,Haploperla,Haploperla,listed,list (after overrides),TRUE,TRUE
+T0301_1,T0301,Haploperla,Haploperla,Hastaperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0302_1,T0302,Haplotaxidae,Haplotaxidae,Haplotaxidae,listed,list (after overrides),TRUE,TRUE
+T0302_1,T0302,Haplotaxidae,Haplotaxidae,Phreoryctidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0303_1,T0303,Heleniella,Heleniella,Heleniella,listed,list (after overrides),TRUE,TRUE
+T0304_1,T0304,Helichus,Helichus,Helichus,listed,list (after overrides),TRUE,TRUE
+T0304_1,T0304,Helichus,Helichus,Parygrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0304_1,T0304,Helichus,Helichus,Potaminus,same_taxon,GBIF synonym,TRUE,TRUE
+T0304_1,T0304,Helichus,Helichus,Dryops,broader,GBIF synonym,FALSE,TRUE
+T0305_1,T0305,Helicopsyche,Helicopsyche,Helicopsyche,listed,list (after overrides),TRUE,TRUE
+T0305_1,T0305,Helicopsyche,Helicopsyche,Pikea,same_taxon,GBIF synonym,TRUE,TRUE
+T0306_1,T0306,Helicopsychidae,Helicopsychidae,Helicopsychidae,listed,list (after overrides),TRUE,TRUE
+T0307_1,T0307,Helisoma,Helisoma,Helisoma,listed,list (after overrides),TRUE,TRUE
+T0307_1,T0307,Helisoma,Helisoma,Helicosoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0307_1,T0307,Helisoma,Helisoma,Helosoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0307_1,T0307,Helisoma,Helisoma,Megastropha,same_taxon,GBIF synonym,TRUE,TRUE
+T0307_1,T0307,Helisoma,Helisoma,Megasystropha,same_taxon,GBIF synonym,TRUE,TRUE
+T0307_1,T0307,Helisoma,Helisoma,Carinifex,broader,GBIF synonym,FALSE,TRUE
+T0308_1,T0308,Helius,Helius,Helius,listed,list (after overrides),TRUE,TRUE
+T0308_1,T0308,Helius,Helius,Leptorhina,same_taxon,GBIF synonym,TRUE,TRUE
+T0308_1,T0308,Helius,Helius,Megarhina,same_taxon,GBIF synonym,TRUE,TRUE
+T0308_1,T0308,Helius,Helius,Rhamphidia,same_taxon,GBIF synonym,TRUE,TRUE
+T0309_1,T0309,Helobdella,Helobdella,Helobdella,listed,list (after overrides),TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Helochares,listed,list (after overrides),TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Graphelochares,same_taxon,GBIF synonym,TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Grapidelochares,same_taxon,GBIF synonym,TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Helocharimorphus,same_taxon,GBIF synonym,TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Helocharis,same_taxon,GBIF synonym,TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Helophygas,same_taxon,GBIF synonym,TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Hydrobaticus,same_taxon,GBIF synonym,TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Peloxenus,same_taxon,GBIF synonym,TRUE,TRUE
+T0310_1,T0310,Helochares,Helochares,Pylophilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0311_1,T0311,Helocombus,Helocombus,Helocombus,listed,list (after overrides),TRUE,TRUE
+T0311_1,T0311,Helocombus,Helocombus,Cymbiodita,broader,GBIF synonym,FALSE,TRUE
+T0311_1,T0311,Helocombus,Helocombus,Cymbiodyta,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0311_1,T0311,Helocombus,Helocombus,Hydrocombus,broader,GBIF synonym,FALSE,TRUE
+T0312_1,T0312,Helocordulia,Helocordulia,Helocordulia,listed,list (after overrides),TRUE,TRUE
+T0313_1,T0313,Helophoridae,Helophoridae,Helophoridae,listed,list (after overrides),TRUE,TRUE
+T0313_1,T0313,Helophoridae,Helophoridae,Helophorinae,same_taxon,GBIF synonym,TRUE,TRUE
+T0314_1,T0314,Helophorus,Helophorus,Helophorus,listed,list (after overrides),TRUE,TRUE
+T0315_1,T0315,Helopicus,Helopicus,Helopicus,listed,list (after overrides),TRUE,TRUE
+T0316_1,T0316,Hemerodromia,Hemerodromia,Hemerodromia,listed,list (after overrides),TRUE,TRUE
+T0316_1,T0316,Hemerodromia,Hemerodromia,Emerodromya,same_taxon,GBIF synonym,TRUE,TRUE
+T0316_1,T0316,Hemerodromia,Hemerodromia,Hemerodromya,same_taxon,GBIF synonym,TRUE,TRUE
+T0316_1,T0316,Hemerodromia,Hemerodromia,Hemerodromyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0316_1,T0316,Hemerodromia,Hemerodromia,Heterodromyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0316_1,T0316,Hemerodromia,Hemerodromia,Microdromia,same_taxon,GBIF synonym,TRUE,TRUE
+T0316_1,T0316,Hemerodromia,Hemerodromia,Microdromya,same_taxon,GBIF synonym,TRUE,TRUE
+T0317_1,T0317,Heptagenia,Heptagenia,Heptagenia,listed,list (after overrides),TRUE,TRUE
+T0317_1,T0317,Heptagenia,Heptagenia,Parastenacron,same_taxon,GBIF synonym,TRUE,TRUE
+T0317_1,T0317,Heptagenia,Heptagenia,Sigmoneuria,same_taxon,GBIF synonym,TRUE,TRUE
+T0318_1,T0318,Heptageniidae,Heptageniidae,Heptageniidae,listed,list (after overrides),TRUE,TRUE
+T0318_1,T0318,Heptageniidae,Heptageniidae,Heptaeniidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0319_1,T0319,Hesperocorixa,Hesperocorixa,Hesperocorixa,listed,list (after overrides),TRUE,TRUE
+T0319_1,T0319,Hesperocorixa,Hesperocorixa,Anticorixa,same_taxon,GBIF synonym,TRUE,TRUE
+T0319_1,T0319,Hesperocorixa,Hesperocorixa,Hesperocorixia,same_taxon,GBIF synonym,TRUE,TRUE
+T0320_1,T0320,Hetaerina,Hetaerina,Hetaerina,listed,list (after overrides),TRUE,TRUE
+T0321_1,T0321,Heterlimnius,Heterlimnius,Heterlimnius,listed,list (after overrides),TRUE,TRUE
+T0321_1,T0321,Heterlimnius,Heterlimnius,Ceralimnius,same_taxon,GBIF synonym,TRUE,TRUE
+T0322_1,T0322,Heterocloeon,Heterocloeon,Heterocloeon,listed,list (after overrides),TRUE,TRUE
+T0322_1,T0322,Heterocloeon,Heterocloeon,Jubilatum,same_taxon,GBIF synonym,TRUE,TRUE
+T0322_1,T0322,Heterocloeon,Heterocloeon,Rheobaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0323_1,T0323,Heterocoleon,Heterocloeon,Heterocloeon,listed,list (after overrides),TRUE,TRUE
+T0323_1,T0323,Heterocoleon,Heterocloeon,Jubilatum,same_taxon,GBIF synonym,TRUE,TRUE
+T0323_1,T0323,Heterocoleon,Heterocloeon,Rheobaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0324_1,T0324,Heteroplectron,Heteroplectron,Heteroplectron,listed,list (after overrides),TRUE,TRUE
+T0325_1,T0325,Heterosternuta,Heterosternuta,Heterosternuta,listed,list (after overrides),TRUE,TRUE
+T0325_1,T0325,Heterosternuta,Heterosternuta,Heterostethus,same_taxon,GBIF synonym,TRUE,TRUE
+T0326_1,T0326,Heterotanytarsus,Heterotanytarsus,Heterotanytarsus,listed,list (after overrides),TRUE,TRUE
+T0327_1,T0327,Heterotrissocladius,Heterotrissocladius,Heterotrissocladius,listed,list (after overrides),TRUE,TRUE
+T0327_1,T0327,Heterotrissocladius,Heterotrissocladius,Heterotrissocola,same_taxon,GBIF synonym,TRUE,TRUE
+T0328_1,T0328,Hexagenia,Hexagenia,Hexagenia,listed,list (after overrides),TRUE,TRUE
+T0328_1,T0328,Hexagenia,Hexagenia,Pseudeatonica,same_taxon,GBIF synonym,TRUE,TRUE
+T0329_1,T0329,Hexatoma,Hexatoma,Hexatoma,listed,list (after overrides),TRUE,TRUE
+T0329_1,T0329,Hexatoma,Hexatoma,Anisomera,same_taxon,GBIF synonym,TRUE,TRUE
+T0329_1,T0329,Hexatoma,Hexatoma,Eriocera,same_taxon,GBIF synonym,TRUE,TRUE
+T0329_1,T0329,Hexatoma,Hexatoma,Evanioptera,same_taxon,GBIF synonym,TRUE,TRUE
+T0329_1,T0329,Hexatoma,Hexatoma,Hematoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0329_1,T0329,Hexatoma,Hexatoma,Peronecera,same_taxon,GBIF synonym,TRUE,TRUE
+T0329_1,T0329,Hexatoma,Hexatoma,Physecrania,same_taxon,GBIF synonym,TRUE,TRUE
+T0330_1,T0330,Hirudinea,Hirudinea,Hirudinea,listed,list (after overrides),TRUE,TRUE
+T0331_1,T0331,Homoplectra,Homoplectra,Homoplectra,listed,list (after overrides),TRUE,TRUE
+T0331_1,T0331,Homoplectra,Homoplectra,Aphropsyche,same_taxon,GBIF synonym,TRUE,TRUE
+T0332_1,T0332,Hoperius,Hoperius,Hoperius,listed,list (after overrides),TRUE,TRUE
+T0333_1,T0333,Hyalella,Hyalella,Hyalella,listed,list (after overrides),TRUE,TRUE
+T0334_1,T0334,Hyalellidae,Hyalellidae,Hyalellidae,listed,list (after overrides),TRUE,TRUE
+T0335_1,T0335,Hybomitra,Hybomitra,Hybomitra,listed,list (after overrides),TRUE,TRUE
+T0335_1,T0335,Hybomitra,Hybomitra,Aplococera,same_taxon,GBIF synonym,TRUE,TRUE
+T0335_1,T0335,Hybomitra,Hybomitra,Dasyommia,same_taxon,GBIF synonym,TRUE,TRUE
+T0335_1,T0335,Hybomitra,Hybomitra,Didymos,same_taxon,GBIF synonym,TRUE,TRUE
+T0335_1,T0335,Hybomitra,Hybomitra,Sipala,same_taxon,GBIF synonym,TRUE,TRUE
+T0335_1,T0335,Hybomitra,Hybomitra,Sziladynus,same_taxon,GBIF synonym,TRUE,TRUE
+T0335_1,T0335,Hybomitra,Hybomitra,Tylostypia,same_taxon,GBIF synonym,TRUE,TRUE
+T0335_1,T0335,Hybomitra,Hybomitra,Tylostypina,same_taxon,GBIF synonym,TRUE,TRUE
+T0336_1,T0336,Hydaticus,Hydaticus,Hydaticus,listed,list (after overrides),TRUE,TRUE
+T0336_1,T0336,Hydaticus,Hydaticus,Hydaticinus,same_taxon,GBIF synonym,TRUE,TRUE
+T0336_1,T0336,Hydaticus,Hydaticus,Isonotus,same_taxon,GBIF synonym,TRUE,TRUE
+T0337_1,T0337,Hydatophylax,Hydatophylax,Hydatophylax,listed,list (after overrides),TRUE,TRUE
+T0337_1,T0337,Hydatophylax,Hydatophylax,Astenophylax,same_taxon,GBIF synonym,TRUE,TRUE
+T0338_1,T0338,Hydracarina,Hydrachnidia,Hydrachnidia,listed,list (after overrides),TRUE,TRUE
+T0338_1,T0338,Hydracarina,Hydrachnidia,Hydracarina,same_taxon,NCBI name; manual: Also search the listed name Hydracarina in the databases (Dan's decision),TRUE,TRUE
+T0339_1,T0339,Hydraena,Hydraena,Hydraena,listed,list (after overrides),TRUE,TRUE
+T0340_1,T0340,Hydrobaenus,Hydrobaenus,Hydrobaenus,listed,list (after overrides),TRUE,TRUE
+T0340_1,T0340,Hydrobaenus,Hydrobaenus,Bidsaiyusurika,same_taxon,GBIF synonym,TRUE,TRUE
+T0340_1,T0340,Hydrobaenus,Hydrobaenus,Bisaiyusurika,same_taxon,GBIF synonym,TRUE,TRUE
+T0340_1,T0340,Hydrobaenus,Hydrobaenus,Eutrissocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0340_1,T0340,Hydrobaenus,Hydrobaenus,Ikisecundus,same_taxon,GBIF synonym,TRUE,TRUE
+T0340_1,T0340,Hydrobaenus,Hydrobaenus,Psilocerus,same_taxon,GBIF synonym,TRUE,TRUE
+T0340_1,T0340,Hydrobaenus,Hydrobaenus,Uresicladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0341_1,T0341,Hydrobia,Hydrobia,Hydrobia,listed,list (after overrides),TRUE,TRUE
+T0341_1,T0341,Hydrobia,Hydrobia,Hydropia,same_taxon,GBIF synonym,TRUE,TRUE
+T0341_1,T0341,Hydrobia,Hydrobia,Litorinella,same_taxon,GBIF synonym,TRUE,TRUE
+T0341_1,T0341,Hydrobia,Hydrobia,Littorinella,same_taxon,GBIF synonym,TRUE,TRUE
+T0341_1,T0341,Hydrobia,Hydrobia,Obrovia,same_taxon,GBIF synonym,TRUE,TRUE
+T0341_1,T0341,Hydrobia,Hydrobia,Thalassobia,same_taxon,GBIF synonym,TRUE,TRUE
+T0342_1,T0342,Hydrobiidae,Hydrobiidae,Hydrobiidae,listed,list (after overrides),TRUE,TRUE
+T0342_1,T0342,Hydrobiidae,Hydrobiidae,Caspiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0342_1,T0342,Hydrobiidae,Hydrobiidae,Paludestrinidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0342_1,T0342,Hydrobiidae,Hydrobiidae,Pyrgulidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0343_1,T0343,Hydrobius,Hydrobius,Hydrobius,listed,list (after overrides),TRUE,TRUE
+T0344_1,T0344,Hydrocanthus,Hydrocanthus,Hydrocanthus,listed,list (after overrides),TRUE,TRUE
+T0344_1,T0344,Hydrocanthus,Hydrocanthus,Allocanthus,same_taxon,GBIF synonym,TRUE,TRUE
+T0344_1,T0344,Hydrocanthus,Hydrocanthus,Sternocanthus,broader,GBIF synonym,FALSE,TRUE
+T0345_1,T0345,Hydrochara,Hydrochara,Hydrochara,listed,list (after overrides),TRUE,TRUE
+T0345_1,T0345,Hydrochara,Hydrochara,Hydraechus,same_taxon,GBIF synonym,TRUE,TRUE
+T0345_1,T0345,Hydrochara,Hydrochara,Hydrocantharis,same_taxon,GBIF synonym,TRUE,TRUE
+T0345_1,T0345,Hydrochara,Hydrochara,Hydrochares,same_taxon,GBIF synonym,TRUE,TRUE
+T0345_1,T0345,Hydrochara,Hydrochara,Hydrocharis,same_taxon,GBIF synonym,TRUE,TRUE
+T0345_1,T0345,Hydrochara,Hydrochara,Icmaleus,same_taxon,GBIF synonym,TRUE,TRUE
+T0346_1,T0346,Hydrochidae,Hydrochidae,Hydrochidae,listed,list (after overrides),TRUE,TRUE
+T0346_1,T0346,Hydrochidae,Hydrochidae,Hydrochinae,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Hydrochus,listed,list (after overrides),TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Amrishius,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Aschius,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Deepakius,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Hydrocus,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Kiransus,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Rishihydroius,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Rishwanius,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Satishius,same_taxon,GBIF synonym,TRUE,TRUE
+T0347_1,T0347,Hydrochus,Hydrochus,Soesilius,same_taxon,GBIF synonym,TRUE,TRUE
+T0348_1,T0348,Hydrocolus,Hydrocolus,Hydrocolus,listed,list (after overrides),TRUE,TRUE
+T0349_1,T0349,Hydrophilidae,Hydrophilidae,Hydrophilidae,listed,list (after overrides),TRUE,TRUE
+T0349_1,T0349,Hydrophilidae,Hydrophilidae,Escheriidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0349_1,T0349,Hydrophilidae,Hydrophilidae,Hydrophiliidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Hydrophilus,listed,list (after overrides),TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Hydrodema,same_taxon,GBIF synonym,TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Hydrolus,same_taxon,GBIF synonym,TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Hydrosoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Hydrous,same_taxon,GBIF synonym,TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Pagipherus,same_taxon,GBIF synonym,TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Stethoscus,same_taxon,GBIF synonym,TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Stethoxus,same_taxon,GBIF synonym,TRUE,TRUE
+T0350_1,T0350,Hydrophilus,Hydrophilus,Tetracanthicus,same_taxon,GBIF synonym,TRUE,TRUE
+T0351_1,T0351,Hydroporus,Hydroporus,Hydroporus,listed,list (after overrides),TRUE,TRUE
+T0351_1,T0351,Hydroporus,Hydroporus,Hydroporidius,same_taxon,GBIF synonym,TRUE,TRUE
+T0351_1,T0351,Hydroporus,Hydroporus,Hydrotarsus,same_taxon,GBIF synonym,TRUE,TRUE
+T0351_1,T0351,Hydroporus,Hydroporus,Sternoporus,same_taxon,GBIF synonym,TRUE,TRUE
+T0351_1,T0351,Hydroporus,Hydroporus,Suphrodytes,same_taxon,GBIF synonym,TRUE,TRUE
+T0352_1,T0352,Hydropsyche,Hydropsyche,Hydropsyche,listed,list (after overrides),TRUE,TRUE
+T0352_1,T0352,Hydropsyche,Hydropsyche,Hydropsiche,same_taxon,GBIF synonym,TRUE,TRUE
+T0352_1,T0352,Hydropsyche,Hydropsyche,Occutanopsyche,same_taxon,GBIF synonym,TRUE,TRUE
+T0353_1,T0353,Hydropsychidae,Hydropsychidae,Hydropsychidae,listed,list (after overrides),TRUE,TRUE
+T0353_1,T0353,Hydropsychidae,Hydropsychidae,Arctopsychidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0354_1,T0354,Hydroptila,Hydroptila,Hydroptila,listed,list (after overrides),TRUE,TRUE
+T0354_1,T0354,Hydroptila,Hydroptila,Hydroptilia,same_taxon,GBIF synonym,TRUE,TRUE
+T0354_1,T0354,Hydroptila,Hydroptila,Phrixocoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0355_1,T0355,Hydroptilidae,Hydroptilidae,Hydroptilidae,listed,list (after overrides),TRUE,TRUE
+T0356_1,T0356,Hydrovatus,Hydrovatus,Hydrovatus,listed,list (after overrides),TRUE,TRUE
+T0356_1,T0356,Hydrovatus,Hydrovatus,Hydatonychus,same_taxon,GBIF synonym,TRUE,TRUE
+T0356_1,T0356,Hydrovatus,Hydrovatus,Oxynoptilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0356_1,T0356,Hydrovatus,Hydrovatus,Vathydrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0356_1,T0356,Hydrovatus,Hydrovatus,Pseudhydrovatus,broader,GBIF synonym,FALSE,TRUE
+T0357_1,T0357,Hygrotus,Hygrotus,Hygrotus,listed,list (after overrides),TRUE,TRUE
+T0357_1,T0357,Hygrotus,Hygrotus,Dryephorus,same_taxon,GBIF synonym,TRUE,TRUE
+T0357_1,T0357,Hygrotus,Hygrotus,Herophydrus,broader,GBIF synonym,FALSE,TRUE
+T0358_1,T0358,Hymenoptera,Hymenoptera,Hymenoptera,listed,list (after overrides),TRUE,TRUE
+T0359_1,T0359,Hypogastruridae,Hypogastruridae,Hypogastruridae,listed,list (after overrides),TRUE,TRUE
+T0359_1,T0359,Hypogastruridae,Hypogastruridae,Hypogasturidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0360_1,T0360,Ilisia,Ilisia,Ilisia,listed,list (after overrides),TRUE,TRUE
+T0360_1,T0360,Ilisia,Ilisia,Acyphona,same_taxon,GBIF synonym,TRUE,TRUE
+T0360_1,T0360,Ilisia,Ilisia,Elisia,same_taxon,GBIF synonym,TRUE,TRUE
+T0360_1,T0360,Ilisia,Ilisia,Trichosticha,same_taxon,GBIF synonym,TRUE,TRUE
+T0361_1,T0361,Ilybius,Ilybius,Ilybius,listed,list (after overrides),TRUE,TRUE
+T0361_1,T0361,Ilybius,Ilybius,Agabidius,same_taxon,GBIF synonym,TRUE,TRUE
+T0361_1,T0361,Ilybius,Ilybius,Asternus,same_taxon,GBIF synonym,TRUE,TRUE
+T0361_1,T0361,Ilybius,Ilybius,Hyobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0361_1,T0361,Ilybius,Ilybius,Idiolybius,same_taxon,GBIF synonym,TRUE,TRUE
+T0361_1,T0361,Ilybius,Ilybius,Ilybidius,same_taxon,GBIF synonym,TRUE,TRUE
+T0361_1,T0361,Ilybius,Ilybius,Parasternus,same_taxon,GBIF synonym,TRUE,TRUE
+T0362_1,T0362,Ironoquia,Ironoquia,Ironoquia,listed,list (after overrides),TRUE,TRUE
+T0362_1,T0362,Ironoquia,Ironoquia,Caborius,same_taxon,GBIF synonym,TRUE,TRUE
+T0363_1,T0363,Ischnura,Ischnura,Ischnura,listed,list (after overrides),TRUE,TRUE
+T0364_1,T0364,Isogenoides,Isogenoides,Isogenoides,listed,list (after overrides),TRUE,TRUE
+T0365_1,T0365,Isonychia,Isonychia,Isonychia,listed,list (after overrides),TRUE,TRUE
+T0365_1,T0365,Isonychia,Isonychia,Borisonychia,same_taxon,GBIF synonym,TRUE,TRUE
+T0365_1,T0365,Isonychia,Isonychia,Chirotonetes,same_taxon,GBIF synonym,TRUE,TRUE
+T0365_1,T0365,Isonychia,Isonychia,Eatonia,same_taxon,GBIF synonym,TRUE,TRUE
+T0365_1,T0365,Isonychia,Isonychia,Prionoides,same_taxon,GBIF synonym,TRUE,TRUE
+T0366_1,T0366,Isonychiidae,Isonychiidae,Isonychiidae,listed,list (after overrides),TRUE,TRUE
+T0366_1,T0366,Isonychiidae,Isonychiidae,Isonychiinae,same_taxon,GBIF synonym,TRUE,TRUE
+T0367_1,T0367,Isoperla,Isoperla,Isoperla,listed,list (after overrides),TRUE,TRUE
+T0367_1,T0367,Isoperla,Isoperla,Megahelus,same_taxon,GBIF synonym,TRUE,TRUE
+T0367_1,T0367,Isoperla,Isoperla,Nanoperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0367_1,T0367,Isoperla,Isoperla,Occiperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0367_1,T0367,Isoperla,Isoperla,Perliola,same_taxon,GBIF synonym,TRUE,TRUE
+T0367_1,T0367,Isoperla,Isoperla,Perliphanes,same_taxon,GBIF synonym,TRUE,TRUE
+T0367_1,T0367,Isoperla,Isoperla,Suzukia,same_taxon,GBIF synonym,TRUE,TRUE
+T0367_1,T0367,Isoperla,Isoperla,Walshiola,same_taxon,GBIF synonym,TRUE,TRUE
+T0368_1,T0368,Isopoda,Isopoda,Isopoda,listed,list (after overrides),TRUE,TRUE
+T0369_1,T0369,Isotomidae,Isotomidae,Isotomidae,listed,list (after overrides),TRUE,TRUE
+T0370_1,T0370,Isotomurus,Isotomurus,Isotomurus,listed,list (after overrides),TRUE,TRUE
+T0371_1,T0371,Iswaeon,Iswaeon,Iswaeon,listed,list (after overrides),TRUE,TRUE
+T0372_1,T0372,Kiefferulus,Kiefferulus,Kiefferulus,listed,list (after overrides),TRUE,TRUE
+T0372_1,T0372,Kiefferulus,Kiefferulus,Tendochironomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0373_1,T0373,Kloosia,Kloosia,Kloosia,listed,list (after overrides),TRUE,TRUE
+T0373_1,T0373,Kloosia,Kloosia,Oschia,same_taxon,GBIF synonym,TRUE,TRUE
+T0374_1,T0374,Krenopelopia,Krenopelopia,Krenopelopia,listed,list (after overrides),TRUE,TRUE
+T0375_1,T0375,Krenosmittia,Krenosmittia,Krenosmittia,listed,list (after overrides),TRUE,TRUE
+T0375_1,T0375,Krenosmittia,Krenosmittia,Camptokiefferiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0375_1,T0375,Krenosmittia,Krenosmittia,Toyamasmittia,same_taxon,GBIF synonym,TRUE,TRUE
+T0376_1,T0376,Labiobaetis,Labiobaetis,Labiobaetis,listed,list (after overrides),TRUE,TRUE
+T0377_1,T0377,Labrundinia,Labrundinia,Labrundinia,listed,list (after overrides),TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Laccobius,listed,list (after overrides),TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Compsolaccobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Cyclolaccobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Dimorpholaccobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Glyptolaccobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Macrolaccobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Microlaccobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Notoberosus,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Ortholaccobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Platylaccobius,same_taxon,GBIF synonym,TRUE,TRUE
+T0378_1,T0378,Laccobius,Laccobius,Yateberosus,same_taxon,GBIF synonym,TRUE,TRUE
+T0379_1,T0379,Laccophilus,Laccophilus,Laccophilus,listed,list (after overrides),TRUE,TRUE
+T0379_1,T0379,Laccophilus,Laccophilus,Lacophilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0380_1,T0380,Laccornis,Laccornis,Laccornis,listed,list (after overrides),TRUE,TRUE
+T0380_1,T0380,Laccornis,Laccornis,Agaporus,same_taxon,GBIF synonym,TRUE,TRUE
+T0381_1,T0381,Laevapex,Laevapex,Laevapex,listed,list (after overrides),TRUE,TRUE
+T0381_1,T0381,Laevapex,Laevapex,Haldemania,same_taxon,GBIF synonym,TRUE,TRUE
+T0382_1,T0382,Lanthus,Lanthus,Lanthus,listed,list (after overrides),TRUE,TRUE
+T0383_1,T0383,Larsia,Larsia,Larsia,listed,list (after overrides),TRUE,TRUE
+T0384_1,T0384,Lepidoptera,Lepidoptera,Lepidoptera,listed,list (after overrides),TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Lepidostoma,listed,list (after overrides),TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Alepomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Alepomyiodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Arcadopsyche,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Atomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Jenortha,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Mormomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Neuropsyche,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Nosopus,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Notiopsyche,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Olemira,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Oligopsyche,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Phanopsyche,same_taxon,GBIF synonym,TRUE,TRUE
+T0385_1,T0385,Lepidostoma,Lepidostoma,Pristosilo,same_taxon,GBIF synonym,TRUE,TRUE
+T0386_1,T0386,Lepidostomatidae,Lepidostomatidae,Lepidostomatidae,listed,list (after overrides),TRUE,TRUE
+T0387_1,T0387,Leptoceridae,Leptoceridae,Leptoceridae,listed,list (after overrides),TRUE,TRUE
+T0388_1,T0388,Leptohyphidae,Leptohyphidae,Leptohyphidae,listed,list (after overrides),TRUE,TRUE
+T0389_1,T0389,Leptophlebia,Leptophlebia,Leptophlebia,listed,list (after overrides),TRUE,TRUE
+T0389_1,T0389,Leptophlebia,Leptophlebia,Blasturus,same_taxon,GBIF synonym,TRUE,TRUE
+T0390_1,T0390,Leptophlebiidae,Leptophlebiidae,Leptophlebiidae,listed,list (after overrides),TRUE,TRUE
+T0390_1,T0390,Leptophlebiidae,Leptophlebiidae,Leptophlebidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Leptoxis,listed,list (after overrides),TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Alleghenya,same_taxon,GBIF synonym,TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Anaplocamus,same_taxon,GBIF synonym,TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Anculatus,same_taxon,GBIF synonym,TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Anculosa,same_taxon,GBIF synonym,TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Anculotus,same_taxon,GBIF synonym,TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Ancylota,same_taxon,GBIF synonym,TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Ancylotus,same_taxon,GBIF synonym,TRUE,TRUE
+T0391_1,T0391,Leptoxis,Leptoxis,Nitocris,same_taxon,GBIF synonym,TRUE,TRUE
+T0392_1,T0392,Lestes,Lestes,Lestes,listed,list (after overrides),TRUE,TRUE
+T0393_1,T0393,Lestidae,Lestidae,Lestidae,listed,list (after overrides),TRUE,TRUE
+T0394_1,T0394,Lethocerus,Lethocerus,Lethocerus,listed,list (after overrides),TRUE,TRUE
+T0394_1,T0394,Lethocerus,Lethocerus,Amorgius,same_taxon,GBIF synonym,TRUE,TRUE
+T0394_1,T0394,Lethocerus,Lethocerus,Iliastus,same_taxon,GBIF synonym,TRUE,TRUE
+T0394_1,T0394,Lethocerus,Lethocerus,Paranoika,same_taxon,GBIF synonym,TRUE,TRUE
+T0395_1,T0395,Leucorrhinia,Leucorrhinia,Leucorrhinia,listed,list (after overrides),TRUE,TRUE
+T0395_1,T0395,Leucorrhinia,Leucorrhinia,Leuchorhinia,same_taxon,GBIF synonym,TRUE,TRUE
+T0395_1,T0395,Leucorrhinia,Leucorrhinia,Leucorhina,same_taxon,GBIF synonym,TRUE,TRUE
+T0395_1,T0395,Leucorrhinia,Leucorrhinia,Leucorhinia,same_taxon,GBIF synonym,TRUE,TRUE
+T0395_1,T0395,Leucorrhinia,Leucorrhinia,Leucorrhina,same_taxon,GBIF synonym,TRUE,TRUE
+T0396_1,T0396,Leucotrichia,Leucotrichia,Leucotrichia,listed,list (after overrides),TRUE,TRUE
+T0397_1,T0397,Leucrocuta,Leucrocuta,Leucrocuta,listed,list (after overrides),TRUE,TRUE
+T0397_1,T0397,Leucrocuta,Leucrocuta,Siberionurus,same_taxon,GBIF synonym,TRUE,TRUE
+T0398_1,T0398,Leuctra,Leuctra,Leuctra,listed,list (after overrides),TRUE,TRUE
+T0398_1,T0398,Leuctra,Leuctra,Euleuctra,same_taxon,GBIF synonym,TRUE,TRUE
+T0399_1,T0399,Leuctridae,Leuctridae,Leuctridae,listed,list (after overrides),TRUE,TRUE
+T0400_1,T0400,Libellula,Libellula,Libellula,listed,list (after overrides),TRUE,TRUE
+T0401_1,T0401,Libellulidae,Libellulidae,Libellulidae,listed,list (after overrides),TRUE,TRUE
+T0402_1,T0402,Limnephilidae,Limnephilidae,Limnephilidae,listed,list (after overrides),TRUE,TRUE
+T0403_1,T0403,Limnephilus,Limnephilus,Limnephilus,listed,list (after overrides),TRUE,TRUE
+T0403_1,T0403,Limnephilus,Limnephilus,Algonquina,same_taxon,GBIF synonym,TRUE,TRUE
+T0403_1,T0403,Limnephilus,Limnephilus,Limnephila,same_taxon,GBIF synonym,TRUE,TRUE
+T0403_1,T0403,Limnephilus,Limnephilus,Linnephilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0404_1,T0404,Limnodrilus,Limnodrilus,Limnodrilus,listed,list (after overrides),TRUE,TRUE
+T0404_1,T0404,Limnodrilus,Limnodrilus,Camptodrilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0405_1,T0405,Limnophila,Limnophila,Limnophila,listed,list (after overrides),TRUE,TRUE
+T0405_1,T0405,Limnophila,Limnophila,Burmolimnophila,same_taxon,GBIF synonym,TRUE,TRUE
+T0405_1,T0405,Limnophila,Limnophila,Heterolimnophila,same_taxon,GBIF synonym,TRUE,TRUE
+T0405_1,T0405,Limnophila,Limnophila,Limnephila,same_taxon,GBIF synonym,TRUE,TRUE
+T0405_1,T0405,Limnophila,Limnophila,Limnomya,same_taxon,GBIF synonym,TRUE,TRUE
+T0405_1,T0405,Limnophila,Limnophila,Lymnophila,same_taxon,GBIF synonym,TRUE,TRUE
+T0405_1,T0405,Limnophila,Limnophila,Poecilostola,same_taxon,GBIF synonym,TRUE,TRUE
+T0406_1,T0406,Limnophora,Limnophora,Limnophora,listed,list (after overrides),TRUE,TRUE
+T0407_1,T0407,Limnophyes,Limnophyes,Limnophyes,listed,list (after overrides),TRUE,TRUE
+T0408_1,T0408,Limnoporus,Limnoporus,Limnoporus,listed,list (after overrides),TRUE,TRUE
+T0409_1,T0409,Limonia,Limonia,Limonia,listed,list (after overrides),TRUE,TRUE
+T0409_1,T0409,Limonia,Limonia,Agelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0409_1,T0409,Limonia,Limonia,Alexandriaria,same_taxon,GBIF synonym,TRUE,TRUE
+T0409_1,T0409,Limonia,Limonia,Ataracta,same_taxon,GBIF synonym,TRUE,TRUE
+T0409_1,T0409,Limonia,Limonia,Limnobia,same_taxon,GBIF synonym,TRUE,TRUE
+T0409_1,T0409,Limonia,Limonia,Limnomyza,same_taxon,GBIF synonym,TRUE,TRUE
+T0409_1,T0409,Limonia,Limonia,Limnopia,same_taxon,GBIF synonym,TRUE,TRUE
+T0409_1,T0409,Limonia,Limonia,Unomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0410_1,T0410,Limoniidae,Limoniidae,Limoniidae,listed,list (after overrides),TRUE,TRUE
+T0410_1,T0410,Limoniidae,Limoniidae,Eoasilidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0410_1,T0410,Limoniidae,Limoniidae,Limnobiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0411_1,T0411,Liodessus,Liodessus,Liodessus,listed,list (after overrides),TRUE,TRUE
+T0412_1,T0412,Liogma,Liogma,Liogma,listed,list (after overrides),TRUE,TRUE
+T0413_1,T0413,Lipsothrix,Lipsothrix,Lipsothrix,listed,list (after overrides),TRUE,TRUE
+T0414_1,T0414,Lirceus,Lirceus,Lirceus,listed,list (after overrides),TRUE,TRUE
+T0414_1,T0414,Lirceus,Lirceus,Lyrceus,same_taxon,GBIF synonym,TRUE,TRUE
+T0414_1,T0414,Lirceus,Lirceus,Mancasellus,broader,GBIF synonym,FALSE,TRUE
+T0415_1,T0415,Litobrancha,Litobrancha,Litobrancha,listed,list (after overrides),TRUE,TRUE
+T0416_1,T0416,Lopescladius,Lopescladius,Lopescladius,listed,list (after overrides),TRUE,TRUE
+T0416_1,T0416,Lopescladius,Lopescladius,Cordiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lumbricina,listed,list (after overrides),TRUE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lombrinera,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lombrinereis,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lombrineries,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lombrineris,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lubrineris,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lumbriconereis,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lumbrinera,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lumbrinereis,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lumbrineris,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Lumbrinerus,broader,GBIF synonym,FALSE,TRUE
+T0417_1,T0417,Lumbricina,Lumbricina,Zygolobus,broader,GBIF synonym,FALSE,TRUE
+T0418_1,T0418,Lumbriculidae,Lumbriculidae,Lumbriculidae,listed,list (after overrides),TRUE,TRUE
+T0418_1,T0418,Lumbriculidae,Lumbriculidae,Eclipidrilidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0418_1,T0418,Lumbriculidae,Lumbriculidae,Kurenkovidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymnaea,listed,list (after overrides),TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Auricularia,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Eulimneus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Kobeltilymnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Limnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Limnaeus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Limnea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Limneus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Limnoea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Limnoeus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Limnus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Linnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Linnaeus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymanaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymnaeea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymnea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymneus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymnoea,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymnoeus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymnula,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Lymnus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Omphalobulimus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Omphalolimnus,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Stagnaliana,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Stagnalisiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0419_1,T0419,Lymnaea,Lymnaea,Walhiana,broader,GBIF synonym,FALSE,TRUE
+T0420_1,T0420,Lymnaeidae,Lymnaeidae,Lymnaeidae,listed,list (after overrides),TRUE,TRUE
+T0420_1,T0420,Lymnaeidae,Lymnaeidae,Lancidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0420_1,T0420,Lymnaeidae,Lymnaeidae,Limnophysidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0421_1,T0421,Lype,Lype,Lype,listed,list (after overrides),TRUE,TRUE
+T0422_1,T0422,Maccaffertium,Maccaffertium,Maccaffertium,listed,list (after overrides),TRUE,TRUE
+T0423_1,T0423,Macromia,Macromia,Macromia,listed,list (after overrides),TRUE,TRUE
+T0423_1,T0423,Macromia,Macromia,Macrona,same_taxon,GBIF synonym,TRUE,TRUE
+T0424_1,T0424,Macromiidae,Macromiidae,Macromiidae,listed,list (after overrides),TRUE,TRUE
+T0425_1,T0425,Macronychus,Macronychus,Macronychus,listed,list (after overrides),TRUE,TRUE
+T0425_1,T0425,Macronychus,Macronychus,Macronycrus,same_taxon,GBIF synonym,TRUE,TRUE
+T0426_1,T0426,Macropelopia,Macropelopia,Macropelopia,listed,list (after overrides),TRUE,TRUE
+T0427_1,T0427,Macrostemum,Macrostemum,Macrostemum,listed,list (after overrides),TRUE,TRUE
+T0427_1,T0427,Macrostemum,Macrostemum,Macronemum,same_taxon,GBIF synonym,TRUE,TRUE
+T0428_1,T0428,Malirekus,Malirekus,Malirekus,listed,list (after overrides),TRUE,TRUE
+T0429_1,T0429,Mallochohelea,Mallochohelea,Mallochohelea,listed,list (after overrides),TRUE,TRUE
+T0430_1,T0430,Matus,Matus,Matus,listed,list (after overrides),TRUE,TRUE
+T0431_1,T0431,Megaloptera,Megaloptera,Megaloptera,listed,list (after overrides),TRUE,TRUE
+T0432_1,T0432,Menetus,Menetus,Menetus,listed,list (after overrides),TRUE,TRUE
+T0433_1,T0433,Meropelopia,Meropelopia,Meropelopia,listed,list (after overrides),TRUE,TRUE
+T0434_1,T0434,Merycomyia,Merycomyia,Merycomyia,listed,list (after overrides),TRUE,TRUE
+T0435_1,T0435,Mesocricotopus,Mesocricotopus,Mesocricotopus,listed,list (after overrides),TRUE,TRUE
+T0436_1,T0436,Mesosmittia,Mesosmittia,Mesosmittia,listed,list (after overrides),TRUE,TRUE
+T0436_1,T0436,Mesosmittia,Mesosmittia,Pseudorthocladius,broader,GBIF synonym,FALSE,TRUE
+T0437_1,T0437,Mesovelia,Mesovelia,Mesovelia,listed,list (after overrides),TRUE,TRUE
+T0437_1,T0437,Mesovelia,Mesovelia,Fieberia,same_taxon,GBIF synonym,TRUE,TRUE
+T0438_1,T0438,Mesoveliidae,Mesoveliidae,Mesoveliidae,listed,list (after overrides),TRUE,TRUE
+T0438_1,T0438,Mesoveliidae,Mesoveliidae,Mesovelidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0439_1,T0439,Metretopodidae,Metretopodidae,Metretopodidae,listed,list (after overrides),TRUE,TRUE
+T0440_1,T0440,Metriocnemus,Metriocnemus,Metriocnemus,listed,list (after overrides),TRUE,TRUE
+T0441_1,T0441,Metrobates,Metrobates,Metrobates,listed,list (after overrides),TRUE,TRUE
+T0441_1,T0441,Metrobates,Metrobates,Trepobatopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0442_1,T0442,Micrasema,Micrasema,Micrasema,listed,list (after overrides),TRUE,TRUE
+T0443_1,T0443,Microcylloepus,Microcylloepus,Microcylloepus,listed,list (after overrides),TRUE,TRUE
+T0444_1,T0444,Micromenetus,Micromenetus,Micromenetus,listed,list (after overrides),TRUE,TRUE
+T0444_1,T0444,Micromenetus,Micromenetus,Dilatata,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0445_1,T0445,Micropsectra,Micropsectra,Micropsectra,listed,list (after overrides),TRUE,TRUE
+T0445_1,T0445,Micropsectra,Micropsectra,Eutanytarsus,same_taxon,GBIF synonym,TRUE,TRUE
+T0445_1,T0445,Micropsectra,Micropsectra,Gowiniella,same_taxon,GBIF synonym,TRUE,TRUE
+T0445_1,T0445,Micropsectra,Micropsectra,Lauterbornia,same_taxon,GBIF synonym,TRUE,TRUE
+T0445_1,T0445,Micropsectra,Micropsectra,Lundstroemia,same_taxon,GBIF synonym,TRUE,TRUE
+T0445_1,T0445,Micropsectra,Micropsectra,Oeklandia,same_taxon,GBIF synonym,TRUE,TRUE
+T0445_1,T0445,Micropsectra,Micropsectra,Syntanytarsus,same_taxon,GBIF synonym,TRUE,TRUE
+T0446_1,T0446,Microtendipes,Microtendipes,Microtendipes,listed,list (after overrides),TRUE,TRUE
+T0447_1,T0447,Microvelia,Microvelia,Microvelia,listed,list (after overrides),TRUE,TRUE
+T0447_1,T0447,Microvelia,Microvelia,Cloacovelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0447_1,T0447,Microvelia,Microvelia,Dilutovelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0447_1,T0447,Microvelia,Microvelia,Hydroessa,same_taxon,GBIF synonym,TRUE,TRUE
+T0447_1,T0447,Microvelia,Microvelia,Philippinovelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0447_1,T0447,Microvelia,Microvelia,Picaultia,same_taxon,GBIF synonym,TRUE,TRUE
+T0447_1,T0447,Microvelia,Microvelia,Somnovelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0447_1,T0447,Microvelia,Microvelia,Veliomorpha,same_taxon,GBIF synonym,TRUE,TRUE
+T0448_1,T0448,Mochlonyx,Mochlonyx,Mochlonyx,listed,list (after overrides),TRUE,TRUE
+T0449_1,T0449,Molanna,Molanna,Molanna,listed,list (after overrides),TRUE,TRUE
+T0449_1,T0449,Molanna,Molanna,Molonna,same_taxon,GBIF synonym,TRUE,TRUE
+T0450_1,T0450,Molannidae,Molannidae,Molannidae,listed,list (after overrides),TRUE,TRUE
+T0451_1,T0451,Molannodes,Molannodes,Molannodes,listed,list (after overrides),TRUE,TRUE
+T0451_1,T0451,Molannodes,Molannodes,Mollannodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0452_1,T0452,Mollusca,Mollusca,Mollusca,listed,list (after overrides),TRUE,TRUE
+T0453_1,T0453,Molophilus,Molophilus,Molophilus,listed,list (after overrides),TRUE,TRUE
+T0454_1,T0454,Monodiamesa,Monodiamesa,Monodiamesa,listed,list (after overrides),TRUE,TRUE
+T0455_1,T0455,Monopelopia,Monopelopia,Monopelopia,listed,list (after overrides),TRUE,TRUE
+T0456_1,T0456,Mooreobdella,Mooreobdella,Mooreobdella,listed,list (after overrides),TRUE,TRUE
+T0457_1,T0457,Muscidae,Muscidae,Muscidae,listed,list (after overrides),TRUE,TRUE
+T0458_1,T0458,Musculium,Musculium,Musculium,listed,list (after overrides),TRUE,TRUE
+T0458_1,T0458,Musculium,Musculium,Calyculina,same_taxon,GBIF synonym,TRUE,TRUE
+T0458_1,T0458,Musculium,Musculium,Musculinum,same_taxon,GBIF synonym,TRUE,TRUE
+T0458_1,T0458,Musculium,Musculium,Musculum,same_taxon,GBIF synonym,TRUE,TRUE
+T0458_1,T0458,Musculium,Musculium,Phymesoda,same_taxon,GBIF synonym,TRUE,TRUE
+T0458_1,T0458,Musculium,Musculium,Sphaerinova,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_1,T0459,Musculium/Sphaerium,Musculium,Musculium,listed,list (after overrides),TRUE,TRUE
+T0459_1,T0459,Musculium/Sphaerium,Musculium,Calyculina,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_1,T0459,Musculium/Sphaerium,Musculium,Musculinum,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_1,T0459,Musculium/Sphaerium,Musculium,Musculum,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_1,T0459,Musculium/Sphaerium,Musculium,Phymesoda,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_1,T0459,Musculium/Sphaerium,Musculium,Sphaerinova,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Sphaerium,listed,list (after overrides),TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Ameroda,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Amesoda,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Amesodon,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Clessinicyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Cornea,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Corneocyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Cycladea,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Cycladites,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Cyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Cyclus,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Nucleocyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Nux,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Parasphaerium,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Primella,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Pseudocorbicula,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Rivicoliana,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Shadinicyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Spaerium,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Sphaeriastrum,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Spoerium,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Zecyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0459_2,T0459,Musculium/Sphaerium,Sphaerium,Musculium,broader,GBIF synonym,FALSE,TRUE
+T0460_1,T0460,Mystacides,Mystacides,Mystacides,listed,list (after overrides),TRUE,TRUE
+T0460_1,T0460,Mystacides,Mystacides,Mystacida,same_taxon,GBIF synonym,TRUE,TRUE
+T0460_1,T0460,Mystacides,Mystacides,Mystacis,same_taxon,GBIF synonym,TRUE,TRUE
+T0460_1,T0460,Mystacides,Mystacides,Mystax,same_taxon,GBIF synonym,TRUE,TRUE
+T0461_1,T0461,Myxosargus,Myxosargus,Myxosargus,listed,list (after overrides),TRUE,TRUE
+T0462_1,T0462,Naididae,Naididae,Naididae,listed,list (after overrides),TRUE,TRUE
+T0462_1,T0462,Naididae,Naididae,Branchinaididae,same_taxon,GBIF synonym,TRUE,TRUE
+T0462_1,T0462,Naididae,Naididae,Chaetogastridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0462_1,T0462,Naididae,Naididae,Tubificidae,same_taxon,GBIF synonym; relabeled broader -> same_taxon (manual),TRUE,TRUE
+T0463_1,T0463,Nanocladius,Nanocladius,Nanocladius,listed,list (after overrides),TRUE,TRUE
+T0463_1,T0463,Nanocladius,Nanocladius,Plecopteracoluthus,same_taxon,GBIF synonym,TRUE,TRUE
+T0463_1,T0463,Nanocladius,Nanocladius,Microcricotopus,broader,GBIF synonym,FALSE,TRUE
+T0464_1,T0464,Nasiaeschna,Nasiaeschna,Nasiaeschna,listed,list (after overrides),TRUE,TRUE
+T0465_1,T0465,Natarsia,Natarsia,Natarsia,listed,list (after overrides),TRUE,TRUE
+T0466_1,T0466,Naucoridae,Naucoridae,Naucoridae,listed,list (after overrides),TRUE,TRUE
+T0466_1,T0466,Naucoridae,Naucoridae,Aphlebocoridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0466_1,T0466,Naucoridae,Naucoridae,Apopnidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0466_1,T0466,Naucoridae,Naucoridae,Saucrolidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0467_1,T0467,Nectopsyche,Nectopsyche,Nectopsyche,listed,list (after overrides),TRUE,TRUE
+T0467_1,T0467,Nectopsyche,Nectopsyche,Leptocella,same_taxon,GBIF synonym,TRUE,TRUE
+T0468_1,T0468,Nehalennia,Nehalennia,Nehalennia,listed,list (after overrides),TRUE,TRUE
+T0468_1,T0468,Nehalennia,Nehalennia,Nehalenia,same_taxon,GBIF synonym,TRUE,TRUE
+T0468_1,T0468,Nehalennia,Nehalennia,Nehallenia,same_taxon,GBIF synonym,TRUE,TRUE
+T0468_1,T0468,Nehalennia,Nehalennia,Nehallennia,same_taxon,GBIF synonym,TRUE,TRUE
+T0468_1,T0468,Nehalennia,Nehalennia,Nephalennia,same_taxon,GBIF synonym,TRUE,TRUE
+T0469_1,T0469,Nematoda,Nematoda,Nematoda,listed,list (after overrides),TRUE,TRUE
+T0470_1,T0470,Nematomorpha,Nematomorpha,Nematomorpha,listed,list (after overrides),TRUE,TRUE
+T0471_1,T0471,Nemertea,Nemertea,Nemertea,listed,list (after overrides),TRUE,TRUE
+T0472_1,T0472,Nemocapnia,Nemocapnia,Nemocapnia,listed,list (after overrides),TRUE,TRUE
+T0473_1,T0473,Nemotelus,Nemotelus,Nemotelus,listed,list (after overrides),TRUE,TRUE
+T0473_1,T0473,Nemotelus,Nemotelus,Camptopelta,same_taxon,GBIF synonym,TRUE,TRUE
+T0473_1,T0473,Nemotelus,Nemotelus,Galeodioptriger,same_taxon,GBIF synonym,TRUE,TRUE
+T0473_1,T0473,Nemotelus,Nemotelus,Geitonomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0473_1,T0473,Nemotelus,Nemotelus,Melanonemotelus,same_taxon,GBIF synonym,TRUE,TRUE
+T0473_1,T0473,Nemotelus,Nemotelus,Nematotelus,same_taxon,GBIF synonym,TRUE,TRUE
+T0473_1,T0473,Nemotelus,Nemotelus,Nemoletus,same_taxon,GBIF synonym,TRUE,TRUE
+T0473_1,T0473,Nemotelus,Nemotelus,Nemotela,same_taxon,GBIF synonym,TRUE,TRUE
+T0474_1,T0474,Nemoura,Nemoura,Nemoura,listed,list (after overrides),TRUE,TRUE
+T0474_1,T0474,Nemoura,Nemoura,Gemnra,same_taxon,GBIF synonym,TRUE,TRUE
+T0474_1,T0474,Nemoura,Nemoura,Nemura,same_taxon,GBIF synonym,TRUE,TRUE
+T0475_1,T0475,Nemouridae,Nemouridae,Nemouridae,listed,list (after overrides),TRUE,TRUE
+T0475_1,T0475,Nemouridae,Nemouridae,Nemourini,same_taxon,GBIF synonym,TRUE,TRUE
+T0475_1,T0475,Nemouridae,Nemouridae,Nemuraedes,same_taxon,GBIF synonym,TRUE,TRUE
+T0475_1,T0475,Nemouridae,Nemouridae,Nemuridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Neocloeon,listed,list (after overrides),TRUE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Austrocloeon,broader,GBIF synonym,FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Chleon,broader,GBIF synonym,FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Chloe,broader,GBIF synonym,FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Chloeon,broader,GBIF synonym,FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Chloeopsis,broader,GBIF synonym,FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Cleon,broader,GBIF synonym,FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Cloe,broader,GBIF synonym,FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Cloeon,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Cloeopsis,broader,GBIF synonym,FALSE,TRUE
+T0476_1,T0476,Neocloeon,Neocloeon,Intercloeon,broader,GBIF synonym,FALSE,TRUE
+T0477_1,T0477,Neohermes,Neohermes,Neohermes,listed,list (after overrides),TRUE,TRUE
+T0478_1,T0478,Neoleptophlebia,Neoleptophlebia,Neoleptophlebia,listed,list (after overrides),TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Neoperla,listed,list (after overrides),TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Formosina,same_taxon,GBIF synonym,TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Formosita,same_taxon,GBIF synonym,TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Javanita,same_taxon,GBIF synonym,TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Ochthopetina,same_taxon,GBIF synonym,TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Oodeia,same_taxon,GBIF synonym,TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Pseudoperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Simpliperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0479_1,T0479,Neoperla,Neoperla,Tropidogynoplax,same_taxon,GBIF synonym,TRUE,TRUE
+T0480_1,T0480,Neophylax,Neophylax,Neophylax,listed,list (after overrides),TRUE,TRUE
+T0481_1,T0481,Neoplasta,Neoplasta,Neoplasta,listed,list (after overrides),TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Neoperla,listed,list (after overrides),TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Formosina,same_taxon,GBIF synonym,TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Formosita,same_taxon,GBIF synonym,TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Javanita,same_taxon,GBIF synonym,TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Ochthopetina,same_taxon,GBIF synonym,TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Oodeia,same_taxon,GBIF synonym,TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Pseudoperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Simpliperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0482_1,T0482,Neoplerla,Neoperla,Tropidogynoplax,same_taxon,GBIF synonym,TRUE,TRUE
+T0483_1,T0483,Neoporus,Neoporus,Neoporus,listed,list (after overrides),TRUE,TRUE
+T0483_1,T0483,Neoporus,Neoporus,Circinoporus,same_taxon,GBIF synonym,TRUE,TRUE
+T0484_1,T0484,Neostempellina,Neostempellina,Neostempellina,listed,list (after overrides),TRUE,TRUE
+T0485_1,T0485,Neotrichia,Neotrichia,Neotrichia,listed,list (after overrides),TRUE,TRUE
+T0486_1,T0486,Neozavrelia,Neozavrelia,Neozavrelia,listed,list (after overrides),TRUE,TRUE
+T0487_1,T0487,Nepidae,Nepidae,Nepidae,listed,list (after overrides),TRUE,TRUE
+T0488_1,T0488,Neureclipsis,Neureclipsis,Neureclipsis,listed,list (after overrides),TRUE,TRUE
+T0489_1,T0489,Neurocordulia,Neurocordulia,Neurocordulia,listed,list (after overrides),TRUE,TRUE
+T0489_1,T0489,Neurocordulia,Neurocordulia,Platycordulia,same_taxon,GBIF synonym,TRUE,TRUE
+T0490_1,T0490,Nigronia,Nigronia,Nigronia,listed,list (after overrides),TRUE,TRUE
+T0491_1,T0491,Nilotanypus,Nilotanypus,Nilotanypus,listed,list (after overrides),TRUE,TRUE
+T0492_1,T0492,Nilothauma,Nilothauma,Nilothauma,listed,list (after overrides),TRUE,TRUE
+T0492_1,T0492,Nilothauma,Nilothauma,Tosayusurika,same_taxon,GBIF synonym,TRUE,TRUE
+T0493_1,T0493,Nixe,Nixe,Nixe,listed,list (after overrides),TRUE,TRUE
+T0494_1,T0494,Noctuidae,Noctuidae,Noctuidae,listed,list (after overrides),TRUE,TRUE
+T0494_1,T0494,Noctuidae,Noctuidae,Agaristidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0494_1,T0494,Noctuidae,Noctuidae,Orthosiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0495_1,T0495,Noteridae,Noteridae,Noteridae,listed,list (after overrides),TRUE,TRUE
+T0496_1,T0496,Notonecta,Notonecta,Notonecta,listed,list (after overrides),TRUE,TRUE
+T0497_1,T0497,Notonectidae,Notonectidae,Notonectidae,listed,list (after overrides),TRUE,TRUE
+T0498_1,T0498,Nyctiophylax,Nyctiophylax,Nyctiophylax,listed,list (after overrides),TRUE,TRUE
+T0499_1,T0499,Nymphomyia,Nymphomyia,Nymphomyia,listed,list (after overrides),TRUE,TRUE
+T0500_1,T0500,Ochrotrichia,Ochrotrichia,Ochrotrichia,listed,list (after overrides),TRUE,TRUE
+T0501_1,T0501,Odonata,Odonata,Odonata,listed,list (after overrides),TRUE,TRUE
+T0502_1,T0502,Odontoceridae,Odontoceridae,Odontoceridae,listed,list (after overrides),TRUE,TRUE
+T0503_1,T0503,Odontomesa,Odontomesa,Odontomesa,listed,list (after overrides),TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odontomyia,listed,list (after overrides),TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Achlyomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Achylomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Catatasina,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Clitellariopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Clytellariopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Euceratomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Euceratomys,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Euceromyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Euceromys,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Eularia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Hadracantha,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Neuraphanisis,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odomtomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odonthomya,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odonthomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odontomeija,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odontomga,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odontomya,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odontomyiina,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Odontomyja,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Ondontomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Opseogymnus,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Orthogonicera,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Orthogoniocera,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Sratiomyiopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Stratiodonta,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Stratiomyiopsis,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Trichacrostylia,same_taxon,GBIF synonym,TRUE,TRUE
+T0504_1,T0504,Odontomyia,Odontomyia,Zoniomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0505_1,T0505,Oecetis,Oecetis,Oecetis,listed,list (after overrides),TRUE,TRUE
+T0506_1,T0506,Oemopteryx,Oemopteryx,Oemopteryx,listed,list (after overrides),TRUE,TRUE
+T0507_1,T0507,Oemopteryx/Taenionema,Oemopteryx,Oemopteryx,listed,list (after overrides),TRUE,TRUE
+T0507_2,T0507,Oemopteryx/Taenionema,Taenionema,Taenionema,listed,list (after overrides),TRUE,TRUE
+T0507_2,T0507,Oemopteryx/Taenionema,Taenionema,Allonuria,same_taxon,GBIF synonym,TRUE,TRUE
+T0507_2,T0507,Oemopteryx/Taenionema,Taenionema,Nuria,same_taxon,GBIF synonym,TRUE,TRUE
+T0508_1,T0508,Oligochaeta,Oligochaeta,Oligochaeta,listed,list (after overrides),TRUE,TRUE
+T0508_1,T0508,Oligochaeta,Oligochaeta,Clitellata,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0509_1,T0509,Oligostomis,Oligostomis,Oligostomis,listed,list (after overrides),TRUE,TRUE
+T0510_1,T0510,Omisus,Omisus,Omisus,listed,list (after overrides),TRUE,TRUE
+T0511_1,T0511,Onychiuridae,Onychiuridae,Onychiuridae,listed,list (after overrides),TRUE,TRUE
+T0511_1,T0511,Onychiuridae,Onychiuridae,Onichiuridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0512_1,T0512,Ophiogomphus,Ophiogomphus,Ophiogomphus,listed,list (after overrides),TRUE,TRUE
+T0513_1,T0513,Optioservus,Optioservus,Optioservus,listed,list (after overrides),TRUE,TRUE
+T0513_1,T0513,Optioservus,Optioservus,Cyclolimnius,same_taxon,GBIF synonym,TRUE,TRUE
+T0513_1,T0513,Optioservus,Optioservus,Promoresia,broader,GBIF synonym,FALSE,TRUE
+T0514_1,T0514,Orconectes,Orconectes,Orconectes,listed,list (after overrides),TRUE,TRUE
+T0515_1,T0515,Ordobrevia,Ordobrevia,Ordobrevia,listed,list (after overrides),TRUE,TRUE
+T0516_1,T0516,Oreodytes,Oreodytes,Oreodytes,listed,list (after overrides),TRUE,TRUE
+T0517_1,T0517,Oreogeton,Oreogeton,Oreogeton,listed,list (after overrides),TRUE,TRUE
+T0518_1,T0518,Orimarga,Orimarga,Orimarga,listed,list (after overrides),TRUE,TRUE
+T0518_1,T0518,Orimarga,Orimarga,Ninguis,same_taxon,GBIF synonym,TRUE,TRUE
+T0519_1,T0519,Ormosia,Ormosia,Ormosia,listed,list (after overrides),TRUE,TRUE
+T0519_1,T0519,Ormosia,Ormosia,Ilisomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0520_1,T0520,Orthocladiinae,Orthocladiinae,Orthocladiinae,listed,list (after overrides),TRUE,TRUE
+T0521_1,T0521,Orthocladiinae A,Orthocladiinae,Orthocladiinae,broader,list (after overrides),FALSE,TRUE
+T0522_1,T0522,Orthocladiinae B,Orthocladiinae,Orthocladiinae,broader,list (after overrides),FALSE,TRUE
+T0523_1,T0523,Orthocladiinae C,Orthocladiinae,Orthocladiinae,broader,list (after overrides),FALSE,TRUE
+T0524_1,T0524,Orthocladiinae D,Orthocladiinae,Orthocladiinae,broader,list (after overrides),FALSE,TRUE
+T0525_1,T0525,Orthocladius,Orthocladius,Orthocladius,listed,list (after overrides),TRUE,TRUE
+T0526_1,T0526,Orthotrichia,Orthotrichia,Orthotrichia,listed,list (after overrides),TRUE,TRUE
+T0527_1,T0527,Ostracoda,Ostracoda,Ostracoda,listed,list (after overrides),TRUE,TRUE
+T0528_1,T0528,Ostrocerca,Ostrocerca,Ostrocerca,listed,list (after overrides),TRUE,TRUE
+T0528_1,T0528,Ostrocerca,Ostrocerca,Ostrocera,same_taxon,GBIF synonym,TRUE,TRUE
+T0529_1,T0529,Oulimnius,Oulimnius,Oulimnius,listed,list (after overrides),TRUE,TRUE
+T0529_1,T0529,Oulimnius,Oulimnius,Ulimnius,same_taxon,GBIF synonym,TRUE,TRUE
+T0530_1,T0530,Oxyethira,Oxyethira,Oxyethira,listed,list (after overrides),TRUE,TRUE
+T0530_1,T0530,Oxyethira,Oxyethira,Kelleyella,same_taxon,GBIF synonym,TRUE,TRUE
+T0531_1,T0531,Pachydiplax,Pachydiplax,Pachydiplax,listed,list (after overrides),TRUE,TRUE
+T0532_1,T0532,Padunia,Padunia,Padunia,listed,list (after overrides),TRUE,TRUE
+T0533_1,T0533,Pagastia,Pagastia,Pagastia,listed,list (after overrides),TRUE,TRUE
+T0534_1,T0534,Pagastiella,Pagastiella,Pagastiella,listed,list (after overrides),TRUE,TRUE
+T0534_1,T0534,Pagastiella,Pagastiella,Curvaria,same_taxon,GBIF synonym,TRUE,TRUE
+T0535_1,T0535,Palaeagapetus,Palaeagapetus,Palaeagapetus,listed,list (after overrides),TRUE,TRUE
+T0535_1,T0535,Palaeagapetus,Palaeagapetus,Paleagapetus,same_taxon,GBIF synonym,TRUE,TRUE
+T0536_1,T0536,Palaemon,Palaemon,Palaemon,listed,list (after overrides),TRUE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Palaemonetes,listed,list (after overrides),TRUE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Alaocaris,broader,GBIF synonym,FALSE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Allocaris,broader,GBIF synonym,FALSE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Coutierella,broader,GBIF synonym,FALSE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Exopalaemon,broader,GBIF synonym,FALSE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Palaeander,broader,GBIF synonym,FALSE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Palaemon,broader,NCBI name; GBIF accepted name (GBIF treats listed name as synonym); GBIF synonym; relabeled same_taxon -> broader (manual),FALSE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Palaemonopsis,broader,GBIF synonym,FALSE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Palemon,broader,GBIF synonym,FALSE,TRUE
+T0537_1,T0537,Palaemonetes,Palaemonetes,Paloemon,broader,GBIF synonym,FALSE,TRUE
+T0538_1,T0538,Palaemonidae,Palaemonidae,Palaemonidae,listed,list (after overrides),TRUE,TRUE
+T0538_1,T0538,Palaemonidae,Palaemonidae,Gnathophyllidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0538_1,T0538,Palaemonidae,Palaemonidae,Hymenoceridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0538_1,T0538,Palaemonidae,Palaemonidae,Kakaducarididae,same_taxon,GBIF synonym,TRUE,TRUE
+T0538_1,T0538,Palaemonidae,Palaemonidae,Palaemoninae,same_taxon,GBIF synonym,TRUE,TRUE
+T0539_1,T0539,Palmacorixa,Palmacorixa,Palmacorixa,listed,list (after overrides),TRUE,TRUE
+T0540_1,T0540,Paraboreochlus,Paraboreochlus,Paraboreochlus,listed,list (after overrides),TRUE,TRUE
+T0541_1,T0541,Paracapnia,Paracapnia,Paracapnia,listed,list (after overrides),TRUE,TRUE
+T0542_1,T0542,Parachaetocladius,Parachaetocladius,Parachaetocladius,listed,list (after overrides),TRUE,TRUE
+T0542_1,T0542,Parachaetocladius,Parachaetocladius,Habrobaenus,same_taxon,GBIF synonym,TRUE,TRUE
+T0543_1,T0543,Parachironomus,Parachironomus,Parachironomus,listed,list (after overrides),TRUE,TRUE
+T0543_1,T0543,Parachironomus,Parachironomus,Dychironomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0543_1,T0543,Parachironomus,Parachironomus,Nilomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0543_1,T0543,Parachironomus,Parachironomus,Parachironmus,same_taxon,GBIF synonym,TRUE,TRUE
+T0543_1,T0543,Parachironomus,Parachironomus,Paraharnischia,same_taxon,GBIF synonym,TRUE,TRUE
+T0544_1,T0544,Paracladopelma,Paracladopelma,Paracladopelma,listed,list (after overrides),TRUE,TRUE
+T0545_1,T0545,Paracloeodes,Paracloeodes,Paracloeodes,listed,list (after overrides),TRUE,TRUE
+T0546_1,T0546,Paracricotopus,Paracricotopus,Paracricotopus,listed,list (after overrides),TRUE,TRUE
+T0547_1,T0547,Paracymus,Paracymus,Paracymus,listed,list (after overrides),TRUE,TRUE
+T0547_1,T0547,Paracymus,Paracymus,Eumetacymus,same_taxon,GBIF synonym,TRUE,TRUE
+T0547_1,T0547,Paracymus,Paracymus,Paracymorphus,same_taxon,GBIF synonym,TRUE,TRUE
+T0547_1,T0547,Paracymus,Paracymus,Quasiparacymus,same_taxon,GBIF synonym,TRUE,TRUE
+T0548_1,T0548,Paragnetina,Paragnetina,Paragnetina,listed,list (after overrides),TRUE,TRUE
+T0548_1,T0548,Paragnetina,Paragnetina,Banksiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0548_1,T0548,Paragnetina,Paragnetina,Banksiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0548_1,T0548,Paragnetina,Paragnetina,Caucasoperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0548_1,T0548,Paragnetina,Paragnetina,Tylopyge,same_taxon,GBIF synonym,TRUE,TRUE
+T0549_1,T0549,Parakiefferiella,Parakiefferiella,Parakiefferiella,listed,list (after overrides),TRUE,TRUE
+T0550_1,T0550,Paralauterborniella,Paralauterborniella,Paralauterborniella,listed,list (after overrides),TRUE,TRUE
+T0551_1,T0551,Paraleptophlebia,Paraleptophlebia,Paraleptophlebia,listed,list (after overrides),TRUE,TRUE
+T0551_1,T0551,Paraleptophlebia,Paraleptophlebia,Oligophlebia,same_taxon,GBIF synonym,TRUE,TRUE
+T0552_1,T0552,Paraleuctra,Paraleuctra,Paraleuctra,listed,list (after overrides),TRUE,TRUE
+T0553_1,T0553,Paramerina,Paramerina,Paramerina,listed,list (after overrides),TRUE,TRUE
+T0554_1,T0554,Parametriocnemus,Parametriocnemus,Parametriocnemus,listed,list (after overrides),TRUE,TRUE
+T0555_1,T0555,Paranemoura,Paranemoura,Paranemoura,listed,list (after overrides),TRUE,TRUE
+T0556_1,T0556,Paraphaenocladius,Paraphaenocladius,Paraphaenocladius,listed,list (after overrides),TRUE,TRUE
+T0556_1,T0556,Paraphaenocladius,Paraphaenocladius,Tosacladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0557_1,T0557,Parapsyche,Parapsyche,Parapsyche,listed,list (after overrides),TRUE,TRUE
+T0558_1,T0558,Parasmittia,Parasmittia,Parasmittia,listed,list (after overrides),TRUE,TRUE
+T0559_1,T0559,Paratanytarsus,Paratanytarsus,Paratanytarsus,listed,list (after overrides),TRUE,TRUE
+T0559_1,T0559,Paratanytarsus,Paratanytarsus,Monotanytarsus,same_taxon,GBIF synonym,TRUE,TRUE
+T0559_1,T0559,Paratanytarsus,Paratanytarsus,Stylotanytarsus,same_taxon,GBIF synonym,TRUE,TRUE
+T0559_1,T0559,Paratanytarsus,Paratanytarsus,Tomotanytarsus,same_taxon,GBIF synonym,TRUE,TRUE
+T0560_1,T0560,Paratendipes,Paratendipes,Paratendipes,listed,list (after overrides),TRUE,TRUE
+T0560_1,T0560,Paratendipes,Paratendipes,Synparatendipes,same_taxon,GBIF synonym,TRUE,TRUE
+T0561_1,T0561,Paratrichocladius,Paratrichocladius,Paratrichocladius,listed,list (after overrides),TRUE,TRUE
+T0562_1,T0562,Pedicia,Pedicia,Pedicia,listed,list (after overrides),TRUE,TRUE
+T0563_1,T0563,Pediciidae,Pediciidae,Pediciidae,listed,list (after overrides),TRUE,TRUE
+T0563_1,T0563,Pediciidae,Pediciidae,Diplopolyneuridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0563_1,T0563,Pediciidae,Pediciidae,Gracilitipulidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0563_1,T0563,Pediciidae,Pediciidae,Palaeolimnobiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0563_1,T0563,Pediciidae,Pediciidae,Zhangobiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0564_1,T0564,Pelecorhynchidae,Pelecorhynchidae,Pelecorhynchidae,listed,list (after overrides),TRUE,TRUE
+T0565_1,T0565,Pelocoris,Pelocoris,Pelocoris,listed,list (after overrides),TRUE,TRUE
+T0566_1,T0566,Peltodytes,Peltodytes,Peltodytes,listed,list (after overrides),TRUE,TRUE
+T0566_1,T0566,Peltodytes,Peltodytes,Cnemidotus,same_taxon,GBIF synonym,TRUE,TRUE
+T0566_1,T0566,Peltodytes,Peltodytes,Neopeltodytes,same_taxon,GBIF synonym,TRUE,TRUE
+T0567_1,T0567,Peltoperla,Peltoperla,Peltoperla,listed,list (after overrides),TRUE,TRUE
+T0568_1,T0568,Peltoperlidae,Peltoperlidae,Peltoperlidae,listed,list (after overrides),TRUE,TRUE
+T0569_1,T0569,Penelomax,Penelomax,Penelomax,listed,list (after overrides),TRUE,TRUE
+T0570_1,T0570,Pentagenia,Pentagenia,Pentagenia,listed,list (after overrides),TRUE,TRUE
+T0571_1,T0571,Pentaneura,Pentaneura,Pentaneura,listed,list (after overrides),TRUE,TRUE
+T0572_1,T0572,Pericoma,Pericoma,Pericoma,listed,list (after overrides),TRUE,TRUE
+T0572_1,T0572,Pericoma,Pericoma,Leptopericoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0573_1,T0573,Pericomaini,Pericomaini,Pericomaini,listed,list (after overrides),TRUE,TRUE
+T0573_1,T0573,Pericomaini,Pericomaini,Pericomini,same_taxon,manual: Alternate spelling of the same moth-fly tribe (both spellings in MBSS) (Dan's decision),TRUE,TRUE
+T0573_1,T0573,Pericomaini,Pericomaini,Psychodinae,broader,manual: Subfamily containing the tribe (Dan's decision),FALSE,TRUE
+T0574_1,T0574,Pericomini,Pericomini,Pericomini,listed,list (after overrides),TRUE,TRUE
+T0574_1,T0574,Pericomini,Pericomini,Pericomaini,same_taxon,manual: Alternate spelling of the same moth-fly tribe (both spellings in MBSS) (Dan's decision),TRUE,TRUE
+T0574_1,T0574,Pericomini,Pericomini,Psychodinae,broader,manual: Subfamily containing the tribe (Dan's decision),FALSE,TRUE
+T0575_1,T0575,Perithemis,Perithemis,Perithemis,listed,list (after overrides),TRUE,TRUE
+T0576_1,T0576,Perlesta,Perlesta,Perlesta,listed,list (after overrides),TRUE,TRUE
+T0577_1,T0577,Perlidae,Perlidae,Perlidae,listed,list (after overrides),TRUE,TRUE
+T0577_1,T0577,Perlidae,Perlidae,Neoperlinae,same_taxon,GBIF synonym,TRUE,TRUE
+T0578_1,T0578,Perlinella,Perlinella,Perlinella,listed,list (after overrides),TRUE,TRUE
+T0578_1,T0578,Perlinella,Perlinella,Atoperla,same_taxon,GBIF synonym,TRUE,TRUE
+T0579_1,T0579,Perlodidae,Perlodidae,Perlodidae,listed,list (after overrides),TRUE,TRUE
+T0579_1,T0579,Perlodidae,Perlodidae,Isoperlidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0579_1,T0579,Perlodidae,Perlodidae,Perladidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0580_1,T0580,Petasidae,Craspedacusta,Craspedacusta,listed,list (after overrides),TRUE,TRUE
+T0580_1,T0580,Petasidae,Craspedacusta,Craspedacustes,same_taxon,GBIF synonym,TRUE,TRUE
+T0580_1,T0580,Petasidae,Craspedacusta,Limnocodium,same_taxon,GBIF synonym,TRUE,TRUE
+T0580_1,T0580,Petasidae,Craspedacusta,Microhydra,same_taxon,GBIF synonym,TRUE,TRUE
+T0580_1,T0580,Petasidae,Craspedacusta,Petasidae,same_taxon,manual: Also search the listed name Petasidae in the databases (Dan's decision),TRUE,TRUE
+T0581_1,T0581,Petrophila,Petrophila,Petrophila,listed,list (after overrides),TRUE,TRUE
+T0581_1,T0581,Petrophila,Petrophila,Parargyractis,same_taxon,GBIF synonym,TRUE,TRUE
+T0582_1,T0582,Phaenopsectra,Phaenopsectra,Phaenopsectra,listed,list (after overrides),TRUE,TRUE
+T0582_1,T0582,Phaenopsectra,Phaenopsectra,Lenzia,same_taxon,GBIF synonym,TRUE,TRUE
+T0583_1,T0583,Phagocata,Phagocata,Phagocata,listed,list (after overrides),TRUE,TRUE
+T0583_1,T0583,Phagocata,Phagocata,Albioplanaria,same_taxon,GBIF synonym,TRUE,TRUE
+T0583_1,T0583,Phagocata,Phagocata,Albiplanaria,same_taxon,GBIF synonym,TRUE,TRUE
+T0583_1,T0583,Phagocata,Phagocata,Fondicola,same_taxon,GBIF synonym,TRUE,TRUE
+T0583_1,T0583,Phagocata,Phagocata,Penecurva,same_taxon,GBIF synonym,TRUE,TRUE
+T0584_1,T0584,Phanogomphus,Phanogomphus,Phanogomphus,listed,list (after overrides),TRUE,TRUE
+T0584_1,T0584,Phanogomphus,Phanogomphus,Gomphus,broader,manual: Raised from a subgenus of Gomphus (~2017); older records likely filed under Gomphus (Dan's decision),FALSE,TRUE
+T0585_1,T0585,Phasganophora,Phasganophora,Phasganophora,listed,list (after overrides),TRUE,TRUE
+T0585_1,T0585,Phasganophora,Phasganophora,Agnetina,same_taxon,NCBI name; GBIF accepted name (GBIF treats listed name as synonym); relabeled broader -> same_taxon (manual),TRUE,TRUE
+T0585_1,T0585,Phasganophora,Phasganophora,Harrisiola,broader,GBIF synonym,FALSE,TRUE
+T0585_1,T0585,Phasganophora,Phasganophora,Neophasganophora,broader,GBIF synonym,FALSE,TRUE
+T0586_1,T0586,Philopotamidae,Philopotamidae,Philopotamidae,listed,list (after overrides),TRUE,TRUE
+T0587_1,T0587,Phryganeidae,Phryganeidae,Phryganeidae,listed,list (after overrides),TRUE,TRUE
+T0587_1,T0587,Phryganeidae,Phryganeidae,Phyrganeidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0588_1,T0588,Phylocentropus,Phylocentropus,Phylocentropus,listed,list (after overrides),TRUE,TRUE
+T0588_1,T0588,Phylocentropus,Phylocentropus,Acrocentropus,same_taxon,GBIF synonym,TRUE,TRUE
+T0589_1,T0589,Physa,Physa,Physa,listed,list (after overrides),TRUE,TRUE
+T0589_1,T0589,Physa,Physa,Laurentiphysa,same_taxon,GBIF synonym,TRUE,TRUE
+T0589_1,T0589,Physa,Physa,Phisa,same_taxon,GBIF synonym,TRUE,TRUE
+T0589_1,T0589,Physa,Physa,Phisiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0589_1,T0589,Physa,Physa,Phya,same_taxon,GBIF synonym,TRUE,TRUE
+T0589_1,T0589,Physa,Physa,Physina,same_taxon,GBIF synonym,TRUE,TRUE
+T0589_1,T0589,Physa,Physa,Phyza,same_taxon,GBIF synonym,TRUE,TRUE
+T0589_1,T0589,Physa,Physa,Rivicola,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_1,T0590,Physa/Physella,Physa,Physa,listed,list (after overrides),TRUE,TRUE
+T0590_1,T0590,Physa/Physella,Physa,Laurentiphysa,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_1,T0590,Physa/Physella,Physa,Phisa,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_1,T0590,Physa/Physella,Physa,Phisiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_1,T0590,Physa/Physella,Physa,Phya,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_1,T0590,Physa/Physella,Physa,Physina,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_1,T0590,Physa/Physella,Physa,Phyza,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_1,T0590,Physa/Physella,Physa,Rivicola,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_2,T0590,Physa/Physella,Physella,Physella,listed,list (after overrides),TRUE,TRUE
+T0590_2,T0590,Physa/Physella,Physella,Archiphysa,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_2,T0590,Physa/Physella,Physella,Costatella,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_2,T0590,Physa/Physella,Physella,Haitia,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_2,T0590,Physa/Physella,Physella,Utahphysa,same_taxon,GBIF synonym,TRUE,TRUE
+T0590_2,T0590,Physa/Physella,Physella,Petrophysa,broader,GBIF synonym,FALSE,TRUE
+T0591_1,T0591,Physella,Physella,Physella,listed,list (after overrides),TRUE,TRUE
+T0591_1,T0591,Physella,Physella,Archiphysa,same_taxon,GBIF synonym,TRUE,TRUE
+T0591_1,T0591,Physella,Physella,Costatella,same_taxon,GBIF synonym,TRUE,TRUE
+T0591_1,T0591,Physella,Physella,Haitia,same_taxon,GBIF synonym,TRUE,TRUE
+T0591_1,T0591,Physella,Physella,Utahphysa,same_taxon,GBIF synonym,TRUE,TRUE
+T0591_1,T0591,Physella,Physella,Petrophysa,broader,GBIF synonym,FALSE,TRUE
+T0592_1,T0592,Physidae,Physidae,Physidae,listed,list (after overrides),TRUE,TRUE
+T0593_1,T0593,Pilaria,Pilaria,Pilaria,listed,list (after overrides),TRUE,TRUE
+T0593_1,T0593,Pilaria,Pilaria,Eulimnophila,same_taxon,GBIF synonym,TRUE,TRUE
+T0594_1,T0594,Piscicola,Piscicola,Piscicola,listed,list (after overrides),TRUE,TRUE
+T0594_1,T0594,Piscicola,Piscicola,Pisicola,same_taxon,GBIF synonym,TRUE,TRUE
+T0595_1,T0595,Piscicolidae,Piscicolidae,Piscicolidae,listed,list (after overrides),TRUE,TRUE
+T0595_1,T0595,Piscicolidae,Piscicolidae,Ichthyobdellidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0596_1,T0596,Pisidiidae,Pisidiidae,Pisidiidae,listed,list (after overrides),TRUE,TRUE
+T0596_1,T0596,Pisidiidae,Pisidiidae,Sphaeriidae,same_taxon,NCBI name; GBIF accepted name (GBIF treats listed name as synonym); relabeled broader -> same_taxon (manual),TRUE,TRUE
+T0596_1,T0596,Pisidiidae,Pisidiidae,Corneocycladidae,broader,GBIF synonym,FALSE,TRUE
+T0596_1,T0596,Pisidiidae,Pisidiidae,Sphaeridae,broader,GBIF synonym,FALSE,TRUE
+T0597_1,T0597,Pisidium,Pisidium,Pisidium,listed,list (after overrides),TRUE,TRUE
+T0597_1,T0597,Pisidium,Pisidium,Neopisidium,same_taxon,GBIF synonym,TRUE,TRUE
+T0597_1,T0597,Pisidium,Pisidium,Piscidium,same_taxon,GBIF synonym,TRUE,TRUE
+T0597_1,T0597,Pisidium,Pisidium,Pisielium,same_taxon,GBIF synonym,TRUE,TRUE
+T0597_1,T0597,Pisidium,Pisidium,Psidium,same_taxon,GBIF synonym,TRUE,TRUE
+T0597_1,T0597,Pisidium,Pisidium,Rivulina,same_taxon,GBIF synonym,TRUE,TRUE
+T0598_1,T0598,Placobdella,Placobdella,Placobdella,listed,list (after overrides),TRUE,TRUE
+T0598_1,T0598,Placobdella,Placobdella,Microbdella,same_taxon,GBIF synonym,TRUE,TRUE
+T0599_1,T0599,Planariidae,Planariidae,Planariidae,listed,list (after overrides),TRUE,TRUE
+T0600_1,T0600,Planorbella,Planorbella,Planorbella,listed,list (after overrides),TRUE,TRUE
+T0600_1,T0600,Planorbella,Planorbella,Hypsogyra,same_taxon,GBIF synonym,TRUE,TRUE
+T0601_1,T0601,Planorbidae,Planorbidae,Planorbidae,listed,list (after overrides),TRUE,TRUE
+T0601_1,T0601,Planorbidae,Planorbidae,Neoplanorbidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0601_1,T0601,Planorbidae,Planorbidae,Patelloplanorbidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0602_1,T0602,Planorbula,Planorbula,Planorbula,listed,list (after overrides),TRUE,TRUE
+T0602_1,T0602,Planorbula,Planorbula,Planorbulina,same_taxon,GBIF synonym,TRUE,TRUE
+T0603_1,T0603,Platambus,Platambus,Platambus,listed,list (after overrides),TRUE,TRUE
+T0603_1,T0603,Platambus,Platambus,Agraphis,same_taxon,GBIF synonym,TRUE,TRUE
+T0603_1,T0603,Platambus,Platambus,Allogabus,same_taxon,GBIF synonym,TRUE,TRUE
+T0603_1,T0603,Platambus,Platambus,Anagabus,same_taxon,GBIF synonym,TRUE,TRUE
+T0603_1,T0603,Platambus,Platambus,Colymbinectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0603_1,T0603,Platambus,Platambus,Neoplatynectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0603_1,T0603,Platambus,Platambus,Paraplatynectes,same_taxon,GBIF synonym,TRUE,TRUE
+T0603_1,T0603,Platambus,Platambus,Stictogabus,same_taxon,GBIF synonym,TRUE,TRUE
+T0604_1,T0604,Plathemis,Plathemis,Plathemis,listed,list (after overrides),TRUE,TRUE
+T0605_1,T0605,Platycentropus,Platycentropus,Platycentropus,listed,list (after overrides),TRUE,TRUE
+T0606_1,T0606,Platysmittia,Platysmittia,Platysmittia,listed,list (after overrides),TRUE,TRUE
+T0607_1,T0607,Plauditus,Plauditus,Plauditus,listed,list (after overrides),TRUE,TRUE
+T0608_1,T0608,Plecoptera,Plecoptera,Plecoptera,listed,list (after overrides),TRUE,TRUE
+T0609_1,T0609,Plectrocnemia,Plectrocnemia,Plectrocnemia,listed,list (after overrides),TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Pleurocera,listed,list (after overrides),TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Ceriphasia,same_taxon,GBIF synonym,TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Oxytrema,same_taxon,GBIF synonym,TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Pleuroceras,same_taxon,GBIF synonym,TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Pleurocerus,same_taxon,GBIF synonym,TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Strephobasis,same_taxon,GBIF synonym,TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Strepoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Telescopella,same_taxon,GBIF synonym,TRUE,TRUE
+T0610_1,T0610,Pleurocera,Pleurocera,Trypanostoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0611_1,T0611,Pleuroceridae,Pleuroceridae,Pleuroceridae,listed,list (after overrides),TRUE,TRUE
+T0611_1,T0611,Pleuroceridae,Pleuroceridae,Anaplocamidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0611_1,T0611,Pleuroceridae,Pleuroceridae,Ceriphasiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0611_1,T0611,Pleuroceridae,Pleuroceridae,Ellipstomatidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0611_1,T0611,Pleuroceridae,Pleuroceridae,Strepomatidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0612_1,T0612,Podonominae,Podonominae,Podonominae,listed,list (after overrides),TRUE,TRUE
+T0613_1,T0613,Podura,Podura,Podura,listed,list (after overrides),TRUE,TRUE
+T0614_1,T0614,Polycentropodidae,Polycentropodidae,Polycentropodidae,listed,list (after overrides),TRUE,TRUE
+T0615_1,T0615,Polycentropus,Polycentropus,Polycentropus,listed,list (after overrides),TRUE,TRUE
+T0616_1,T0616,Polycentropus group,Polycentropodinae,Polycentropodinae,broader,list (after overrides),FALSE,TRUE
+T0617_1,T0617,Polycentropus s.l./Cernotina,Polycentropus,Polycentropus,listed,list (after overrides),TRUE,TRUE
+T0617_2,T0617,Polycentropus s.l./Cernotina,Cernotina,Cernotina,listed,list (after overrides),TRUE,TRUE
+T0617_2,T0617,Polycentropus s.l./Cernotina,Cernotina,Cerotina,same_taxon,GBIF synonym,TRUE,TRUE
+T0618_1,T0618,Polymitarcyidae,Polymitarcyidae,Polymitarcyidae,listed,list (after overrides),TRUE,TRUE
+T0618_1,T0618,Polymitarcyidae,Polymitarcyidae,Ephoridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0618_1,T0618,Polymitarcyidae,Polymitarcyidae,Polymitarcidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Polypedilum,listed,list (after overrides),TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Kribiocharis,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Kribionympha,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Kribiophilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Kribiotima,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Pentapelma,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Propedilum,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Rosenia,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Tripedilum,same_taxon,GBIF synonym,TRUE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Cerobregma,broader,GBIF synonym,FALSE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Tripodura,broader,GBIF synonym,FALSE,TRUE
+T0619_1,T0619,Polypedilum,Polypedilum,Uresipedilum,broader,GBIF synonym,FALSE,TRUE
+T0620_1,T0620,Potamanthidae,Potamanthidae,Potamanthidae,listed,list (after overrides),TRUE,TRUE
+T0621_1,T0621,Potamopyrgus,Potamopyrgus,Potamopyrgus,listed,list (after overrides),TRUE,TRUE
+T0622_1,T0622,Potamyia,Potamyia,Potamyia,listed,list (after overrides),TRUE,TRUE
+T0623_1,T0623,Potthastia,Potthastia,Potthastia,listed,list (after overrides),TRUE,TRUE
+T0623_1,T0623,Potthastia,Potthastia,Psilodiamesa,same_taxon,GBIF synonym,TRUE,TRUE
+T0624_1,T0624,Probezzia,Probezzia,Probezzia,listed,list (after overrides),TRUE,TRUE
+T0624_1,T0624,Probezzia,Probezzia,Dicrobezzia,same_taxon,GBIF synonym,TRUE,TRUE
+T0625_1,T0625,Procambarus,Procambarus,Procambarus,listed,list (after overrides),TRUE,TRUE
+T0625_1,T0625,Procambarus,Procambarus,Paracambarus,same_taxon,GBIF synonym,TRUE,TRUE
+T0626_1,T0626,Procladius,Procladius,Procladius,listed,list (after overrides),TRUE,TRUE
+T0626_1,T0626,Procladius,Procladius,Holotanypus,same_taxon,GBIF synonym,TRUE,TRUE
+T0626_1,T0626,Procladius,Procladius,Psilotanypus,same_taxon,GBIF synonym,TRUE,TRUE
+T0627_1,T0627,Procloeon,Procloeon,Procloeon,listed,list (after overrides),TRUE,TRUE
+T0627_1,T0627,Procloeon,Procloeon,Monilistylus,same_taxon,GBIF synonym,TRUE,TRUE
+T0627_1,T0627,Procloeon,Procloeon,Pseudocloeon,broader,GBIF synonym,FALSE,TRUE
+T0628_1,T0628,Prodiamesa,Prodiamesa,Prodiamesa,listed,list (after overrides),TRUE,TRUE
+T0628_1,T0628,Prodiamesa,Prodiamesa,Trichodiamesa,same_taxon,GBIF synonym,TRUE,TRUE
+T0629_1,T0629,Progomphus,Progomphus,Progomphus,listed,list (after overrides),TRUE,TRUE
+T0630_1,T0630,Promenetus,Promenetus,Promenetus,listed,list (after overrides),TRUE,TRUE
+T0631_1,T0631,Promoresia,Promoresia,Promoresia,listed,list (after overrides),TRUE,TRUE
+T0631_1,T0631,Promoresia,Promoresia,Cyclolimnius,broader,GBIF synonym,FALSE,TRUE
+T0631_1,T0631,Promoresia,Promoresia,Optioservus,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0632_1,T0632,Prosimulium,Prosimulium,Prosimulium,listed,list (after overrides),TRUE,TRUE
+T0633_1,T0633,Prostoia,Prostoia,Prostoia,listed,list (after overrides),TRUE,TRUE
+T0634_1,T0634,Prostoma,Prostoma,Prostoma,listed,list (after overrides),TRUE,TRUE
+T0634_1,T0634,Prostoma,Prostoma,Prostomum,same_taxon,GBIF synonym,TRUE,TRUE
+T0634_1,T0634,Prostoma,Prostoma,Stichostemma,same_taxon,GBIF synonym,TRUE,TRUE
+T0635_1,T0635,Protoplasa,Protoplasa,Protoplasa,listed,list (after overrides),TRUE,TRUE
+T0635_1,T0635,Protoplasa,Protoplasa,Idioplasta,same_taxon,GBIF synonym,TRUE,TRUE
+T0635_1,T0635,Protoplasa,Protoplasa,Protoplasta,same_taxon,GBIF synonym,TRUE,TRUE
+T0636_1,T0636,Protoptila,Protoptila,Protoptila,listed,list (after overrides),TRUE,TRUE
+T0637_1,T0637,Psectrocladius,Psectrocladius,Psectrocladius,listed,list (after overrides),TRUE,TRUE
+T0637_1,T0637,Psectrocladius,Psectrocladius,Allopsectrocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0637_1,T0637,Psectrocladius,Psectrocladius,Mesopsectrocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0637_1,T0637,Psectrocladius,Psectrocladius,Monopsectrocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0638_1,T0638,Psectrotanypus,Psectrotanypus,Psectrotanypus,listed,list (after overrides),TRUE,TRUE
+T0639_1,T0639,Psephenidae,Psephenidae,Psephenidae,listed,list (after overrides),TRUE,TRUE
+T0639_1,T0639,Psephenidae,Psephenidae,Eubriidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0639_1,T0639,Psephenidae,Psephenidae,Eurypalpidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0639_1,T0639,Psephenidae,Psephenidae,Psephenoididae,same_taxon,GBIF synonym,TRUE,TRUE
+T0640_1,T0640,Psephenus,Psephenus,Psephenus,listed,list (after overrides),TRUE,TRUE
+T0640_1,T0640,Psephenus,Psephenus,Eurypalpus,same_taxon,GBIF synonym,TRUE,TRUE
+T0641_1,T0641,Pseudochironomus,Pseudochironomus,Pseudochironomus,listed,list (after overrides),TRUE,TRUE
+T0641_1,T0641,Pseudochironomus,Pseudochironomus,Proriethia,same_taxon,GBIF synonym,TRUE,TRUE
+T0641_1,T0641,Pseudochironomus,Pseudochironomus,Pseudochironmus,same_taxon,GBIF synonym,TRUE,TRUE
+T0642_1,T0642,Pseudocloeon,Pseudocloeon,Pseudocloeon,listed,list (after overrides),TRUE,TRUE
+T0642_1,T0642,Pseudocloeon,Pseudocloeon,Cymulabaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0642_1,T0642,Pseudocloeon,Pseudocloeon,Mullerbaetis,same_taxon,GBIF synonym,TRUE,TRUE
+T0643_1,T0643,Pseudolimnophila,Pseudolimnophila,Pseudolimnophila,listed,list (after overrides),TRUE,TRUE
+T0644_1,T0644,Pseudorthocladius,Pseudorthocladius,Pseudorthocladius,listed,list (after overrides),TRUE,TRUE
+T0644_1,T0644,Pseudorthocladius,Pseudorthocladius,Lordella,same_taxon,GBIF synonym,TRUE,TRUE
+T0644_1,T0644,Pseudorthocladius,Pseudorthocladius,Pseudokiefferiella,broader,GBIF synonym,FALSE,TRUE
+T0645_1,T0645,Pseudosmittia,Pseudosmittia,Pseudosmittia,listed,list (after overrides),TRUE,TRUE
+T0646_1,T0646,Pseudosuccinea,Pseudosuccinea,Pseudosuccinea,listed,list (after overrides),TRUE,TRUE
+T0647_1,T0647,Psilometriocnemus,Psilometriocnemus,Psilometriocnemus,listed,list (after overrides),TRUE,TRUE
+T0648_1,T0648,Psilotreta,Psilotreta,Psilotreta,listed,list (after overrides),TRUE,TRUE
+T0649_1,T0649,Psychoda,Psychoda,Psychoda,listed,list (after overrides),TRUE,TRUE
+T0649_1,T0649,Psychoda,Psychoda,Phychoda,same_taxon,GBIF synonym,TRUE,TRUE
+T0649_1,T0649,Psychoda,Psychoda,Psicoda,same_taxon,GBIF synonym,TRUE,TRUE
+T0649_1,T0649,Psychoda,Psychoda,Psychodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0649_1,T0649,Psychoda,Psychoda,Psychota,same_taxon,GBIF synonym,TRUE,TRUE
+T0650_1,T0650,Psychodidae,Psychodidae,Psychodidae,listed,list (after overrides),TRUE,TRUE
+T0650_1,T0650,Psychodidae,Psychodidae,Phlebotomidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0651_1,T0651,Psychodini,Psychodini,Psychodini,listed,list (after overrides),TRUE,TRUE
+T0651_1,T0651,Psychodini,Psychodini,Psychodinae,broader,manual: Subfamily containing the tribe (NCBI does not use the tribe) (Dan's decision),FALSE,TRUE
+T0652_1,T0652,Psychomyia,Psychomyia,Psychomyia,listed,list (after overrides),TRUE,TRUE
+T0653_1,T0653,Psychomyiidae,Psychomyiidae,Psychomyiidae,listed,list (after overrides),TRUE,TRUE
+T0654_1,T0654,Pteronarcyidae,Pteronarcyidae,Pteronarcyidae,listed,list (after overrides),TRUE,TRUE
+T0654_1,T0654,Pteronarcyidae,Pteronarcyidae,Pteronarcidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0654_1,T0654,Pteronarcyidae,Pteronarcyidae,Pteronarcinae,same_taxon,GBIF synonym,TRUE,TRUE
+T0654_1,T0654,Pteronarcyidae,Pteronarcyidae,Pteronarcini,same_taxon,GBIF synonym,TRUE,TRUE
+T0655_1,T0655,Pteronarcys,Pteronarcys,Pteronarcys,listed,list (after overrides),TRUE,TRUE
+T0655_1,T0655,Pteronarcys,Pteronarcys,Allonarcys,same_taxon,GBIF synonym,TRUE,TRUE
+T0655_1,T0655,Pteronarcys,Pteronarcys,Kollaria,same_taxon,GBIF synonym,TRUE,TRUE
+T0655_1,T0655,Pteronarcys,Pteronarcys,Pteronareys,same_taxon,GBIF synonym,TRUE,TRUE
+T0656_1,T0656,Ptilodactylidae,Ptilodactylidae,Ptilodactylidae,listed,list (after overrides),TRUE,TRUE
+T0657_1,T0657,Ptilostomis,Ptilostomis,Ptilostomis,listed,list (after overrides),TRUE,TRUE
+T0658_1,T0658,Ptychoptera,Ptychoptera,Ptychoptera,listed,list (after overrides),TRUE,TRUE
+T0658_1,T0658,Ptychoptera,Ptychoptera,Pticoptera,same_taxon,GBIF synonym,TRUE,TRUE
+T0658_1,T0658,Ptychoptera,Ptychoptera,Ptychopteryx,same_taxon,GBIF synonym,TRUE,TRUE
+T0659_1,T0659,Ptychopteridae,Ptychopteridae,Ptychopteridae,listed,list (after overrides),TRUE,TRUE
+T0659_1,T0659,Ptychopteridae,Ptychopteridae,Architendipedidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0659_1,T0659,Ptychopteridae,Ptychopteridae,Eoptychopteridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0659_1,T0659,Ptychopteridae,Ptychopteridae,Liriopeidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0660_1,T0660,Pycnopsyche,Pycnopsyche,Pycnopsyche,listed,list (after overrides),TRUE,TRUE
+T0661_1,T0661,Pyralidae,Pyralidae,Pyralidae,listed,list (after overrides),TRUE,TRUE
+T0662_1,T0662,Pyroderces,Pyroderces,Pyroderces,listed,list (after overrides),TRUE,TRUE
+T0662_1,T0662,Pyroderces,Pyroderces,Lacciferophaga,same_taxon,GBIF synonym,TRUE,TRUE
+T0662_1,T0662,Pyroderces,Pyroderces,Sathrobrota,same_taxon,GBIF synonym,TRUE,TRUE
+T0662_1,T0662,Pyroderces,Pyroderces,Syntomactis,same_taxon,GBIF synonym,TRUE,TRUE
+T0663_1,T0663,Quistradrilus,Quistradrilus,Quistradrilus,listed,list (after overrides),TRUE,TRUE
+T0663_1,T0663,Quistradrilus,Quistradrilus,Quistadrilus,broader,NCBI name; GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0664_1,T0664,Radix,Radix,Radix,listed,list (after overrides),TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Altailymnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Ampullariana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Amurlymnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Auriculariana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Biformiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Bouchardiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Caenisiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Cyphidoeiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Desertiradix,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Effusiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Exsertiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Gulnaria,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Iraniradix,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Limosana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Lytostoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Neristoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Neritostoma,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Nipponiradix,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Nivalisiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Ohridlymnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Okhotiradix,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Pamiriradix,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Peregrana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Psiliana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Radis,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Raffrayana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Rochiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Sibirilymnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Thermoradix,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Ussuriradix,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Xymorus,same_taxon,GBIF synonym,TRUE,TRUE
+T0664_1,T0664,Radix,Radix,Cerasina,broader,GBIF synonym,FALSE,TRUE
+T0665_1,T0665,Ranatra,Ranatra,Ranatra,listed,list (after overrides),TRUE,TRUE
+T0665_1,T0665,Ranatra,Ranatra,Amphischizops,same_taxon,GBIF synonym,TRUE,TRUE
+T0666_1,T0666,Remenus,Remenus,Remenus,listed,list (after overrides),TRUE,TRUE
+T0667_1,T0667,Rhabdomastix,Rhabdomastix,Rhabdomastix,listed,list (after overrides),TRUE,TRUE
+T0668_1,T0668,Rhagovelia,Rhagovelia,Rhagovelia,listed,list (after overrides),TRUE,TRUE
+T0668_1,T0668,Rhagovelia,Rhagovelia,Kotovelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0668_1,T0668,Rhagovelia,Rhagovelia,Neovelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0668_1,T0668,Rhagovelia,Rhagovelia,Ragovelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0669_1,T0669,Rhantus,Rhantus,Rhantus,listed,list (after overrides),TRUE,TRUE
+T0669_1,T0669,Rhantus,Rhantus,Anisomera,same_taxon,GBIF synonym,TRUE,TRUE
+T0669_1,T0669,Rhantus,Rhantus,Ilybiomorphus,same_taxon,GBIF synonym,TRUE,TRUE
+T0669_1,T0669,Rhantus,Rhantus,Rantogiton,same_taxon,GBIF synonym,TRUE,TRUE
+T0669_1,T0669,Rhantus,Rhantus,Rantus,same_taxon,GBIF synonym,TRUE,TRUE
+T0669_1,T0669,Rhantus,Rhantus,Anisomeria,broader,GBIF synonym,FALSE,TRUE
+T0669_1,T0669,Rhantus,Rhantus,Senilites,broader,GBIF synonym,FALSE,TRUE
+T0670_1,T0670,Rheocricotopus,Rheocricotopus,Rheocricotopus,listed,list (after overrides),TRUE,TRUE
+T0671_1,T0671,Rheopelopia,Rheopelopia,Rheopelopia,listed,list (after overrides),TRUE,TRUE
+T0672_1,T0672,Rheosmittia,Rheosmittia,Rheosmittia,listed,list (after overrides),TRUE,TRUE
+T0672_1,T0672,Rheosmittia,Rheosmittia,Tschernovskiella,same_taxon,GBIF synonym,TRUE,TRUE
+T0673_1,T0673,Rheotanytarsus,Rheotanytarsus,Rheotanytarsus,listed,list (after overrides),TRUE,TRUE
+T0674_1,T0674,Rhithrogena,Rhithrogena,Rhithrogena,listed,list (after overrides),TRUE,TRUE
+T0674_1,T0674,Rhithrogena,Rhithrogena,Himalogena,same_taxon,GBIF synonym,TRUE,TRUE
+T0674_1,T0674,Rhithrogena,Rhithrogena,Rhitrogena,same_taxon,GBIF synonym,TRUE,TRUE
+T0674_1,T0674,Rhithrogena,Rhithrogena,Rithrogena,same_taxon,GBIF synonym,TRUE,TRUE
+T0674_1,T0674,Rhithrogena,Rhithrogena,Sibirigena,same_taxon,GBIF synonym,TRUE,TRUE
+T0674_1,T0674,Rhithrogena,Rhithrogena,Tumungula,same_taxon,GBIF synonym,TRUE,TRUE
+T0675_1,T0675,Rhithrogenia,Rhithrogena,Rhithrogena,listed,list (after overrides),TRUE,TRUE
+T0675_1,T0675,Rhithrogenia,Rhithrogena,Himalogena,same_taxon,GBIF synonym,TRUE,TRUE
+T0675_1,T0675,Rhithrogenia,Rhithrogena,Rhitrogena,same_taxon,GBIF synonym,TRUE,TRUE
+T0675_1,T0675,Rhithrogenia,Rhithrogena,Rithrogena,same_taxon,GBIF synonym,TRUE,TRUE
+T0675_1,T0675,Rhithrogenia,Rhithrogena,Sibirigena,same_taxon,GBIF synonym,TRUE,TRUE
+T0675_1,T0675,Rhithrogenia,Rhithrogena,Tumungula,same_taxon,GBIF synonym,TRUE,TRUE
+T0676_1,T0676,Rhyacophila,Rhyacophila,Rhyacophila,listed,list (after overrides),TRUE,TRUE
+T0676_1,T0676,Rhyacophila,Rhyacophila,Ryacophila,same_taxon,GBIF synonym,TRUE,TRUE
+T0677_1,T0677,Rhyacophilidae,Rhyacophilidae,Rhyacophilidae,listed,list (after overrides),TRUE,TRUE
+T0678_1,T0678,Robackia,Robackia,Robackia,listed,list (after overrides),TRUE,TRUE
+T0679_1,T0679,Roederiodes,Roederiodes,Roederiodes,listed,list (after overrides),TRUE,TRUE
+T0679_1,T0679,Roederiodes,Roederiodes,Roederioides,same_taxon,GBIF synonym,TRUE,TRUE
+T0680_1,T0680,Saetheria,Saetheria,Saetheria,listed,list (after overrides),TRUE,TRUE
+T0681_1,T0681,Saldidae,Saldidae,Saldidae,listed,list (after overrides),TRUE,TRUE
+T0682_1,T0682,Sarcophagidae,Sarcophagidae,Sarcophagidae,listed,list (after overrides),TRUE,TRUE
+T0683_1,T0683,Sciomyzidae,Sciomyzidae,Sciomyzidae,listed,list (after overrides),TRUE,TRUE
+T0683_1,T0683,Sciomyzidae,Sciomyzidae,Tetanoceridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0684_1,T0684,Scirtidae,Scirtidae,Scirtidae,listed,list (after overrides),TRUE,TRUE
+T0684_1,T0684,Scirtidae,Scirtidae,Cyphonidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0684_1,T0684,Scirtidae,Scirtidae,Elodidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0684_1,T0684,Scirtidae,Scirtidae,Elodiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0684_1,T0684,Scirtidae,Scirtidae,Helodidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0685_1,T0685,Scleroprocta,Scleroprocta,Scleroprocta,listed,list (after overrides),TRUE,TRUE
+T0686_1,T0686,Sericostomatidae,Sericostomatidae,Sericostomatidae,listed,list (after overrides),TRUE,TRUE
+T0687_1,T0687,Serratella,Serratella,Serratella,listed,list (after overrides),TRUE,TRUE
+T0688_1,T0688,Setodes,Setodes,Setodes,listed,list (after overrides),TRUE,TRUE
+T0688_1,T0688,Setodes,Setodes,Sedotes,same_taxon,GBIF synonym,TRUE,TRUE
+T0689_1,T0689,Shipsa,Shipsa,Shipsa,listed,list (after overrides),TRUE,TRUE
+T0690_1,T0690,Sialidae,Sialidae,Sialidae,listed,list (after overrides),TRUE,TRUE
+T0691_1,T0691,Sialis,Sialis,Sialis,listed,list (after overrides),TRUE,TRUE
+T0692_1,T0692,Sigara,Sigara,Sigara,listed,list (after overrides),TRUE,TRUE
+T0693_1,T0693,Simuliidae,Simuliidae,Simuliidae,listed,list (after overrides),TRUE,TRUE
+T0694_1,T0694,Simulium,Simulium,Simulium,listed,list (after overrides),TRUE,TRUE
+T0694_1,T0694,Simulium,Simulium,Bakerina,same_taxon,GBIF synonym,TRUE,TRUE
+T0694_1,T0694,Simulium,Simulium,Choporus,same_taxon,GBIF synonym,TRUE,TRUE
+T0694_1,T0694,Simulium,Simulium,Simulia,same_taxon,GBIF synonym,TRUE,TRUE
+T0694_1,T0694,Simulium,Simulium,Asiosimulium,broader,GBIF synonym,FALSE,TRUE
+T0695_1,T0695,Siphlonuridae,Siphlonuridae,Siphlonuridae,listed,list (after overrides),TRUE,TRUE
+T0695_1,T0695,Siphlonuridae,Siphlonuridae,Siphluridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0696_1,T0696,Siphlonurus,Siphlonurus,Siphlonurus,listed,list (after overrides),TRUE,TRUE
+T0696_1,T0696,Siphlonurus,Siphlonurus,Andromina,same_taxon,GBIF synonym,TRUE,TRUE
+T0696_1,T0696,Siphlonurus,Siphlonurus,Siphlurus,same_taxon,GBIF synonym,TRUE,TRUE
+T0696_1,T0696,Siphlonurus,Siphlonurus,Siphonurus,same_taxon,GBIF synonym,TRUE,TRUE
+T0697_1,T0697,Siphloplecton,Siphloplecton,Siphloplecton,listed,list (after overrides),TRUE,TRUE
+T0698_1,T0698,Sisyridae,Sisyridae,Sisyridae,listed,list (after overrides),TRUE,TRUE
+T0699_1,T0699,Sminthuridae,Sminthuridae,Sminthuridae,listed,list (after overrides),TRUE,TRUE
+T0699_1,T0699,Sminthuridae,Sminthuridae,Smynthuridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0700_1,T0700,Smittia,Smittia,Smittia,listed,list (after overrides),TRUE,TRUE
+T0700_1,T0700,Smittia,Smittia,Euphaenocladius,same_taxon,GBIF synonym,TRUE,TRUE
+T0701_1,T0701,Somatochlora,Somatochlora,Somatochlora,listed,list (after overrides),TRUE,TRUE
+T0701_1,T0701,Somatochlora,Somatochlora,Somatachlora,same_taxon,GBIF synonym,TRUE,TRUE
+T0702_1,T0702,Soyedina,Soyedina,Soyedina,listed,list (after overrides),TRUE,TRUE
+T0703_1,T0703,Sperchopsis,Sperchopsis,Sperchopsis,listed,list (after overrides),TRUE,TRUE
+T0704_1,T0704,Sphaeriidae,Sphaeriidae,Sphaeriidae,listed,list (after overrides),TRUE,TRUE
+T0704_1,T0704,Sphaeriidae,Sphaeriidae,Corneocycladidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0704_1,T0704,Sphaeriidae,Sphaeriidae,Pisidiidae,same_taxon,GBIF synonym; relabeled broader -> same_taxon (manual),TRUE,TRUE
+T0704_1,T0704,Sphaeriidae,Sphaeriidae,Sphaeridae,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Sphaerium,listed,list (after overrides),TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Ameroda,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Amesoda,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Amesodon,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Clessinicyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Cornea,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Corneocyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Cycladea,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Cycladites,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Cyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Cyclus,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Nucleocyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Nux,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Parasphaerium,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Primella,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Pseudocorbicula,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Rivicoliana,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Shadinicyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Spaerium,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Sphaeriastrum,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Spoerium,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Zecyclas,same_taxon,GBIF synonym,TRUE,TRUE
+T0705_1,T0705,Sphaerium,Sphaerium,Musculium,broader,GBIF synonym,FALSE,TRUE
+T0706_1,T0706,Sphaeromias,Sphaeromias,Sphaeromias,listed,list (after overrides),TRUE,TRUE
+T0706_1,T0706,Sphaeromias,Sphaeromias,Sphaeromyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0706_1,T0706,Sphaeromias,Sphaeromias,Xylocrypta,same_taxon,GBIF synonym,TRUE,TRUE
+T0707_1,T0707,Spirosperma,Spirosperma,Spirosperma,listed,list (after overrides),TRUE,TRUE
+T0707_1,T0707,Spirosperma,Spirosperma,Orientodrilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0707_1,T0707,Spirosperma,Spirosperma,Spiroderma,same_taxon,GBIF synonym,TRUE,TRUE
+T0708_1,T0708,Stactobiella,Stactobiella,Stactobiella,listed,list (after overrides),TRUE,TRUE
+T0708_1,T0708,Stactobiella,Stactobiella,Tascobia,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Stagnicola,listed,list (after overrides),TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Berlaniana,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Corvusiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Costolimnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Fenziana,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Ligericiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Limnophaga,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Limnophisa,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Limnophysa,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Lymnophysa,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Microlimnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Palustria,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Palustrisiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Turrilimnaea,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Turrilimnea,same_taxon,GBIF synonym,TRUE,TRUE
+T0709_1,T0709,Stagnicola,Stagnicola,Kazakhlymnaea,broader,GBIF synonym,FALSE,TRUE
+T0710_1,T0710,Stegopterna,Stegopterna,Stegopterna,listed,list (after overrides),TRUE,TRUE
+T0711_1,T0711,Stempellina,Stempellina,Stempellina,listed,list (after overrides),TRUE,TRUE
+T0711_1,T0711,Stempellina,Stempellina,Parastempellina,same_taxon,GBIF synonym,TRUE,TRUE
+T0712_1,T0712,Stempellinella,Stempellinella,Stempellinella,listed,list (after overrides),TRUE,TRUE
+T0713_1,T0713,Stenacron,Stenacron,Stenacron,listed,list (after overrides),TRUE,TRUE
+T0714_1,T0714,Stenelmis,Stenelmis,Stenelmis,listed,list (after overrides),TRUE,TRUE
+T0715_1,T0715,Stenochironomus,Stenochironomus,Stenochironomus,listed,list (after overrides),TRUE,TRUE
+T0715_1,T0715,Stenochironomus,Stenochironomus,Petalopholeus,same_taxon,GBIF synonym,TRUE,TRUE
+T0716_1,T0716,Stenonema,Stenonema,Stenonema,listed,list (after overrides),TRUE,TRUE
+T0716_1,T0716,Stenonema,Stenonema,Lewisa,same_taxon,GBIF synonym,TRUE,TRUE
+T0717_1,T0717,Stenopelmus,Stenopelmus,Stenopelmus,listed,list (after overrides),TRUE,TRUE
+T0718_1,T0718,Stictochironomus,Stictochironomus,Stictochironomus,listed,list (after overrides),TRUE,TRUE
+T0718_1,T0718,Stictochironomus,Stictochironomus,Allochironomus,same_taxon,GBIF synonym,TRUE,TRUE
+T0719_1,T0719,Stilobezzia,Stilobezzia,Stilobezzia,listed,list (after overrides),TRUE,TRUE
+T0719_1,T0719,Stilobezzia,Stilobezzia,Acanthohelea,same_taxon,GBIF synonym,TRUE,TRUE
+T0719_1,T0719,Stilobezzia,Stilobezzia,Debenhamia,same_taxon,GBIF synonym,TRUE,TRUE
+T0719_1,T0719,Stilobezzia,Stilobezzia,Eukraiohelea,same_taxon,GBIF synonym,TRUE,TRUE
+T0719_1,T0719,Stilobezzia,Stilobezzia,Hartomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0719_1,T0719,Stilobezzia,Stilobezzia,Neostilobezzia,same_taxon,GBIF synonym,TRUE,TRUE
+T0719_1,T0719,Stilobezzia,Stilobezzia,Paleotetragoneura,same_taxon,GBIF synonym,TRUE,TRUE
+T0720_1,T0720,Stilocladius,Stilocladius,Stilocladius,listed,list (after overrides),TRUE,TRUE
+T0721_1,T0721,Stratiomyidae,Stratiomyidae,Stratiomyidae,listed,list (after overrides),TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomys,listed,list (after overrides),TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Amauromyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Diademomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Electrolophidion,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Eustratiomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Hemipyrrhoceromyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Hirtea,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Holopyrrhoceromyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Hoplomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Hoptomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Laternigera,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Metastratiomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Oreomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Parastratiomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Poecilothorax,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Ssratiomys,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stereoxantha,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stiatiomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Strariomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomicrodon,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomiis,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomis,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomya,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomyis,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiomyx,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratiotomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratioyms,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratomyia,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratyomis,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Stratyomys,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Strutiomys,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Thyreodonta,same_taxon,GBIF synonym,TRUE,TRUE
+T0722_1,T0722,Stratiomys,Stratiomys,Thyreodontha,same_taxon,GBIF synonym,TRUE,TRUE
+T0723_1,T0723,Strophopteryx,Strophopteryx,Strophopteryx,listed,list (after overrides),TRUE,TRUE
+T0724_1,T0724,Stygobromus,Stygobromus,Stygobromus,listed,list (after overrides),TRUE,TRUE
+T0724_1,T0724,Stygobromus,Stygobromus,Apocrangonyx,same_taxon,GBIF synonym,TRUE,TRUE
+T0724_1,T0724,Stygobromus,Stygobromus,Synpleonia,same_taxon,GBIF synonym,TRUE,TRUE
+T0724_1,T0724,Stygobromus,Stygobromus,Stygonectes,broader,GBIF synonym,FALSE,TRUE
+T0725_1,T0725,Stygonectes,Stygonectes,Stygonectes,listed,list (after overrides),TRUE,TRUE
+T0725_1,T0725,Stygonectes,Stygonectes,Stygobromus,broader,manual: Stygonectes has been treated as part of Stygobromus; subterranean amphipod records may be filed there (Dan's decision),FALSE,TRUE
+T0726_1,T0726,Stylogomphus,Stylogomphus,Stylogomphus,listed,list (after overrides),TRUE,TRUE
+T0727_1,T0727,Stylurus,Stylurus,Stylurus,listed,list (after overrides),TRUE,TRUE
+T0728_1,T0728,Sublettea,Sublettea,Sublettea,listed,list (after overrides),TRUE,TRUE
+T0729_1,T0729,Suphisellus,Suphisellus,Suphisellus,listed,list (after overrides),TRUE,TRUE
+T0730_1,T0730,Suwallia,Suwallia,Suwallia,listed,list (after overrides),TRUE,TRUE
+T0731_1,T0731,Sweltsa,Sweltsa,Sweltsa,listed,list (after overrides),TRUE,TRUE
+T0732_1,T0732,Symposiocladius,Symposiocladius,Symposiocladius,listed,list (after overrides),TRUE,TRUE
+T0732_1,T0732,Symposiocladius,Symposiocladius,Euorthocladius,broader,GBIF synonym,FALSE,TRUE
+T0732_1,T0732,Symposiocladius,Symposiocladius,Mesorthocladius,broader,GBIF synonym,FALSE,TRUE
+T0732_1,T0732,Symposiocladius,Symposiocladius,Orthocladius,broader,NCBI name; GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0732_1,T0732,Symposiocladius,Symposiocladius,Rheorthocladius,broader,GBIF synonym,FALSE,TRUE
+T0733_1,T0733,Sympotthastia,Sympotthastia,Sympotthastia,listed,list (after overrides),TRUE,TRUE
+T0734_1,T0734,Syndiamesa,Syndiamesa,Syndiamesa,listed,list (after overrides),TRUE,TRUE
+T0734_1,T0734,Syndiamesa,Syndiamesa,Parapotthastia,same_taxon,GBIF synonym,TRUE,TRUE
+T0735_1,T0735,Synorthocladius,Synorthocladius,Synorthocladius,listed,list (after overrides),TRUE,TRUE
+T0736_1,T0736,Synurella,Synurella,Synurella,listed,list (after overrides),TRUE,TRUE
+T0736_1,T0736,Synurella,Synurella,Boruta,same_taxon,GBIF synonym,TRUE,TRUE
+T0736_1,T0736,Synurella,Synurella,Eosynurella,same_taxon,GBIF synonym,TRUE,TRUE
+T0736_1,T0736,Synurella,Synurella,Goplana,same_taxon,GBIF synonym,TRUE,TRUE
+T0737_1,T0737,Syrphidae,Syrphidae,Syrphidae,listed,list (after overrides),TRUE,TRUE
+T0738_1,T0738,Tabanidae,Tabanidae,Tabanidae,listed,list (after overrides),TRUE,TRUE
+T0738_1,T0738,Tabanidae,Tabanidae,Phasiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0739_1,T0739,Tabanus,Tabanus,Tabanus,listed,list (after overrides),TRUE,TRUE
+T0740_1,T0740,Taenionema,Taenionema,Taenionema,listed,list (after overrides),TRUE,TRUE
+T0740_1,T0740,Taenionema,Taenionema,Allonuria,same_taxon,GBIF synonym,TRUE,TRUE
+T0740_1,T0740,Taenionema,Taenionema,Nuria,same_taxon,GBIF synonym,TRUE,TRUE
+T0741_1,T0741,Taeniopterygidae,Taeniopterygidae,Taeniopterygidae,listed,list (after overrides),TRUE,TRUE
+T0742_1,T0742,Taeniopteryx,Taeniopteryx,Taeniopteryx,listed,list (after overrides),TRUE,TRUE
+T0742_1,T0742,Taeniopteryx,Taeniopteryx,Nephelopteryx,same_taxon,GBIF synonym,TRUE,TRUE
+T0742_1,T0742,Taeniopteryx,Taeniopteryx,Nephopteryx,same_taxon,GBIF synonym,TRUE,TRUE
+T0743_1,T0743,Tallaperla,Tallaperla,Tallaperla,listed,list (after overrides),TRUE,TRUE
+T0744_1,T0744,Tanyderidae,Tanyderidae,Tanyderidae,listed,list (after overrides),TRUE,TRUE
+T0745_1,T0745,Tanypodinae,Tanypodinae,Tanypodinae,listed,list (after overrides),TRUE,TRUE
+T0746_1,T0746,Tanypus,Tanypus,Tanypus,listed,list (after overrides),TRUE,TRUE
+T0746_1,T0746,Tanypus,Tanypus,Apelopia,same_taxon,GBIF synonym,TRUE,TRUE
+T0746_1,T0746,Tanypus,Tanypus,Pelopia,same_taxon,GBIF synonym,TRUE,TRUE
+T0746_1,T0746,Tanypus,Tanypus,Prothenthes,same_taxon,GBIF synonym,TRUE,TRUE
+T0746_1,T0746,Tanypus,Tanypus,Tanipus,same_taxon,GBIF synonym,TRUE,TRUE
+T0747_1,T0747,Tanytarsini,Tanytarsini,Tanytarsini,listed,list (after overrides),TRUE,TRUE
+T0748_1,T0748,Tanytarsini genus A,Tanytarsini,Tanytarsini,broader,list (after overrides),FALSE,TRUE
+T0749_1,T0749,Tanytarsus,Tanytarsus,Tanytarsus,listed,list (after overrides),TRUE,TRUE
+T0749_1,T0749,Tanytarsus,Tanytarsus,Calopsectra,same_taxon,GBIF synonym,TRUE,TRUE
+T0750_1,T0750,Teloganopsis,Teloganopsis,Teloganopsis,listed,list (after overrides),TRUE,TRUE
+T0751_1,T0751,Tetragoneuria,Tetragoneuria,Tetragoneuria,listed,list (after overrides),TRUE,TRUE
+T0752_1,T0752,Tetrastemmatidae,Tetrastemmatidae,Tetrastemmatidae,listed,list (after overrides),TRUE,TRUE
+T0753_1,T0753,Thienemanniella,Thienemanniella,Thienemanniella,listed,list (after overrides),TRUE,TRUE
+T0753_1,T0753,Thienemanniella,Thienemanniella,Microlenzia,same_taxon,GBIF synonym,TRUE,TRUE
+T0754_1,T0754,Thienemannimyia,Thienemannimyia,Thienemannimyia,listed,list (after overrides),TRUE,TRUE
+T0755_1,T0755,Thienemannimyia group,Pentaneurini,Pentaneurini,broader,list (after overrides),FALSE,TRUE
+T0756_1,T0756,Timpanoga,Timpanoga,Timpanoga,listed,list (after overrides),TRUE,TRUE
+T0757_1,T0757,Tipula,Tipula,Tipula,listed,list (after overrides),TRUE,TRUE
+T0758_1,T0758,Tipulidae,Tipulidae,Tipulidae,listed,list (after overrides),TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Tortricidae,listed,list (after overrides),TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Carpocapsidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Cnephasiidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Cochylidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Epiblemidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Eucosmidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Olethreutidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Phaloniidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0759_1,T0759,Tortricidae,Tortricidae,Sparganothidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0760_1,T0760,Trepaxonemata,Trepaxonemata,Trepaxonemata,listed,list (after overrides),TRUE,TRUE
+T0761_1,T0761,Trepobates,Trepobates,Trepobates,listed,list (after overrides),TRUE,TRUE
+T0761_1,T0761,Trepobates,Trepobates,Kallistometra,same_taxon,GBIF synonym,TRUE,TRUE
+T0761_1,T0761,Trepobates,Trepobates,Stephania,same_taxon,GBIF synonym,TRUE,TRUE
+T0762_1,T0762,Triaenodes,Triaenodes,Triaenodes,listed,list (after overrides),TRUE,TRUE
+T0762_1,T0762,Triaenodes,Triaenodes,Allosetodes,same_taxon,GBIF synonym,TRUE,TRUE
+T0762_1,T0762,Triaenodes,Triaenodes,Triaena,same_taxon,GBIF synonym,TRUE,TRUE
+T0763_1,T0763,Tribelos,Tribelos,Tribelos,listed,list (after overrides),TRUE,TRUE
+T0764_1,T0764,Trichoclinocera,Trichoclinocera,Trichoclinocera,listed,list (after overrides),TRUE,TRUE
+T0764_1,T0764,Trichoclinocera,Trichoclinocera,Seguyella,same_taxon,GBIF synonym,TRUE,TRUE
+T0765_1,T0765,Trichocorixa,Trichocorixa,Trichocorixa,listed,list (after overrides),TRUE,TRUE
+T0766_1,T0766,Trichoptera,Trichoptera,Trichoptera,listed,list (after overrides),TRUE,TRUE
+T0767_1,T0767,Tricorythodes,Tricorythodes,Tricorythodes,listed,list (after overrides),TRUE,TRUE
+T0767_1,T0767,Tricorythodes,Tricorythodes,Needhamocaenis,same_taxon,GBIF synonym,TRUE,TRUE
+T0767_1,T0767,Tricorythodes,Tricorythodes,Needhamocoenis,same_taxon,GBIF synonym,TRUE,TRUE
+T0767_1,T0767,Tricorythodes,Tricorythodes,Tricorythafer,same_taxon,GBIF synonym,TRUE,TRUE
+T0768_1,T0768,Tricyphona,Tricyphona,Tricyphona,listed,list (after overrides),TRUE,TRUE
+T0768_1,T0768,Tricyphona,Tricyphona,Bophrosia,same_taxon,GBIF synonym,TRUE,TRUE
+T0768_1,T0768,Tricyphona,Tricyphona,Triciphona,same_taxon,GBIF synonym,TRUE,TRUE
+T0769_1,T0769,Trissopelopia,Trissopelopia,Trissopelopia,listed,list (after overrides),TRUE,TRUE
+T0770_1,T0770,Tropisternus,Tropisternus,Tropisternus,listed,list (after overrides),TRUE,TRUE
+T0770_1,T0770,Tropisternus,Tropisternus,Homostethus,same_taxon,GBIF synonym,TRUE,TRUE
+T0770_1,T0770,Tropisternus,Tropisternus,Pristoternus,same_taxon,GBIF synonym,TRUE,TRUE
+T0770_1,T0770,Tropisternus,Tropisternus,Strepitornus,same_taxon,GBIF synonym,TRUE,TRUE
+T0771_1,T0771,Truncatelloidea,Truncatelloidea,Truncatelloidea,listed,list (after overrides),TRUE,TRUE
+T0772_1,T0772,Tubifex,Tubifex,Tubifex,listed,list (after overrides),TRUE,TRUE
+T0772_1,T0772,Tubifex,Tubifex,Frearidrilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0772_1,T0772,Tubifex,Tubifex,Strephuris,same_taxon,GBIF synonym,TRUE,TRUE
+T0773_1,T0773,Tubificidae,Tubificidae,Tubificidae,listed,list (after overrides),TRUE,TRUE
+T0773_1,T0773,Tubificidae,Tubificidae,Branchinaididae,broader,GBIF synonym,FALSE,TRUE
+T0773_1,T0773,Tubificidae,Tubificidae,Chaetogastridae,broader,GBIF synonym,FALSE,TRUE
+T0773_1,T0773,Tubificidae,Tubificidae,Naididae,broader,NCBI name; GBIF accepted name (GBIF treats listed name as synonym); relabeled same_taxon -> broader (manual),FALSE,TRUE
+T0774_1,T0774,Tubificinae,Tubificinae,Tubificinae,listed,list (after overrides),TRUE,TRUE
+T0774_1,T0774,Tubificinae,Tubificinae,Branchinaididae,broader,GBIF synonym,FALSE,TRUE
+T0774_1,T0774,Tubificinae,Tubificinae,Chaetogastridae,broader,GBIF synonym,FALSE,TRUE
+T0774_1,T0774,Tubificinae,Tubificinae,Naididae,broader,GBIF accepted name (GBIF treats listed name as synonym),FALSE,TRUE
+T0774_1,T0774,Tubificinae,Tubificinae,Tubificidae,broader,GBIF synonym,FALSE,TRUE
+T0775_1,T0775,Turbellaria,Turbellaria,Turbellaria,listed,list (after overrides),TRUE,TRUE
+T0775_1,T0775,Turbellaria,Turbellaria,Platyhelminthes,broader,NCBI name,FALSE,TRUE
+T0776_1,T0776,Tvetenia,Tvetenia,Tvetenia,listed,list (after overrides),TRUE,TRUE
+T0777_1,T0777,Twinnia,Twinnia,Twinnia,listed,list (after overrides),TRUE,TRUE
+T0778_1,T0778,Uenoidae,Uenoidae,Uenoidae,listed,list (after overrides),TRUE,TRUE
+T0779_1,T0779,Ulomorpha,Ulomorpha,Ulomorpha,listed,list (after overrides),TRUE,TRUE
+T0780_1,T0780,Unionidae,Unionidae,Unionidae,listed,list (after overrides),TRUE,TRUE
+T0780_1,T0780,Unionidae,Unionidae,Jilinoconchidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0781_1,T0781,Unniella,Unniella,Unniella,listed,list (after overrides),TRUE,TRUE
+T0782_1,T0782,Utaperla,Utaperla,Utaperla,listed,list (after overrides),TRUE,TRUE
+T0783_1,T0783,Uvarus,Uvarus,Uvarus,listed,list (after overrides),TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Valvata,listed,list (after overrides),TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Biwakovalvata,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Cincinna,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Costovalvata,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Gyrorbis,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Heterovalvata,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Michaudia,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Piscinaliana,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Planella,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Planorbiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Tropidina,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Valvearius,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Valvulata,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Vatvata,same_taxon,GBIF synonym,TRUE,TRUE
+T0784_1,T0784,Valvata,Valvata,Volvata,same_taxon,GBIF synonym,TRUE,TRUE
+T0785_1,T0785,Valvatidae,Valvatidae,Valvatidae,listed,list (after overrides),TRUE,TRUE
+T0786_1,T0786,Veliidae,Veliidae,Veliidae,listed,list (after overrides),TRUE,TRUE
+T0787_1,T0787,Veneroida,Veneroida,Veneroida,listed,list (after overrides),TRUE,TRUE
+T0787_1,T0787,Veneroida,Veneroida,Venerida,same_taxon,NCBI name,TRUE,TRUE
+T0788_1,T0788,Viviparidae,Viviparidae,Viviparidae,listed,list (after overrides),TRUE,TRUE
+T0788_1,T0788,Viviparidae,Viviparidae,Paludinidae,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Viviparus,listed,list (after overrides),TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Contectiana,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Euxinomargarya,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Kobeltipaludina,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Leapaludina,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Paladina,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Paludina,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Paluditrochus,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Paludotrochus,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Palundina,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Stephania,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Vioipara,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Vipiparus,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Vivapara,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Vivipara,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Viviparella,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Viviparoides,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Viviparous,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Vivipera,same_taxon,GBIF synonym,TRUE,TRUE
+T0789_1,T0789,Viviparus,Viviparus,Vixipara,same_taxon,GBIF synonym,TRUE,TRUE
+T0790_1,T0790,Wormaldia,Wormaldia,Wormaldia,listed,list (after overrides),TRUE,TRUE
+T0790_1,T0790,Wormaldia,Wormaldia,Dolophilus,same_taxon,GBIF synonym,TRUE,TRUE
+T0791_1,T0791,Xenochironomus,Xenochironomus,Xenochironomus,listed,list (after overrides),TRUE,TRUE
+T0792_1,T0792,Xylotopus,Xylotopus,Xylotopus,listed,list (after overrides),TRUE,TRUE
+T0793_1,T0793,Yugus,Yugus,Yugus,listed,list (after overrides),TRUE,TRUE
+T0794_1,T0794,Zalutschia,Zalutschia,Zalutschia,listed,list (after overrides),TRUE,TRUE
+T0794_1,T0794,Zalutschia,Zalutschia,Karelia,same_taxon,GBIF synonym,TRUE,TRUE
+T0795_1,T0795,Zavrelia,Zavrelia,Zavrelia,listed,list (after overrides),TRUE,TRUE
+T0796_1,T0796,Zavreliella,Zavreliella,Zavreliella,listed,list (after overrides),TRUE,TRUE
+T0797_1,T0797,Zavrelimyia,Zavrelimyia,Zavrelimyia,listed,list (after overrides),TRUE,TRUE
+T0798_1,T0798,Zoraena,Zoraena,Zoraena,listed,list (after overrides),TRUE,TRUE
+T0798_1,T0798,Zoraena,Zoraena,Cordrulegaster,broader,GBIF synonym,FALSE,TRUE
+T0798_1,T0798,Zoraena,Zoraena,Cordulegaster,broader,"GBIF accepted name (GBIF treats listed name as synonym); manual: MBSS changed from Cordulegaster in 2026; reference sequences may still be filed under Cordulegaster, which contains more than Zoraena (Dan's decision)",FALSE,TRUE
+T0798_1,T0798,Zoraena,Zoraena,Cordylegaster,broader,GBIF synonym,FALSE,TRUE
+T0798_1,T0798,Zoraena,Zoraena,Cordylogaster,broader,GBIF synonym,FALSE,TRUE

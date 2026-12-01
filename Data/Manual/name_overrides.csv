@@ -1,0 +1,83 @@
+name,action,value,label,reason,added_by,date_added
+Dugesidae,replace,Dugesiidae,,Misspelling in SRBC list (Dugesiidae also present),Claude (draft for Dan's review),2026-11-17
+Neoplerla,replace,Neoperla,,Misspelling in SRBC list,Claude (draft for Dan's review),2026-11-17
+Ampullaridae,replace,Ampullariidae,,Misspelling in SRBC list,Claude (draft for Dan's review),2026-11-17
+Rhithrogenia,replace,Rhithrogena,,Misspelling in SRBC list,Claude (draft for Dan's review),2026-11-17
+Cingymula,replace,Cinygmula,,Misspelling in SRBC list,Claude (draft for Dan's review),2026-11-17
+Heterocoleon,replace,Heterocloeon,,Misspelling in SRBC list,Claude (draft for Dan's review),2026-11-17
+Petasidae,replace,Craspedacusta,,Petasidae is an older family name for freshwater hydromedusae; SRBC record most likely Craspedacusta (now Olindiidae) (Dan's decision),Dan,2026-11-17
+Petasidae,add_search_name,Petasidae,,Also search the listed name Petasidae in the databases (Dan's decision),Dan,2026-11-17
+Argasidae,exclude,,,Soft ticks; likely terrestrial bycatch (Dan's decision),Dan,2026-11-17
+Hydracarina,replace,Hydrachnidia,,Informal name for water mites; resolve against GBIF/NCBI as Hydrachnidia (Dan's decision),Dan,2026-11-17
+Hydracarina,add_search_name,Hydracarina,,Also search the listed name Hydracarina in the databases (Dan's decision),Dan,2026-11-17
+Zoraena,add_search_name,Cordulegaster,broader,"MBSS changed from Cordulegaster in 2026; reference sequences may still be filed under Cordulegaster, which contains more than Zoraena (Dan's decision)",Dan,2026-11-17
+Ancylidae,replace,Ancylinae,,Now treated as subfamily Ancylinae within Planorbidae; resolve against GBIF/NCBI as Ancylinae (Dan's decision),Dan,2026-11-17
+Ancylidae,add_search_name,Ancylidae,,Also search the listed name Ancylidae in the databases (Dan's decision),Dan,2026-11-17
+Polycentropus group,accept,,,Follow the rule: resolves to subfamily Polycentropodinae via NCBI (MBSS tribe/subfamily blank) (Dan's decision),Dan,2026-11-17
+Didymops,relabel,Macromia,broader,"NCBI files Didymops under Macromia; treat Macromia as a broader genus, not the same taxon (Dan's decision)",Dan,2026-11-17
+Pericomaini,add_search_name,Pericomini,same_taxon,Alternate spelling of the same moth-fly tribe (both spellings in MBSS) (Dan's decision),Dan,2026-11-17
+Pericomaini,add_search_name,Psychodinae,broader,Subfamily containing the tribe (Dan's decision),Dan,2026-11-17
+Pericomaini,drop_search_name,Ulomyia,,GBIF wrongly treats the tribe as a synonym of the genus Ulomyia (Dan's decision),Dan,2026-11-17
+Pericomini,add_search_name,Pericomaini,same_taxon,Alternate spelling of the same moth-fly tribe (both spellings in MBSS) (Dan's decision),Dan,2026-11-17
+Pericomini,add_search_name,Psychodinae,broader,Subfamily containing the tribe (Dan's decision),Dan,2026-11-17
+Pericomini,drop_search_name,Ulomyia,,GBIF wrongly treats the tribe as a synonym of the genus Ulomyia (Dan's decision),Dan,2026-11-17
+Phasganophora,relabel,Agnetina,same_taxon,Phasganophora is a junior synonym of Agnetina: same genus (Dan's decision),Dan,2026-11-17
+Agnetina,relabel,Phasganophora,same_taxon,Phasganophora is a junior synonym of Agnetina: same genus (Dan's decision),Dan,2026-11-17
+Goniobasis,relabel,Pleurocera,broader,"Goniobasis was lumped into Pleurocera, which contains more than Goniobasis (Dan's decision)",Dan,2026-11-17
+Tubificidae,relabel,Naididae,broader,"Tubificidae is now part of Naididae, which contains more than the former Tubificidae (Dan's decision)",Dan,2026-11-17
+Naididae,relabel,Tubificidae,same_taxon,Records filed under Tubificidae belong to Naididae (Dan's decision),Dan,2026-11-17
+Pisidiidae,relabel,Sphaeriidae,same_taxon,Two names for the same family (Dan's decision),Dan,2026-11-17
+Sphaeriidae,relabel,Pisidiidae,same_taxon,Two names for the same family (Dan's decision),Dan,2026-11-17
+Palaemonetes,relabel,Palaemon,broader,"Palaemonetes was merged into Palaemon, which contains more than Palaemonetes (Dan's decision)",Dan,2026-11-17
+Gomphurus,add_search_name,Gomphus,broader,Raised from a subgenus of Gomphus (~2017); older records likely filed under Gomphus (Dan's decision),Dan,2026-11-17
+Gomphurus,accept,,,Not in NCBI; older name Gomphus added as broader (Dan's decision),Dan,2026-11-17
+Phanogomphus,add_search_name,Gomphus,broader,Raised from a subgenus of Gomphus (~2017); older records likely filed under Gomphus (Dan's decision),Dan,2026-11-17
+Phanogomphus,accept,,,Not in NCBI; older name Gomphus added as broader (Dan's decision),Dan,2026-11-17
+Anafroptilum,add_search_name,Centroptilum,broader,North American species moved to Anafroptilum from Centroptilum/Procloeon; older records likely under those names (Dan's decision),Dan,2026-11-17
+Anafroptilum,add_search_name,Procloeon,broader,North American species moved to Anafroptilum from Centroptilum/Procloeon; older records likely under those names (Dan's decision),Dan,2026-11-17
+Anafroptilum,accept,,,Not in NCBI; older names Centroptilum and Procloeon added as broader (Dan's decision),Dan,2026-11-17
+Stygonectes,add_search_name,Stygobromus,broader,Stygonectes has been treated as part of Stygobromus; subterranean amphipod records may be filed there (Dan's decision),Dan,2026-11-17
+Stygonectes,accept,,,Not in NCBI; Stygobromus added as broader (Dan's decision),Dan,2026-11-17
+Ancylidae,add_search_name,Planorbidae,broader,NCBI does not use Ancylinae; freshwater limpets are within Planorbidae (Dan's decision),Dan,2026-11-17
+Ancylidae,accept,,,Not in NCBI; Planorbidae added as broader (Dan's decision),Dan,2026-11-17
+Ancylinae,add_search_name,Planorbidae,broader,NCBI does not use Ancylinae; freshwater limpets are within Planorbidae (Dan's decision),Dan,2026-11-17
+Ancylinae,accept,,,Not in NCBI; Planorbidae added as broader (Dan's decision),Dan,2026-11-17
+Psychodini,add_search_name,Psychodinae,broader,Subfamily containing the tribe (NCBI does not use the tribe) (Dan's decision),Dan,2026-11-17
+Psychodini,accept,,,Not in NCBI; Psychodinae added as broader (Dan's decision),Dan,2026-11-17
+Cantopelopia,accept,,,Not in NCBI; likely no GenBank sequences (midge); searched under listed name and reported as a gap if none found (Dan's decision),Dan,2026-11-17
+Cryptolabis,accept,,,Not in NCBI; likely no GenBank sequences (crane fly); searched under listed name and reported as a gap if none found (Dan's decision),Dan,2026-11-17
+Merycomyia,accept,,,Not in NCBI; likely no GenBank sequences (horse fly); searched under listed name and reported as a gap if none found (Dan's decision),Dan,2026-11-17
+Trepaxonemata,accept,,,"Above family, counts only; NCBI does not recognize the group; freshwater planarian families (e.g. Dugesiidae) are covered by their own entries (Dan's decision)",Dan,2026-11-17
+Eloeophila,relabel,Idioptera,broader,"NCBI files Eloeophila under Idioptera; treated as separate genera, so Idioptera counts as broader (Dan's decision)",Dan,2026-11-17
+Corbiculidae,accept,,,NCBI name Cyrenidae: same family (Corbiculidae treated as synonym) (Dan's decision),Dan,2026-11-17
+Cyphon,accept,,,NCBI name Contacyphon: split from Cyphon; records fall within the listed broader Cyphon (Dan's decision),Dan,2026-11-17
+Quistradrilus,accept,,,NCBI name Quistadrilus: correct spelling of the same genus (Dan's decision),Dan,2026-11-17
+Veneroida,accept,,,NCBI name Venerida: alternate spelling of the same order (Dan's decision),Dan,2026-11-17
+Turbellaria,accept,,,"NCBI places Turbellaria under Platyhelminthes (broader); above family, counts only (Dan's decision)",Dan,2026-11-17
+Hydracarina,accept,,,"NCBI clade with no formal rank; above family, counts only (Dan's decision)",Dan,2026-11-17
+Eloeophila,accept,,,Idioptera relabeled broader (Dan's decision),Dan,2026-11-17
+Agnetina,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Phasganophora,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Goniobasis,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Pleurocera,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Tubificidae,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Naididae,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Pisidiidae,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Sphaeriidae,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Palaemonetes,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Palaemon,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Didymops,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Macromia,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Symposiocladius,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Orthocladius,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Pericomaini,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Pericomini,accept,,,Shared NCBI taxon with another list entry; search-name labels decided (Dan's decision),Dan,2026-11-17
+Braconidae,exclude,,,Terrestrial bycatch: family of parasitoid wasps (Dan's decision),Dan,2026-12-01
+Noctuidae,exclude,,,Terrestrial bycatch: family of owlet moths (Dan's decision),Dan,2026-12-01
+Tortricidae,exclude,,,Terrestrial bycatch: family of leafroller moths (Dan's decision),Dan,2026-12-01
+Entomobryidae,exclude,,,Terrestrial bycatch: family of soil and leaf-litter springtails (Dan's decision),Dan,2026-12-01
+Crambus,exclude,,,Terrestrial bycatch: genus of grass moths (Dan's decision),Dan,2026-12-01
+Dinetus,exclude,,,Terrestrial bycatch: genus of sand wasps (Dan's decision),Dan,2026-12-01
+Chlaenius,exclude,,,"Terrestrial bycatch: genus of ground beetles (riparian, not aquatic) (Dan's decision)",Dan,2026-12-01
+Pyroderces,exclude,,,Terrestrial bycatch: genus of moths with plant-boring larvae (Dan's decision),Dan,2026-12-01
+Ceratocombus,exclude,,,Terrestrial bycatch: genus of moss and leaf-litter bugs (Dan's decision),Dan,2026-12-01

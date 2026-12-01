@@ -1,0 +1,106 @@
+# Chesapeake Bay macroinvertebrate COI reference gap analysis
+
+Would DNA metabarcoding of COI detect the benthic macroinvertebrate taxa used in
+Chesapeake Bay watershed biomonitoring? This pipeline cross-references the
+Maryland Biological Stream Survey (MBSS) and Susquehanna River Basin Commission
+(SRBC) taxa lists against COI reference sequences in GenBank, BOLD and MIDORI2,
+and checks in silico whether those sequences cover the amplicons of eight
+commonly used COI primer pairs.
+
+## Status
+
+| Step | Script | Status |
+|---|---|---|
+| Import and combine taxa lists | `Scripts/01_import_taxa.R` | done |
+| Resolve names (NCBI, GBIF, manual overrides) | `Scripts/02_resolve_names.R` | done; all names reviewed |
+| Download GenBank COI | `Scripts/03_download_genbank.R` | written; stage 1 (counts) ready to run |
+| Download BOLD COI | `Scripts/04_download_bold.R` | planned |
+| Download MIDORI2 COI | `Scripts/05_download_midori.R` | planned |
+| In silico primer check | `Scripts/06_insilico_primers.R` | planned |
+| Coverage summaries | `Scripts/07_summarize_coverage.R` | planned |
+| Figures and site map | `Scripts/08_figures_map.R` | planned |
+
+## Running it
+
+1. Open `CB_Macro_Taxa_COI_Gap_Analysis.Rproj` in RStudio. This sets the working directory to the repo root, which all scripts expect.
+2. First time only: install packages and lock versions with renv:
+   ```r
+   install.packages("renv")
+   renv::init()      # records package versions in renv.lock (commit that file)
+   ```
+   Later, `renv::restore()` recreates the same package versions on any machine.
+3. API keys (needed from script 03 on) go in your personal `~/.Renviron` file (open it with `usethis::edit_r_environ()`), outside the repo, so they are never committed. Each user adds their own keys:
+   ```
+   ENTREZ_KEY=your_ncbi_api_key
+   BOLD_API_KEY=your_bold_api_key
+   ```
+4. Run everything with `source("run_all.R")`, or run scripts one at a time in order.
+
+Script 03 runs in two stages. Stage 1 counts COI records in GenBank for every search
+name. After reviewing those totals, set `stage2: true` under `databases: genbank:` in
+`config.yml` and rerun to download full records for entries at family level and below.
+Script 03 needs the `rentrez` and `xml2` packages: `install.packages(c("rentrez", "xml2"))`.
+
+Script 02 needs internet access. On its first run it downloads a local copy of NCBI
+taxonomy (via taxizedb, stored outside the repo) and queries GBIF for every name.
+Results are cached in `Data/Downloads/name_resolution/`, so later runs only query new names.
+
+## Folder layout
+
+```
+config.yml             all settings (thresholds, caps, database releases)
+run_all.R              runs the scripts in order
+Scripts/               numbered pipeline scripts + helper functions
+Data/Raw/              original taxa lists and site list; never modified
+Data/Manual/           hand-edited inputs, tracked in git:
+  primers.csv            primer sequences, amplicon lengths, citations
+  name_overrides.csv     spelling fixes, exclusions, extra search names, review notes
+Data/Downloads/        database downloads and caches (gitignored; re-created by scripts)
+Data/Processed/        cleaned tables produced by the scripts
+Outputs/               figures and summary tables
+Papers/                primer source papers
+```
+
+## Decisions (set in config.yml)
+
+- Slash entries (e.g. Physa/Physella): each part searched separately; the entry counts as covered if any part is covered.
+- Informal groups (e.g. Orthocladiinae A): searched at the next valid rank up (tribe, then subfamily, then family), taken from the MBSS columns or, where MBSS leaves a rank blank, from NCBI taxonomy; flagged as resolved to a higher rank.
+- Taxonomy: every name is matched to NCBI taxonomy (used by GenBank and MIDORI) and the GBIF backbone; synonyms and accepted names are added as extra search names. Spelling fixes and judgment calls go in `Data/Manual/name_overrides.csv`, each with a reason.
+- Primer check: run only for entries resolved to family or below; higher ranks get record counts only. Up to 1,000 sequences per taxon (random, fixed seed).
+- Primer mismatches: raw counts kept; summarized as 0, 1–2, 3–4, >4, plus a flag for any mismatch in the last 3 bases at the 3' end. Inosine treated as N.
+- Geography: counts reported in total and for North America.
+- Strict vs broad coverage: every search name is labeled `listed` (the name on the list), `same_taxon` (synonyms, alternate spellings, NCBI's current name for the same taxon) or `broader` (a lumped or higher taxon, e.g. Macromia for Didymops). Strict coverage counts listed + same_taxon names; broad coverage counts all of them. Informal groups are searched at a higher rank, so they only count toward broad coverage.
+
+## Reviewing name resolution
+
+After script 02, check `Data/Processed/names_needing_review.csv`. For each flagged name,
+add a row to `Data/Manual/name_overrides.csv`:
+
+| action | effect |
+|---|---|
+| `replace` | search `value` instead of the listed name |
+| `exclude` | drop the entry from the analysis (reason recorded) |
+| `add_search_name` | also search `value`, e.g. an older name the databases still use; set `label` to `same_taxon` (default) or `broader` |
+| `drop_search_name` | do not search `value` for this entry, e.g. a wrong match from GBIF |
+| `relabel` | change the label of search name `value` to `label` (`same_taxon` or `broader`) |
+| `review` | no change; keeps the note visible in the review table |
+| `accept` | no change; records that you reviewed the result and accepted it, and removes it from the review table |
+
+Then rerun script 02. The full record of how every name was handled is in
+`Data/Processed/name_crosswalk.csv`.
+
+## Primer pairs
+
+| Pair | Forward | Reverse | Amplicon (bp) |
+|---|---|---|---|
+| B/ArR5 | B | ArR5 | 310 |
+| LCO1490/230_R | LCO1490 | 230_R | 229 |
+| Leray | mlCOIintF | jgHCO2198 | 313 |
+| BF1/BR2 | BF1 | BR2 | 316 |
+| BF2/BR2 | BF2 | BR2 | 421 |
+| fwhF1/fwhR1 | fwhF1 | fwhR1 | 178 |
+| fwhF2/fwhR2n | fwhF2 | fwhR2n | 205 |
+| fwhF2/EPTDr2n | fwhF2 | EPTDr2n | 142 |
+
+Sequences and full citations are in `Data/Manual/primers.csv`. Primer sets follow
+Hajibabaei et al. (2019, PLOS ONE 14:e0220953) and Leese et al. (2021, Environmental DNA 3:261–276).
