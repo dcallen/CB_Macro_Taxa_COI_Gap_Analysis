@@ -18,9 +18,13 @@ Data/Downloads/
 # Large combined record tables, rebuilt from the cached downloads (GitHub limit is 100 MB)
 Data/Processed/genbank_records.csv
 Data/Processed/bold_records.csv
+Data/Processed/midori_records.csv
 
 # BOLD data package snapshots (several GB; download from BOLD, see README)
 Data/Raw/BOLD_Public.*.tar.gz
+
+# MIDORI2 reference set (about 600 MB; download from Zenodo, see README)
+Data/Raw/MIDORI2_*.zip
 
 # macOS / Office
 .DS_Store

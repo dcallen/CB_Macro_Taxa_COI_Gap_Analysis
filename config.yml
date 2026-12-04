@@ -87,6 +87,13 @@ databases:
     marker: "COI-5P"              # BOLD's barcode region; all 8 primer amplicons fall in it
     chunk_lines: 200000           # lines read per chunk while streaming the snapshot
   midori:
-    release: null                 # fill in the MIDORI2 release used, e.g. "GB264"
+    # MIDORI2 reference set, downloaded manually from Zenodo into Data/Raw (gitignored)
+    # and read from inside the zip. Cite as in the README.
+    release: "GB274"              # built from GenBank release 274
+    doi: "10.5281/zenodo.24122066"
+    zip_file: "MIDORI2_GB274_QIIME_sp.zip"
     marker: "CO1"
-    set: "longest"                # MIDORI2 offers "longest" and "uniq" sets
+    variant: "NUC_SP"             # nucleotide, with species names such as "sp." and "cf." kept
+    selection: "uniq"             # all unique haplotypes per species ("longest" keeps one per species)
+    taxon_member: "QIIME_sp/uniq/MIDORI2_UNIQ_NUC_SP_GB274_CO1_QIIME.taxon.gz"
+    fasta_member: "QIIME_sp/uniq/MIDORI2_UNIQ_NUC_SP_GB274_CO1_QIIME.fasta.gz"

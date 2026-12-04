@@ -14,8 +14,8 @@ commonly used COI primer pairs.
 | Import and combine taxa lists | `Scripts/01_import_taxa.R` | done |
 | Resolve names (NCBI, GBIF, manual overrides) | `Scripts/02_resolve_names.R` | done; all names reviewed |
 | Download GenBank COI | `Scripts/03_download_genbank.R` | done (stage 1 counts, stage 2 records) |
-| Extract BOLD COI from snapshot | `Scripts/04_bold_snapshot.R` | written |
-| Download MIDORI2 COI | `Scripts/05_download_midori.R` | planned |
+| Extract BOLD COI from snapshot | `Scripts/04_bold_snapshot.R` | done |
+| Download MIDORI2 COI | `Scripts/05_download_midori.R` | written |
 | In silico primer check | `Scripts/06_insilico_primers.R` | planned |
 | Coverage summaries | `Scripts/07_summarize_coverage.R` | planned |
 | Figures and site map | `Scripts/08_figures_map.R` | planned |
@@ -46,6 +46,16 @@ download the snapshot named in `config.yml` (currently BOLD_Public.02-Oct-2026, 
 (tar.gz compressed)") and put the .tar.gz in `Data/Raw` without unpacking it. The file is several
 GB and is gitignored. Script 04 needs the `data.table` package and reads the archive in one
 streaming pass (roughly 30-60 minutes, run once; results are cached).
+
+Script 05 reads the MIDORI2 reference set, also downloaded once by hand: from the Zenodo
+record for the release named in `config.yml` (currently GB274, https://doi.org/10.5281/zenodo.24122066),
+download `MIDORI2_GB274_QIIME_sp.zip` and put it in `Data/Raw` without unzipping it (about
+600 MB, gitignored). The script uses the CO1 files in its `uniq` folder: all unique sequences per
+species, with names such as "sp." and "cf." kept. MIDORI2 sequences carry NCBI taxon IDs, so
+search names are matched by taxon ID like the GenBank search; subfamilies, tribes and other ranks
+MIDORI2 does not carry are matched through their member genera in NCBI taxonomy. MIDORI2 has no
+collection locality, so there are no North American counts. The script also compares MIDORI2
+accessions with the GenBank download from script 03 (`midori_genbank_comparison.csv`).
 
 Script 02 needs internet access. On its first run it downloads a local copy of NCBI
 taxonomy (via taxizedb, stored outside the repo) and queries GBIF for every name.
@@ -115,4 +125,5 @@ Hajibabaei et al. (2019, PLOS ONE 14:e0220953) and Leese et al. (2021, Environme
 
 - GenBank (NCBI Nucleotide), queried with E-utilities via rentrez; query strings and dates are logged in `Data/Downloads/genbank/query_log.csv`.
 - BOLD public data package, snapshot of 02-Oct-2026 (`BOLD_Public.02-Oct-2026.tar.gz`). Cite BOLD as: Ratnasingham S, Wei C, Chan D, Agda J, Agda J, Ballesteros-Mejia L, Ait Boutou H, El Bastami Z M, Ma E, Manjunath R, Rea D, Ho C, Telfer A, McKeowan J, Rahulan M, Steinke C, Dorsheimer J, Milton M, Hebert PDN (2024). BOLD v4: A Centralized Bioinformatics Platform for DNA-Based Biodiversity Data. In DNA Barcoding: Methods and Protocols, pp. 403–441. Chapter 26. New York, NY: Springer US. https://bench2.boldsystems.org/libhtml_v3/static/BOLD4_2024.pdf
+- MIDORI2 reference database, release GB274, CO1, UNIQ NUC_SP QIIME files (Zenodo, https://doi.org/10.5281/zenodo.24122066). Cite MIDORI2 as: Leray M, Knowlton N, Machida RJ (2022). MIDORI2: A collection of quality controlled, preformatted, and regularly updated reference databases for taxonomic assignment of eukaryotic mitochondrial sequences. Environmental DNA 4:894–907. https://doi.org/10.1002/edn3.303
 - NCBI Taxonomy (local copy via taxizedb) and the GBIF Backbone Taxonomy (checklist key in `config.yml`) for name resolution.
