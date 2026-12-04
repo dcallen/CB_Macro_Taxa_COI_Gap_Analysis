@@ -79,8 +79,13 @@ databases:
     stage2_max_records: 5000
     sample_batch_size: 50
   bold:
-    api_key_env: "BOLD_API_KEY"
-    marker: "COI-5P"
+    # BOLD public data package (quarterly snapshot), downloaded manually from
+    # BOLD Data Packages into Data/Raw (gitignored). Cite as in the README.
+    snapshot_file: "BOLD_Public.02-Oct-2026.tar.gz"
+    snapshot_member: "BOLD_Public.02-Oct-2026.tsv"   # the table inside the archive
+    snapshot_date: "2026-10-02"
+    marker: "COI-5P"              # BOLD's barcode region; all 8 primer amplicons fall in it
+    chunk_lines: 200000           # lines read per chunk while streaming the snapshot
   midori:
     release: null                 # fill in the MIDORI2 release used, e.g. "GB264"
     marker: "CO1"

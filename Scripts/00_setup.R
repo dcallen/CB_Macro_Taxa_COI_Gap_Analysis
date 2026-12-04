@@ -51,7 +51,6 @@ for (p in c(path_downloads, path_processed, path_outputs)) {
 # API keys ---------------------------------------------------------------------
 # Keys live in a .Renviron file in the repo root (gitignored), e.g.
 #   ENTREZ_KEY=your_ncbi_key
-#   BOLD_API_KEY=your_bold_key
 # Restart R after editing .Renviron. Keys are only needed from script 03 on.
 check_key <- function(env_var, needed_for) {
   if (!nzchar(Sys.getenv(env_var))) {
@@ -59,7 +58,6 @@ check_key <- function(env_var, needed_for) {
   }
 }
 check_key(cfg$databases$genbank$api_key_env, "GenBank downloads, script 03")
-check_key(cfg$databases$bold$api_key_env,    "BOLD downloads, script 04")
 
 # Helpers ----------------------------------------------------------------------
 # Write a CSV and report where it went.

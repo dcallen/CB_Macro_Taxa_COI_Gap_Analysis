@@ -13,8 +13,8 @@ commonly used COI primer pairs.
 |---|---|---|
 | Import and combine taxa lists | `Scripts/01_import_taxa.R` | done |
 | Resolve names (NCBI, GBIF, manual overrides) | `Scripts/02_resolve_names.R` | done; all names reviewed |
-| Download GenBank COI | `Scripts/03_download_genbank.R` | written; stage 1 (counts) ready to run |
-| Download BOLD COI | `Scripts/04_download_bold.R` | planned |
+| Download GenBank COI | `Scripts/03_download_genbank.R` | done (stage 1 counts, stage 2 records) |
+| Extract BOLD COI from snapshot | `Scripts/04_bold_snapshot.R` | written |
 | Download MIDORI2 COI | `Scripts/05_download_midori.R` | planned |
 | In silico primer check | `Scripts/06_insilico_primers.R` | planned |
 | Coverage summaries | `Scripts/07_summarize_coverage.R` | planned |
@@ -32,7 +32,6 @@ commonly used COI primer pairs.
 3. API keys (needed from script 03 on) go in your personal `~/.Renviron` file (open it with `usethis::edit_r_environ()`), outside the repo, so they are never committed. Each user adds their own keys:
    ```
    ENTREZ_KEY=your_ncbi_api_key
-   BOLD_API_KEY=your_bold_api_key
    ```
 4. Run everything with `source("run_all.R")`, or run scripts one at a time in order.
 
@@ -40,6 +39,13 @@ Script 03 runs in two stages. Stage 1 counts COI records in GenBank for every se
 name. After reviewing those totals, set `stage2: true` under `databases: genbank:` in
 `config.yml` and rerun to download full records for entries at family level and below.
 Script 03 needs the `rentrez` and `xml2` packages: `install.packages(c("rentrez", "xml2"))`.
+
+Script 04 reads a BOLD public data package (quarterly snapshot) that you download once:
+create a free BOLD account, go to BOLD Data Packages (https://boldsystems.org/?p=21708),
+download the snapshot named in `config.yml` (currently BOLD_Public.02-Oct-2026, "Data package
+(tar.gz compressed)") and put the .tar.gz in `Data/Raw` without unpacking it. The file is several
+GB and is gitignored. Script 04 needs the `data.table` package and reads the archive in one
+streaming pass (roughly 30-60 minutes, run once; results are cached).
 
 Script 02 needs internet access. On its first run it downloads a local copy of NCBI
 taxonomy (via taxizedb, stored outside the repo) and queries GBIF for every name.
@@ -104,3 +110,9 @@ Then rerun script 02. The full record of how every name was handled is in
 
 Sequences and full citations are in `Data/Manual/primers.csv`. Primer sets follow
 Hajibabaei et al. (2019, PLOS ONE 14:e0220953) and Leese et al. (2021, Environmental DNA 3:261–276).
+
+## Data sources
+
+- GenBank (NCBI Nucleotide), queried with E-utilities via rentrez; query strings and dates are logged in `Data/Downloads/genbank/query_log.csv`.
+- BOLD public data package, snapshot of 02-Oct-2026 (`BOLD_Public.02-Oct-2026.tar.gz`). Cite BOLD as: Ratnasingham S, Wei C, Chan D, Agda J, Agda J, Ballesteros-Mejia L, Ait Boutou H, El Bastami Z M, Ma E, Manjunath R, Rea D, Ho C, Telfer A, McKeowan J, Rahulan M, Steinke C, Dorsheimer J, Milton M, Hebert PDN (2024). BOLD v4: A Centralized Bioinformatics Platform for DNA-Based Biodiversity Data. In DNA Barcoding: Methods and Protocols, pp. 403–441. Chapter 26. New York, NY: Springer US. https://bench2.boldsystems.org/libhtml_v3/static/BOLD4_2024.pdf
+- NCBI Taxonomy (local copy via taxizedb) and the GBIF Backbone Taxonomy (checklist key in `config.yml`) for name resolution.

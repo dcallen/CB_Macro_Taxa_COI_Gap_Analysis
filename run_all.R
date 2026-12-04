@@ -6,8 +6,8 @@
 scripts <- c(
   "Scripts/01_import_taxa.R",
   "Scripts/02_resolve_names.R",
-  "Scripts/03_download_genbank.R"
-  # "Scripts/04_download_bold.R",
+  "Scripts/03_download_genbank.R",
+  "Scripts/04_bold_snapshot.R"
   # "Scripts/05_download_midori.R",
   # "Scripts/06_insilico_primers.R",
   # "Scripts/07_summarize_coverage.R",
