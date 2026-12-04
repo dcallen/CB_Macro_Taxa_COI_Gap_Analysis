@@ -15,8 +15,8 @@ commonly used COI primer pairs.
 | Resolve names (NCBI, GBIF, manual overrides) | `Scripts/02_resolve_names.R` | done; all names reviewed |
 | Download GenBank COI | `Scripts/03_download_genbank.R` | done (stage 1 counts, stage 2 records) |
 | Extract BOLD COI from snapshot | `Scripts/04_bold_snapshot.R` | done |
-| Download MIDORI2 COI | `Scripts/05_download_midori.R` | written |
-| In silico primer check | `Scripts/06_insilico_primers.R` | planned |
+| Download MIDORI2 COI | `Scripts/05_download_midori.R` | done |
+| In silico primer check | `Scripts/06_insilico_primers.R` | written |
 | Coverage summaries | `Scripts/07_summarize_coverage.R` | planned |
 | Figures and site map | `Scripts/08_figures_map.R` | planned |
 
@@ -56,6 +56,25 @@ search names are matched by taxon ID like the GenBank search; subfamilies, tribe
 MIDORI2 does not carry are matched through their member genera in NCBI taxonomy. MIDORI2 has no
 collection locality, so there are no North American counts. The script also compares MIDORI2
 accessions with the GenBank download from script 03 (`midori_genbank_comparison.csv`).
+
+Script 06 checks the eight primer pairs against the sequences sampled by scripts 03-05 (up to
+1,000 per search name and database). Each sequence is aligned to the closest of nine complete
+reference COI genes listed in `config.yml` (Drosophila yakuba as the numbering standard, plus
+Chironomus, a mayfly, stonefly and caddisfly, Hyalella, Physella, Musculium and Tubifex; unionid
+mussels are left out because of their doubly inherited mitochondrial genomes). The references only
+locate the primer sites; mismatches are counted against each sequence's own bases. For every
+sequence and primer pair the script records whether the sequence covers the amplicon and, for each
+primer whose binding site it covers, the number of mismatches and whether one falls in the last
+3 bases at the 3' end. Most barcode sequences have the Folmer primers trimmed off, so the primers at
+the ends of the barcode region (LCO1490, fwhF1, jgHCO2198, BR2) can only be scored on longer
+sequences; the summary reports how many sequences were scored for each primer. Databases are kept
+separate here and pooled in script 07. Script 06 needs Biostrings and pwalign from Bioconductor:
+```r
+install.packages("BiocManager")
+BiocManager::install(c("Biostrings", "pwalign"))
+```
+It aligns about 860,000 sequences, which takes roughly an hour on 4 cores (set `cores` under
+`primer_check` in `config.yml`); results are cached, so later runs only redo what changed.
 
 Script 02 needs internet access. On its first run it downloads a local copy of NCBI
 taxonomy (via taxizedb, stored outside the repo) and queries GBIF for every name.

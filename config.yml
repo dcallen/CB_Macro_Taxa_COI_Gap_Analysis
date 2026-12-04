@@ -52,6 +52,38 @@ primer_check:
   mismatch_bins: ["0", "1-2", "3-4", ">4"]
   three_prime_window: 3           # flag any mismatch in the last 3 bases at the 3' end
   inosine_as: "N"                 # inosine (I) in primers is treated as N (matches any base)
+  # Reference COI genes used as a "ruler": each sampled sequence is aligned to the
+  # reference it matches best, to find which part of COI it covers and which of its
+  # bases sit under each primer. Mismatches are always counted against the sampled
+  # sequence itself, never the reference. All are complete genes taken from the
+  # MIDORI2 zip by record ID. Unionid mussels are left out on purpose: they carry two
+  # very different mitochondrial lineages (doubly uniparental inheritance).
+  references:
+    - {record_id: "X03240.1.1470.3009",  name: "Drosophila yakuba", group: "Diptera (numbering standard)"}
+    - {record_id: "ON975031.1.1480.3015", name: "Chironomus tentans", group: "Diptera"}
+    - {record_id: "OL678102.1.1600.3139", name: "Hexagenia rigida", group: "Ephemeroptera"}
+    - {record_id: "MN627432.1.1441.2980", name: "Perlesta teaysia", group: "Plecoptera"}
+    - {record_id: "MG669126.1.1419.2957", name: "Cheumatopsyche analis", group: "Trichoptera"}
+    - {record_id: "JX446365.1.1.1569",   name: "Hyalella azteca", group: "Amphipoda"}
+    - {record_id: "OR003928.1.1.1539",   name: "Physella acuta", group: "Gastropoda"}
+    - {record_id: "OM279805.1.1.1569",   name: "Musculium lacustre", group: "Bivalvia (Sphaeriidae)"}
+    - {record_id: "MW690579.1.1.1543",   name: "Tubifex tubifex", group: "Oligochaeta"}
+  # Primer positions are reported on the Drosophila yakuba COI gene and on its
+  # mitochondrial genome (gene position + 1469), the numbering COI primer names use
+  # (LCO1490, HCO2198).
+  numbering_reference: "X03240.1.1470.3009"
+  numbering_genome_offset: 1469
+  alignment:
+    type: "overlap"               # free end gaps: sequences may start or end anywhere along the gene
+    match: 2
+    mismatch: -1
+    gap_opening: 10               # COI rarely has insertions or deletions, so gaps are costly
+    gap_extension: 2
+    n_for_reference_choice: 5     # sequences per search name used to pick the best reference
+    min_identity: 55              # % identity to the best reference (either strand); below this a
+                                  # sequence is flagged as poorly aligned and not scored
+    min_aligned_length: 100       # bp
+  cores: 4                        # parallel workers (macOS/Linux; Windows runs on 1)
 
 geography:
   region_label: "North America"

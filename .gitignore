@@ -19,6 +19,7 @@ Data/Downloads/
 Data/Processed/genbank_records.csv
 Data/Processed/bold_records.csv
 Data/Processed/midori_records.csv
+Data/Processed/primer_check_sequences.csv.gz
 
 # BOLD data package snapshots (several GB; download from BOLD, see README)
 Data/Raw/BOLD_Public.*.tar.gz
