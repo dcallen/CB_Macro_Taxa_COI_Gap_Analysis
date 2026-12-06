@@ -89,6 +89,19 @@ geography:
   region_label: "North America"
   countries: ["United States", "USA", "Canada", "Mexico"]
 
+coverage:
+  # Script 07. Record-count bands used as a depth measure (lower bounds of each band).
+  record_bands: [1, 10, 100]
+  # Primer verdict per list entry and primer pair, from the pooled, de-duplicated
+  # sequences scored in script 06. Each primer is rated on its own; the pair gets the
+  # worse of its two primers (or the one that could be assessed).
+  verdict:
+    max_mismatches_ok: 2          # a sequence "fits" a primer with at most this many mismatches
+    good_min_pct: 90              # good: at least this % of scored sequences fit ...
+    good_max_pct_3prime: 10       # ... and fewer than this % have a mismatch in the 3' end
+    moderate_min_pct: 50          # moderate: at least this % fit; otherwise poor
+    min_scored: 5                 # fewer scored sequences than this: not assessable
+
 databases:
   genbank:
     api_key_env: "ENTREZ_KEY"

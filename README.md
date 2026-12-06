@@ -16,8 +16,8 @@ commonly used COI primer pairs.
 | Download GenBank COI | `Scripts/03_download_genbank.R` | done (stage 1 counts, stage 2 records) |
 | Extract BOLD COI from snapshot | `Scripts/04_bold_snapshot.R` | done |
 | Download MIDORI2 COI | `Scripts/05_download_midori.R` | done |
-| In silico primer check | `Scripts/06_insilico_primers.R` | written |
-| Coverage summaries | `Scripts/07_summarize_coverage.R` | planned |
+| In silico primer check | `Scripts/06_insilico_primers.R` | done |
+| Coverage summaries | `Scripts/07_summarize_coverage.R` | written |
 | Figures and site map | `Scripts/08_figures_map.R` | planned |
 
 ## Running it
@@ -75,6 +75,17 @@ BiocManager::install(c("Biostrings", "pwalign"))
 ```
 It aligns about 860,000 sequences, which takes roughly an hour on 4 cores (set `cores` under
 `primer_check` in `config.yml`); results are cached, so later runs only redo what changed.
+
+Script 07 brings everything together for each list entry, under the strict and broad search
+names: COI records per database and pooled (duplicates removed across databases by GenBank
+accession), North American records, a record-count band (0, 1-9, 10-99, 100+), and, for entries at
+family level and below, whether a reference spans each primer pair's amplicon and a primer verdict.
+A primer "fits" a sequence with at most 2 mismatches; the verdict is good (at least 90% of scored
+sequences fit and under 10% have a 3' mismatch), moderate (at least 50% fit), poor, or not
+assessable (fewer than 5 scored sequences). Each primer is rated separately and the pair gets the
+worse of the two, or the one that could be assessed. These thresholds are in `config.yml`. Informal
+groups are only ever searched at a broader rank, so they count as covered under the broad scope
+only. Outputs: `coverage_by_entry.csv`, `primer_verdicts.csv`, `coverage_summary.csv` and `gaps.csv`.
 
 Script 02 needs internet access. On its first run it downloads a local copy of NCBI
 taxonomy (via taxizedb, stored outside the repo) and queries GBIF for every name.

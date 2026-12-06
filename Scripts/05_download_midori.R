@@ -105,7 +105,8 @@ names_tbl <- search_names |>
   summarise(stage2_eligible = any(primer_check == "TRUE"), .groups = "drop")
 
 # Same rule as script 03: a single metazoan NCBI taxon with exactly this name
-taxids <- taxids_for_names(names_tbl$search_name)
+taxids <- taxids_for_names(names_tbl$search_name, resolved = resolved_taxids(crosswalk)) |>
+  select(search_name, taxid)
 ranks <- ncbi_lineages(taxids$taxid) |> select(taxid = id, ncbi_rank)
 names_tbl <- names_tbl |>
   left_join(taxids, by = "search_name") |>
@@ -218,11 +219,15 @@ repeat {
 }
 close(con)
 
-unlink(list.files(file.path(dir_md, "sample_fasta"), full.names = TRUE))
-for (nm in eligible) {
-  r <- samples$row[samples$search_name == nm]
-  writeLines(paste0(">", tx$accession[r], " ", tx$species[r], "\n", seq_kept[r]),
-             file.path(dir_md, "sample_fasta", paste0(safe_name(nm), ".fasta")))
+# A FASTA is rewritten only when its content changes, so script 06 rescores only
+# the search names whose sample changed
+fasta_files <- file.path(dir_md, "sample_fasta", paste0(safe_name(eligible), ".fasta"))
+unlink(setdiff(list.files(file.path(dir_md, "sample_fasta"), full.names = TRUE), fasta_files))
+for (k in seq_along(eligible)) {
+  r <- samples$row[samples$search_name == eligible[k]]
+  txt <- unlist(strsplit(paste0(">", tx$accession[r], " ", tx$species[r], "\n", seq_kept[r]), "\n"))
+  if (file.exists(fasta_files[k]) && identical(readLines(fasta_files[k]), txt)) next
+  writeLines(txt, fasta_files[k])
 }
 
 # Records for entries at family level and below ------------------------------------------

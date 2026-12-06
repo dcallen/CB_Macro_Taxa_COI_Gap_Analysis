@@ -31,18 +31,42 @@ build_query <- function(search_name, taxid, search_terms) {
   paste(taxon, "AND", coi_term(search_terms))
 }
 
-# NCBI taxon IDs for search names that are NCBI scientific names of a single
-# metazoan taxon (homonyms across animals are left to the name search).
-taxids_for_names <- function(names) {
+# NCBI taxon IDs for search names that are NCBI scientific names of a metazoan taxon.
+# A name shared by two or more animal taxa (e.g. Branchiura: an oligochaete genus and a
+# crustacean subclass; Simulium: a genus and its subgenus) uses the taxon that script 02
+# chose for it (name_crosswalk.csv), when that taxon is one of the candidates. Names
+# that remain ambiguous are left to the name search. Column `resolved` is TRUE where
+# the taxon came from script 02.
+resolved_taxids <- function(crosswalk) {
+  crosswalk |>
+    filter(!is.na(ncbi_taxid), ncbi_taxid != "", ncbi_name == query_name) |>
+    distinct(search_name = query_name, taxid = ncbi_taxid) |>
+    group_by(search_name) |>
+    filter(n() == 1) |>
+    ungroup()
+}
+
+taxids_for_names <- function(names, resolved = NULL) {
   cands <- ncbi_candidates(names)
-  if (nrow(cands) == 0) return(tibble(search_name = character(), taxid = character()))
+  if (nrow(cands) == 0) {
+    return(tibble(search_name = character(), taxid = character(), resolved = logical()))
+  }
   lin <- ncbi_lineages(cands$id)
-  left_join(cands, lin, by = "id") |>
+  m <- left_join(cands, lin, by = "id") |>
     filter(is_metazoan, ncbi_name == name) |>
     group_by(search_name = name) |>
-    filter(n() == 1) |>
-    ungroup() |>
-    transmute(search_name, taxid = id)
+    mutate(n_cand = n()) |>
+    ungroup()
+  single <- m |> filter(n_cand == 1) |> transmute(search_name, taxid = id, resolved = FALSE)
+  multi <- m |> filter(n_cand > 1)
+  if (!is.null(resolved) && nrow(multi) > 0) {
+    from_02 <- multi |>
+      inner_join(rename(resolved, chosen = taxid), by = "search_name") |>
+      filter(id == chosen) |>
+      transmute(search_name, taxid = id, resolved = TRUE)
+    single <- bind_rows(single, from_02)
+  }
+  single
 }
 
 # Parsing GenBank XML (GBSeq format) ---------------------------------------------------

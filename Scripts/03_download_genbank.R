@@ -61,10 +61,12 @@ names_tbl <- search_names |>
   group_by(search_name) |>
   summarise(stage2_eligible = any(primer_check == "TRUE"), .groups = "drop")
 
-taxids <- taxids_for_names(names_tbl$search_name)
+taxids <- taxids_for_names(names_tbl$search_name, resolved = resolved_taxids(crosswalk))
 names_tbl <- names_tbl |>
   left_join(taxids, by = "search_name") |>
-  mutate(method = if_else(is.na(taxid), "organism name within Metazoa", "NCBI taxon ID"),
+  mutate(method = case_when(is.na(taxid) ~ "organism name within Metazoa",
+                            resolved ~ "NCBI taxon ID (chosen in script 02 among homonyms)",
+                            TRUE ~ "NCBI taxon ID"),
          term = pmap_chr(list(search_name, taxid), build_query,
                          search_terms = unlist(gb$search_terms)))
 
@@ -114,7 +116,15 @@ message("\nStage 2: downloading records for ", nrow(stage2), " search names")
 for (i in seq_len(nrow(stage2))) {
   nm <- stage2$search_name[i]
   out_csv <- file.path(dir_gb, "records", paste0(safe_name(nm), ".csv"))
-  if (file.exists(out_csv)) next                      # already done
+  summ_file <- file.path(dir_gb, "records", paste0(safe_name(nm), ".summary"))
+  if (file.exists(out_csv)) {                         # already done, unless the query changed
+    old_summ <- if (file.exists(summ_file)) read_csv(summ_file, col_types = cols(.default = "c")) else NULL
+    old_term <- if ("term" %in% names(old_summ)) old_summ$term else NULL
+    redo <- if (!is.null(old_term)) !identical(old_term, stage2$term[i]) else
+      grepl("script 02", stage2$method[i])            # summaries from before terms were saved
+    if (!redo) next
+    message("  ", nm, ": search changed, downloading again")
+  }
 
   # Batches are saved as they arrive, so an interrupted download resumes
   part_dir <- file.path(dir_gb, "records", paste0(safe_name(nm), "_parts"))
@@ -165,8 +175,9 @@ for (i in seq_len(nrow(stage2))) {
   write_csv(tibble(search_name = nm, n_records_total = hist$count,
                    download_mode = if (sampled) "sampled" else "all",
                    n_records_fetched = min(hist$count, length(starts) * bsize),
-                   n_coi_features = nrow(recs), query_date = as.character(Sys.Date())),
-            file.path(dir_gb, "records", paste0(safe_name(nm), ".summary")), na = "")
+                   n_coi_features = nrow(recs), query_date = as.character(Sys.Date()),
+                   term = stage2$term[i]),
+            summ_file, na = "")
 
   # Random sample (fixed seed per search name) for the primer check in script 06
   set.seed(pc$seed)

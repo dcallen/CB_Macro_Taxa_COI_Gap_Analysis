@@ -19,7 +19,7 @@ Acyphona,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Adactylocladius,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Adiamesa,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Adicrophleps,NCBI taxon ID,1876456,genus,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
-Aedes,name (not an NCBI taxon),,,,11116,11116,810,TRUE,GB274,CO1,NUC_SP,uniq
+Aedes,NCBI taxon ID,7158,genus,,11116,11116,810,TRUE,GB274,CO1,NUC_SP,uniq
 Aenallagma,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Aeschna,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Aeschnidae,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
@@ -113,7 +113,7 @@ Andromina,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Anisocentropus,NCBI taxon ID,177839,genus,,180,180,39,TRUE,GB274,CO1,NUC_SP,uniq
 Anisomera,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Anisomeria,NCBI taxon ID,422064,genus,,1,1,1,TRUE,GB274,CO1,NUC_SP,uniq
-Anopheles,name (not an NCBI taxon),,,,13967,13967,629,TRUE,GB274,CO1,NUC_SP,uniq
+Anopheles,NCBI taxon ID,7164,genus,,13967,13967,629,TRUE,GB274,CO1,NUC_SP,uniq
 Anthopotamus,NCBI taxon ID,197115,genus,,2,2,1,TRUE,GB274,CO1,NUC_SP,uniq
 Anticorixa,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Antocha,NCBI taxon ID,454619,genus,,95,95,41,TRUE,GB274,CO1,NUC_SP,uniq
@@ -222,7 +222,7 @@ Brachyphlebia,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Brachypremna,NCBI taxon ID,700828,genus,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Branchinaididae,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Branchiobdellida,NCBI taxon ID,55818,order,,206,206,65,FALSE,GB274,CO1,NUC_SP,uniq
-Branchiura,name (not an NCBI taxon),,,,47,47,2,TRUE,GB274,CO1,NUC_SP,uniq
+Branchiura,NCBI taxon ID,73393,genus,,47,47,2,TRUE,GB274,CO1,NUC_SP,uniq
 Brillia,NCBI taxon ID,611338,genus,,60,60,21,TRUE,GB274,CO1,NUC_SP,uniq
 Brundiniella,NCBI taxon ID,1974156,genus,,3,3,2,TRUE,GB274,CO1,NUC_SP,uniq
 Bryophaenocladius,NCBI taxon ID,611339,genus,,414,414,54,TRUE,GB274,CO1,NUC_SP,uniq
@@ -320,7 +320,7 @@ Chioronomus,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Chironomidae,NCBI taxon ID,7149,family,,179715,179715,57717,TRUE,GB274,CO1,NUC_SP,uniq
 Chironominae,"NCBI taxon ID, via member taxa",54970,subfamily,89,40965,40965,12327,TRUE,GB274,CO1,NUC_SP,uniq
 Chironomini,"NCBI taxon ID, via member taxa",72530,tribe,65,22260,22260,8298,TRUE,GB274,CO1,NUC_SP,uniq
-Chironomus,name (not an NCBI taxon),,,,8818,8818,2803,TRUE,GB274,CO1,NUC_SP,uniq
+Chironomus,NCBI taxon ID,7150,genus,,8818,8818,2803,TRUE,GB274,CO1,NUC_SP,uniq
 Chironozorina,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Chirotonetes,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Chitonophora,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
@@ -435,10 +435,10 @@ Cryptochironomus,NCBI taxon ID,391808,genus,,479,479,131,TRUE,GB274,CO1,NUC_SP,u
 Cryptolabis,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Cryptotendipes,NCBI taxon ID,891885,genus,,402,402,19,TRUE,GB274,CO1,NUC_SP,uniq
 Cuemidotus,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
-Culex,name (not an NCBI taxon),,,,7827,7827,542,TRUE,GB274,CO1,NUC_SP,uniq
+Culex,NCBI taxon ID,7174,genus,,7827,7827,542,TRUE,GB274,CO1,NUC_SP,uniq
 Culicidae,NCBI taxon ID,7157,family,,42894,42894,3208,TRUE,GB274,CO1,NUC_SP,uniq
 Culicites,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
-Culicoides,name (not an NCBI taxon),,,,8287,8287,834,TRUE,GB274,CO1,NUC_SP,uniq
+Culicoides,NCBI taxon ID,41820,genus,,8287,8287,834,TRUE,GB274,CO1,NUC_SP,uniq
 Culoptila,NCBI taxon ID,177624,genus,,18,18,13,TRUE,GB274,CO1,NUC_SP,uniq
 Cultus,NCBI taxon ID,50624,genus,,2,2,2,TRUE,GB274,CO1,NUC_SP,uniq
 Cura,NCBI taxon ID,69520,genus,,1,1,1,TRUE,GB274,CO1,NUC_SP,uniq
@@ -651,7 +651,7 @@ Ferrissia,NCBI taxon ID,191786,genus,,135,135,16,TRUE,GB274,CO1,NUC_SP,uniq
 Fieberia,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Fondicola,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Fontogammarus,NCBI taxon ID,1522920,genus,,3,3,2,TRUE,GB274,CO1,NUC_SP,uniq
-Forcipomyia,name (not an NCBI taxon),,,,4802,4802,1225,TRUE,GB274,CO1,NUC_SP,uniq
+Forcipomyia,NCBI taxon ID,209700,genus,,4802,4802,1225,TRUE,GB274,CO1,NUC_SP,uniq
 Formosina,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Formosita,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Fossaria,NCBI taxon ID,55888,genus,,6,6,6,TRUE,GB274,CO1,NUC_SP,uniq
@@ -864,7 +864,7 @@ Hydroporidius,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Hydroporomorpha,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Hydroporus,NCBI taxon ID,107870,genus,,1391,1391,204,TRUE,GB274,CO1,NUC_SP,uniq
 Hydropsiche,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
-Hydropsyche,name (not an NCBI taxon),,,,2985,2985,594,TRUE,GB274,CO1,NUC_SP,uniq
+Hydropsyche,NCBI taxon ID,50443,genus,,2985,2985,594,TRUE,GB274,CO1,NUC_SP,uniq
 Hydropsychidae,NCBI taxon ID,41030,family,,7076,7076,1846,TRUE,GB274,CO1,NUC_SP,uniq
 Hydroptila,NCBI taxon ID,599788,genus,,905,905,325,TRUE,GB274,CO1,NUC_SP,uniq
 Hydroptilia,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
@@ -876,7 +876,7 @@ Hydrous,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Hydrovatus,NCBI taxon ID,107875,genus,,101,101,29,TRUE,GB274,CO1,NUC_SP,uniq
 Hygrotrechus,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Hygrotrophus,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
-Hygrotus,name (not an NCBI taxon),,,,410,410,74,TRUE,GB274,CO1,NUC_SP,uniq
+Hygrotus,NCBI taxon ID,107883,genus,,410,410,74,TRUE,GB274,CO1,NUC_SP,uniq
 Hymenoceridae,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Hymenoptera,NCBI taxon ID,7399,order,,325892,325868,132299,FALSE,GB274,CO1,NUC_SP,uniq
 Hyobius,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
@@ -1504,7 +1504,7 @@ Platylaccobius,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Platypodidae,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Platysmittia,NCBI taxon ID,611378,genus,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Plauditus,NCBI taxon ID,603909,genus,,88,88,10,TRUE,GB274,CO1,NUC_SP,uniq
-Plecoptera,name (not an NCBI taxon),,,,9643,9643,1887,FALSE,GB274,CO1,NUC_SP,uniq
+Plecoptera,NCBI taxon ID,50622,order,,9628,9628,1882,FALSE,GB274,CO1,NUC_SP,uniq
 Plecopteracoluthus,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Plectrocnemia,NCBI taxon ID,161769,genus,,281,281,40,TRUE,GB274,CO1,NUC_SP,uniq
 Pleurocera,NCBI taxon ID,53554,genus,,117,117,20,TRUE,GB274,CO1,NUC_SP,uniq
@@ -1524,7 +1524,7 @@ Polymeda,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Polymitarcidae,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Polymitarcyidae,NCBI taxon ID,241024,family,,386,386,18,TRUE,GB274,CO1,NUC_SP,uniq
 Polymitarcys,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
-Polypedilum,name (not an NCBI taxon),,,,5000,5000,2961,TRUE,GB274,CO1,NUC_SP,uniq
+Polypedilum,NCBI taxon ID,54968,genus,,5000,5000,2961,TRUE,GB274,CO1,NUC_SP,uniq
 Posostrea,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Potamanthidae,NCBI taxon ID,197114,family,,73,73,20,TRUE,GB274,CO1,NUC_SP,uniq
 Potaminus,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
@@ -1691,7 +1691,7 @@ Simpliperla,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Simpsonia,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Simulia,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Simuliidae,NCBI taxon ID,7190,family,,12350,12350,1973,TRUE,GB274,CO1,NUC_SP,uniq
-Simulium,name (not an NCBI taxon),,,,10292,10292,1687,TRUE,GB274,CO1,NUC_SP,uniq
+Simulium,NCBI taxon ID,7191,genus,,10292,10292,1687,TRUE,GB274,CO1,NUC_SP,uniq
 Sinephemera,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Siniron,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Sinogammarus,NCBI taxon ID,462862,genus,,3,3,1,TRUE,GB274,CO1,NUC_SP,uniq
@@ -1838,7 +1838,7 @@ Thyreodonta,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Thyreodontha,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Tichogoniidae,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Timpanoga,NCBI taxon ID,604019,genus,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
-Tipula,name (not an NCBI taxon),,,,1818,1818,400,TRUE,GB274,CO1,NUC_SP,uniq
+Tipula,NCBI taxon ID,41043,genus,,1818,1818,400,TRUE,GB274,CO1,NUC_SP,uniq
 Tipulidae,NCBI taxon ID,41042,family,,2995,2995,696,TRUE,GB274,CO1,NUC_SP,uniq
 Tomotanytarsus,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Tosacladius,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
@@ -1948,7 +1948,7 @@ Zaitha,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Zalutschia,NCBI taxon ID,611401,genus,,4,4,2,TRUE,GB274,CO1,NUC_SP,uniq
 Zavrelia,NCBI taxon ID,2886787,genus,,3,3,2,TRUE,GB274,CO1,NUC_SP,uniq
 Zavreliella,NCBI taxon ID,891935,genus,,4,4,3,TRUE,GB274,CO1,NUC_SP,uniq
-Zavrelimyia,name (not an NCBI taxon),,,,351,351,220,TRUE,GB274,CO1,NUC_SP,uniq
+Zavrelimyia,NCBI taxon ID,646295,genus,,351,351,220,TRUE,GB274,CO1,NUC_SP,uniq
 Zecyclas,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Zelandoglochina,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
 Zhangobiidae,name (not an NCBI taxon),,,,0,0,0,TRUE,GB274,CO1,NUC_SP,uniq
