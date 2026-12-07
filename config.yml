@@ -102,6 +102,46 @@ coverage:
     moderate_min_pct: 50          # moderate: at least this % fit; otherwise poor
     min_scored: 5                 # fewer scored sequences than this: not assessable
 
+figures:
+  # Script 08. Reporting groups for figures and tables, in plotting order. An entry
+  # goes to the first group whose names appear in its taxonomy (MBSS hierarchy columns,
+  # its NCBI lineage, or its own name). The last group takes everything left.
+  groups:
+    - {group: "Chironomidae",        match: ["Chironomidae"]}
+    - {group: "Other Diptera",       match: ["Diptera"]}
+    - {group: "Ephemeroptera",       match: ["Ephemeroptera"]}
+    - {group: "Plecoptera",          match: ["Plecoptera"]}
+    - {group: "Trichoptera",         match: ["Trichoptera"]}
+    - {group: "Coleoptera",          match: ["Coleoptera"]}
+    - {group: "Odonata",             match: ["Odonata"]}
+    - {group: "Hemiptera",           match: ["Hemiptera"]}
+    - {group: "Megaloptera",         match: ["Megaloptera"]}
+    - {group: "Lepidoptera",         match: ["Lepidoptera"]}
+    - {group: "Other insects",       match: ["Insecta", "Collembola", "Hexapoda"]}
+    - {group: "Amphipoda",           match: ["Amphipoda"]}
+    - {group: "Isopoda",             match: ["Isopoda"]}
+    - {group: "Decapoda",            match: ["Decapoda"]}
+    - {group: "Other crustaceans",   match: ["Crustacea", "Branchiopoda", "Cladocera", "Diplostraca", "Copepoda", "Ostracoda", "Malacostraca"]}
+    - {group: "Gastropoda",          match: ["Gastropoda"]}
+    - {group: "Bivalvia",            match: ["Bivalvia"]}
+    - {group: "Hirudinea",           match: ["Hirudinea", "Hirudinida", "Arhynchobdellida", "Rhynchobdellida"]}
+    - {group: "Oligochaeta",         match: ["Oligochaeta", "Clitellata"]}
+    - {group: "Acari",               match: ["Acari", "Hydracarina", "Hydrachnidia"]}
+    - {group: "Other invertebrates", match: []}
+  group_overrides:                # entries whose taxonomy cannot place them
+    Stygonectes: "Amphipoda"
+  # Study extent map: boundaries downloaded once (US Census via tigris, USGS Watershed
+  # Boundary Dataset via nhdplusTools) and cached in Data/Downloads/boundaries.
+  map:
+    chesapeake_huc4: ["0205", "0206", "0207", "0208"]   # Chesapeake Bay watershed
+    susquehanna_huc4: "0205"
+    mbss_state: "MD"
+    inset_states: ["ME", "NH", "VT", "MA", "RI", "CT", "NY", "NJ", "PA", "DE", "MD", "VA", "WV",
+                   "OH", "NC", "KY", "TN", "SC", "GA", "MI", "IN"]
+    census_year: 2023
+  width_in: 7.5                   # figure width (inches)
+  dpi: 300
+
 databases:
   genbank:
     api_key_env: "ENTREZ_KEY"

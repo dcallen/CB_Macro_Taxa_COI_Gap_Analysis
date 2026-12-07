@@ -17,8 +17,9 @@ commonly used COI primer pairs.
 | Extract BOLD COI from snapshot | `Scripts/04_bold_snapshot.R` | done |
 | Download MIDORI2 COI | `Scripts/05_download_midori.R` | done |
 | In silico primer check | `Scripts/06_insilico_primers.R` | done |
-| Coverage summaries | `Scripts/07_summarize_coverage.R` | written |
-| Figures and site map | `Scripts/08_figures_map.R` | planned |
+| Coverage summaries | `Scripts/07_summarize_coverage.R` | done |
+| Figures and study extent map | `Scripts/08_figures_map.R` | done |
+| Results report | `Scripts/09_report.R` | done |
 
 ## Running it
 
@@ -86,6 +87,21 @@ assessable (fewer than 5 scored sequences). Each primer is rated separately and 
 worse of the two, or the one that could be assessed. These thresholds are in `config.yml`. Informal
 groups are only ever searched at a broader rank, so they count as covered under the broad scope
 only. Outputs: `coverage_by_entry.csv`, `primer_verdicts.csv`, `coverage_summary.csv` and `gaps.csv`.
+
+Script 08 makes the figures and tables in `Outputs/`: a study extent map (Chesapeake Bay
+watershed with state boundaries inside it, Maryland for MBSS and the Susquehanna River Basin for
+SRBC highlighted; MBSS sites are too dense to map usefully, so no site points are shown), record
+depth by group, coverage by database, primer verdicts by group, and the mismatch profile of each
+primer; plus `gap_table.csv` and `group_summary.csv`. Figures use the strict search names; broad
+versions are saved with `_broad`. Reporting groups are defined in `config.yml` (`figures:`).
+Boundaries come from the US Census (tigris) and the USGS Watershed Boundary Dataset (nhdplusTools)
+and are cached in `Data/Downloads/boundaries`:
+```r
+install.packages(c("ggplot2", "patchwork", "sf", "tigris", "nhdplusTools"))
+```
+
+Script 09 writes `Outputs/report.md`, a summary of the results with the figures embedded. Every
+number in it is computed from the outputs of scripts 02-08, so it refreshes when the pipeline is rerun.
 
 Script 02 needs internet access. On its first run it downloads a local copy of NCBI
 taxonomy (via taxizedb, stored outside the repo) and queries GBIF for every name.

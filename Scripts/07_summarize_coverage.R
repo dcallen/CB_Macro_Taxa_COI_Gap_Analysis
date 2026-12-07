@@ -29,6 +29,7 @@
 #   primer_verdicts.csv      entry x scope (strict/broad) x primer pair
 #   coverage_summary.csv     totals by list and group, strict and broad (long format)
 #   gaps.csv                 entries lacking records, North American records, or amplicon coverage
+#   primer_mismatch_profiles.csv  mismatch bins per primer over all scored sequences
 
 source("Scripts/00_setup.R")
 if (!requireNamespace("data.table", quietly = TRUE)) stop('Install data.table: install.packages("data.table")')
@@ -184,6 +185,20 @@ pcs[database == "bold" & is.na(key), key := seq_id]
 
 pairs <- fread(file.path(path_manual, cfg$manual_files$primers), colClasses = "character")[
   , .(fwd = primer[direction == "F"], rev = primer[direction == "R"]), by = .(pair_id, pair_name)]
+
+# Mismatch profile of each primer over all scored sequences (de-duplicated across
+# databases and search names), for script 08
+prim_long <- rbind(
+  merge(pcs[f_scored == TRUE, .(pair_id, key, mm = f_mm, mm3p = f_mm_3p)],
+        pairs[, .(pair_id, primer = fwd)], by = "pair_id")[, direction := "F"],
+  merge(pcs[r_scored == TRUE, .(pair_id, key, mm = r_mm, mm3p = r_mm_3p)],
+        pairs[, .(pair_id, primer = rev)], by = "pair_id")[, direction := "R"])
+prim_long <- unique(prim_long, by = c("primer", "key"))
+profiles <- prim_long[, .(n_scored = .N, n_0 = sum(mm == 0), n_1_2 = sum(mm %between% c(1, 2)),
+                          n_3_4 = sum(mm %between% c(3, 4)), n_gt4 = sum(mm > 4),
+                          n_3prime = sum(mm3p, na.rm = TRUE)), by = .(primer, direction)]
+write_out(as_tibble(profiles), proc("primer_mismatch_profiles.csv"))
+rm(prim_long)
 
 ep <- merge(scope_names, pcs, by = "search_name", allow.cartesian = TRUE)
 rm(pcs); invisible(gc())

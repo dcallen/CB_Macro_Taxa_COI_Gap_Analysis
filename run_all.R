@@ -10,8 +10,9 @@ scripts <- c(
   "Scripts/04_bold_snapshot.R",
   "Scripts/05_download_midori.R",
   "Scripts/06_insilico_primers.R",
-  "Scripts/07_summarize_coverage.R"
-  # "Scripts/08_figures_map.R"
+  "Scripts/07_summarize_coverage.R",
+  "Scripts/08_figures_map.R",
+  "Scripts/09_report.R"
 )
 
 for (s in scripts) {
