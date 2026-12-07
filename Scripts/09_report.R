@@ -1,5 +1,5 @@
 # 09_report.R ---------------------------------------------------------------------------
-# Writes Outputs/report.md: a summary of the results, built from the outputs of scripts
+# Writes Outputs/report.md (and report.html): a summary of the results, built from the outputs of scripts
 # 02-08, so every number refreshes when the pipeline is rerun. The figures are embedded
 # from Outputs/figures (relative links, so the report displays on GitHub).
 #
@@ -251,3 +251,30 @@ L <- c(L, "## Caveats", "",
 
 writeLines(L, outp("report.md"))
 message("Wrote ", outp("report.md"))
+
+# HTML version: one self-contained file (figures embedded), readable in any browser.
+# Needs rmarkdown and pandoc, both of which come with RStudio.
+if (requireNamespace("rmarkdown", quietly = TRUE) && rmarkdown::pandoc_available()) {
+  css <- tempfile(fileext = ".css")
+  writeLines(c(
+    "body { font-size: 15px; line-height: 1.55; }",
+    ".main-container { max-width: 1100px; }",
+    "h1.title { display: none; }",
+    "table { display: block; overflow-x: auto; font-size: 0.82em; margin-bottom: 1.5em; }",
+    "table th { background: #f2f2f2; position: sticky; top: 0; }",
+    "table td, table th { padding: 3px 8px !important; white-space: nowrap; }",
+    "img { max-width: 100%; height: auto; display: block; margin: 0.5em auto; }",
+    "p > em { color: #555; }"), css)
+  ok <- tryCatch({
+    rmarkdown::render(
+      outp("report.md"),
+      output_format = rmarkdown::html_document(
+        toc = TRUE, toc_float = TRUE, toc_depth = 3, self_contained = TRUE, theme = "flatly",
+        css = css, pandoc_args = c("--metadata", "pagetitle=COI reference coverage report")),
+      output_file = "report.html", output_dir = path_outputs, quiet = TRUE)
+    TRUE
+  }, error = function(e) { message("HTML not written: ", conditionMessage(e)); FALSE })
+  if (ok) message("Wrote ", outp("report.html"))
+} else {
+  message("HTML skipped: rmarkdown or pandoc not found (run from RStudio, which includes both).")
+}

@@ -100,7 +100,7 @@ and are cached in `Data/Downloads/boundaries`:
 install.packages(c("ggplot2", "patchwork", "sf", "tigris", "nhdplusTools"))
 ```
 
-Script 09 writes `Outputs/report.md`, a summary of the results with the figures embedded. Every
+Script 09 writes `Outputs/report.md`, a summary of the results with the figures embedded, and `Outputs/report.html`, a self-contained copy that opens in any browser (needs rmarkdown and pandoc, which come with RStudio). Every
 number in it is computed from the outputs of scripts 02-08, so it refreshes when the pipeline is rerun.
 
 Script 02 needs internet access. On its first run it downloads a local copy of NCBI
